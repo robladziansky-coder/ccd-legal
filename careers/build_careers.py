@@ -575,8 +575,13 @@ def main():
         'acmiCount': sum(1 for e in final if e['acmi']),
         'listings': [],
     }
+    used = set()
     for i, e in enumerate(final):
         slug = re.sub(r'[^a-z0-9]+', '-', f"{e['org']}-{e['title']}".lower()).strip('-')[:60]
+        if slug in used: slug = (slug + '-' + re.sub(r'[^a-z0-9]+', '-', e['location'].lower()).strip('-'))[:80]
+        n = 2
+        while slug in used: slug = f"{slug.rsplit('~', 1)[0]}~{n}"; n += 1
+        used.add(slug)
         out['listings'].append({k: v for k, v in dict(
             id=slug, org=e['org'], iata=e['iata'], title=e['title'], location=e['location'], url=e['url'], region=e['region'],
             positions=positions(e['title']), category='acmi' if e['acmi'] else 'airline', isAcmi=bool(e['acmi']),
