@@ -318,7 +318,18 @@ def norm_org(o):
     o = {'TUI Airline': 'TUI', 'Vista Global (VistaJet, XO, Jet Edge)': 'VistaJet', 'TUI fly Nederland': 'TUI fly Netherlands'}.get(o, o)
     return re.sub(r'\s*\([^()]*\)\s*$', '', o).strip() or o
 
+LOC_REGION = [(re.compile(r'dubai|abu dhabi|sharjah|doha|riyadh|jeddah|dammam|kuwait|muscat|bahrain|manama|\bUAE\b|, AE\b|, QA\b|, SA\b', re.I), 'middleEast'),
+              (re.compile(r'tashkent|almaty|hong kong|kowloon|singapore|kuala lumpur|bangkok|tokyo|seoul|shanghai|beijing|manila|jakarta|delhi|mumbai|, (HK|SG|MY|JP|KR|CN|IN|UZ|KZ)\b', re.I), 'asia'),
+              (re.compile(r'sydney|melbourne|brisbane|perth|auckland|darwin|adelaide|, (AU|NZ)\b', re.I), 'oceania'),
+              (re.compile(r'johannesburg|cape town|nairobi|lagos|cairo|casablanca|addis|, (ZA|KE|NG|EG|MA|ET)\b', re.I), 'africa'),
+              (re.compile(r'toluca|mexico|miami|new york|los angeles|van nuys|, (US|CA|MX|BR)\b|united states', re.I), 'americas')]
+def region_for(loc, region):
+    for rx, r in LOC_REGION:
+        if rx.search(loc or ''): return r
+    return region
+
 def lead(org, title, loc, url, region, source, vip=False, iata=None, agg_ok=False, kind=None):
+    region = region_for(f'{title} {loc}', region)
     if not url or not is_specific(url) or not is_cabin(title) or expired_by_title(title) or GROUND_ORG.search(org): return
     org = norm_org(org)
     if org.startswith('Alaska Airlines, Hawaiian'): org = 'Hawaiian Airlines' if title.lower().startswith('hawaiian') else 'Horizon Air' if 'horizon' in title.lower() else 'Alaska Airlines'
