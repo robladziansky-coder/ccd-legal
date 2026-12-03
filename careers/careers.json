@@ -447,57 +447,6 @@
    "source": "ryanair"
   },
   {
-   "id": "comlux-aviation-vip-cabin-crew-member",
-   "org": "Comlux Aviation",
-   "title": "VIP Cabin Crew Member",
-   "location": "Tashkent, Uzbekistan",
-   "url": "https://comlux.bamboohr.com/careers/166",
-   "region": "europe",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "comlux-aviation-vvip-cabin-crew-member-bombardier-global-fle",
-   "org": "Comlux Aviation",
-   "title": "VVIP Cabin Crew Member - Bombardier Global Fleet",
-   "location": "Dubai, Dubai South",
-   "url": "https://comlux.bamboohr.com/careers/195",
-   "region": "europe",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "comlux-aviation-vvip-cabin-crew-dubai-base",
-   "org": "Comlux Aviation",
-   "title": "VVIP Cabin Crew – Dubai Base",
-   "location": "Dubai, Dubai South",
-   "url": "https://comlux.bamboohr.com/careers/178",
-   "region": "europe",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
    "id": "emirates-cabin-crew-open-days-assessments-europe-58-upcoming",
    "org": "Emirates",
    "iata": "EK",
@@ -690,23 +639,6 @@
    "title": "VIP Flight Attendant - Russian speaker",
    "location": "Flexible / home-based",
    "url": "https://globaljetluxembourg.recruitee.com/o/vip-flight-attendant-russianspeaker",
-   "region": "europe",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "jet-aviation-cabin-attendant-gulfstream-700-toluca-mexico-tl",
-   "org": "Jet Aviation",
-   "title": "Cabin Attendant - Gulfstream 700 - Toluca, Mexico (TLC) · VIP",
-   "location": "US",
-   "url": "https://jobs.jetaviation.com/job/Cabin-Attendant-Gulfstream-700-Toluca%2C-Mexico-%28TLC%29/1369464757/",
    "region": "europe",
    "positions": [
     "cabin",
@@ -970,23 +902,6 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "curated"
-  },
-  {
-   "id": "luxaviation-group-cabin-attendant-vip",
-   "org": "Luxaviation Group",
-   "title": "Cabin Attendant · VIP",
-   "location": "Dubai",
-   "url": "https://luxaviation.bamboohr.com/careers/455",
-   "region": "europe",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
   },
   {
    "id": "marabu-airlines-cabin-crew-flight-attendant-m-f-d",
@@ -1364,40 +1279,6 @@
    "source": "teamtailor"
   },
   {
-   "id": "tag-aviation-corporate-flight-attendant-hong-kong-vip",
-   "org": "TAG Aviation",
-   "title": "Corporate Flight Attendant - Hong Kong · VIP",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://career.tagaviation.com/o/corporate-flight-attendant-hong-kong-5",
-   "region": "europe",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "tag-aviation-freelance-crew-flight-attendant-multiple-locati",
-   "org": "TAG Aviation",
-   "title": "Freelance Crew - Flight Attendant - Multiple Locations · VIP",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://career.tagaviation.com/o/freelance-crew-flight-attendant-multiple-locations",
-   "region": "europe",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
    "id": "tui-cabin-crew-members-belgium",
    "org": "TUI",
    "title": "Cabin Crew Members Belgium",
@@ -1598,6 +1479,40 @@
    "source": "successfactors"
   },
   {
+   "id": "comlux-aviation-vvip-cabin-crew-member-bombardier-global-fle",
+   "org": "Comlux Aviation",
+   "title": "VVIP Cabin Crew Member - Bombardier Global Fleet",
+   "location": "Dubai, Dubai South",
+   "url": "https://comlux.bamboohr.com/careers/195",
+   "region": "middleEast",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "comlux-aviation-vvip-cabin-crew-dubai-base",
+   "org": "Comlux Aviation",
+   "title": "VVIP Cabin Crew – Dubai Base",
+   "location": "Dubai, Dubai South",
+   "url": "https://comlux.bamboohr.com/careers/178",
+   "region": "middleEast",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "emirates-cabin-crew-apply-online-rolling-recruitment",
    "org": "Emirates",
    "iata": "EK",
@@ -1739,6 +1654,23 @@
    "posted": "2025-11-13",
    "verified": "2026-12-03",
    "source": "meccti"
+  },
+  {
+   "id": "luxaviation-group-cabin-attendant-vip",
+   "org": "Luxaviation Group",
+   "title": "Cabin Attendant · VIP",
+   "location": "Dubai",
+   "url": "https://luxaviation.bamboohr.com/careers/455",
+   "region": "middleEast",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "meccti-for-a-kuwait-based-airline-cabin-crew-kyrgyzstan-recr",
@@ -2012,6 +1944,23 @@
    "source": "curated"
   },
   {
+   "id": "comlux-aviation-vip-cabin-crew-member",
+   "org": "Comlux Aviation",
+   "title": "VIP Cabin Crew Member",
+   "location": "Tashkent, Uzbekistan",
+   "url": "https://comlux.bamboohr.com/careers/166",
+   "region": "asia",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "emirates-cabin-crew-open-days-assessments-asia-6-upcoming",
    "org": "Emirates",
    "iata": "EK",
@@ -2164,6 +2113,40 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "successfactors"
+  },
+  {
+   "id": "tag-aviation-corporate-flight-attendant-hong-kong-vip",
+   "org": "TAG Aviation",
+   "title": "Corporate Flight Attendant - Hong Kong · VIP",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://career.tagaviation.com/o/corporate-flight-attendant-hong-kong-5",
+   "region": "asia",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "tag-aviation-freelance-crew-flight-attendant-multiple-locati",
+   "org": "TAG Aviation",
+   "title": "Freelance Crew - Flight Attendant - Multiple Locations · VIP",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://career.tagaviation.com/o/freelance-crew-flight-attendant-multiple-locations",
+   "region": "asia",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "vietjet-aoc-online-interview-experienced-cabin-crew-recruitm",
@@ -2640,6 +2623,23 @@
    "title": "Cabin Attendant - Global 8000 (Bradley, CT) · VIP",
    "location": "Windsor Locks, CT, US",
    "url": "https://jobs.jetaviation.com/job/Windsor-Locks-Cabin-Attendant-Global-8000-%28Bradley%2C-CT%29-CT-6096/1378981257/",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jet-aviation-cabin-attendant-gulfstream-700-toluca-mexico-tl",
+   "org": "Jet Aviation",
+   "title": "Cabin Attendant - Gulfstream 700 - Toluca, Mexico (TLC) · VIP",
+   "location": "US",
+   "url": "https://jobs.jetaviation.com/job/Cabin-Attendant-Gulfstream-700-Toluca%2C-Mexico-%28TLC%29/1369464757/",
    "region": "americas",
    "positions": [
     "cabin",
