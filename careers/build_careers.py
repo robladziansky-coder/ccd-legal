@@ -51,7 +51,7 @@ def clean(s):
 # ───────────── role filter ─────────────
 CABIN = re.compile(r'cabin crew|cabin attendant|flight attendant|steward|purser|cabin supervisor|cabin manager|cabin senior|'
                    r'flugbegleit|tripulante de cabina|\btcp\b|\bpnc\b|assistente di volo|personel[u]? pok[lł]adow|członek personelu|'
-                   r'kabinsko osoblje|cabin crew member|空中乘务员|tiếp viên|cabin crew recruitment|nawat', re.I)
+                   r'kabinsko osoblje|cabin crew member|cabin host|空中乘务员|tiếp viên|cabin crew recruitment|nawat', re.I)
 NOT_CABIN = re.compile(r'pilot|captain|first officer|\bf/?o\b|cadet|engineer|technician|mechanic|cabinet|cabin modification|cabin interior|'
                        r'cabinemonteur|maintenance|instructor|trainer|training captain|examiner|manager|management|head of|director|'
                        r'intern(ship)?\b|planner|planning|controller|coordinator|recruiter|analyst|specialist|officer|agent|'
@@ -169,15 +169,15 @@ def teamtailor(base, org, region, iata=None, acmi=False):
         t = clean(re.sub(r'<span[\s\S]*', '', inner)) or t
         if is_cabin(t): add(org, t, '', href, region, iata, acmi, source='teamtailor')
 
-def icims(base, org, region, iata=None, acmi=False, kw=''):
+def icims(base, org, region, iata=None, acmi=False, kw='', vip=False):
     st, _, b = fetch(f'{base}/jobs/search?ss=1&in_iframe=1&pr=0' + (f'&searchKeyword={urllib.parse.quote(kw)}' if kw else ''))
     if st != 200: log('WARN icims', base, st); return
     for href, inner in re.findall(r'<a[^>]+href="(https://[^"]+/jobs/\d+/[^"]+/job)\?in_iframe=1"[^>]*>([\s\S]*?)</a>', b):
         t = clean(inner)
-        t = re.sub(r'^Title\s*', '', t)
+        t = re.sub(r'^Title\s*', '', t).replace('Cabin Host/ess', 'Cabin Host / Hostess')
         if t and is_cabin(t) and not expired_by_title(t):
             loc = t.split('|')[-1].strip() if '|' in t else ('Dallas-Fort Worth (DFW)' if 'envoy' in base else '')
-            add(org, t, loc, href, region, iata, acmi, 'event' if 'event' in t.lower() else 'posting', 'icims')
+            add(org, t + (' · VIP' if vip and 'vip' not in t.lower() else ''), loc or ('Europe' if 'Europe' in t else 'United States' if 'america' in base else ''), href, region, iata, acmi, 'event' if 'event' in t.lower() else 'posting', 'icims')
 
 def ryanair_group():
     seen = set()
@@ -350,6 +350,8 @@ def main():
         lambda: workday('finnair.wd103.myworkdayjobs.com', 'finnair', 'finnair2', 'cabin crew', 'Finnair', 'europe', 'AY'),
         lambda: workday('flyscoot.wd102.myworkdayjobs.com', 'flyscoot', 'ScootExternalCareers', 'cabin crew', 'Scoot', 'asia', 'TR'),
         lambda: workday('flybreeze.wd503.myworkdayjobs.com', 'flybreeze', 'Breeze_Airways', 'flight attendant', 'Breeze Airways', 'americas', 'MX'),
+        lambda: icims('https://careers-vistaglobal.icims.com', 'VistaJet', 'europe', kw='cabin', vip=True),
+        lambda: icims('https://careers-vistaamerica.icims.com', 'VistaJet · Vista America', 'americas', kw='cabin', vip=True),
         ryanair_group, jet2, tui, gulf_air, vietjet, emirates, add_curated,
     ]
     with cf.ThreadPoolExecutor(8) as ex:
