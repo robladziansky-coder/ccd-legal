@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T11:49:06Z",
+ "generatedAt": "2026-12-03T11:52:33Z",
  "verifiedOn": "2026-12-03",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 101,
+ "count": 105,
  "acmiCount": 6,
  "listings": [
   {
@@ -107,6 +107,23 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "curated"
+  },
+  {
+   "id": "aegean-airlines-cabin-crew-member-based-in-athens",
+   "org": "Aegean Airlines",
+   "iata": "A3",
+   "title": "Cabin Crew Member (Based in Athens)",
+   "location": "Greece",
+   "url": "https://jobs.aegeanair.com/job/Cabin-Crew-Member-%28Based-in-Athens%29/1353551255/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "successfactors"
   },
   {
    "id": "buzz-buzz-cabin-crew-recruitment-day-katowice-14th-january-2",
@@ -448,6 +465,23 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "curated"
+  },
+  {
+   "id": "finnair-cabin-crew-member",
+   "org": "Finnair",
+   "iata": "AY",
+   "title": "Cabin Crew Member",
+   "location": "Vantaa",
+   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "workday"
   },
   {
    "id": "jet2-cabin-crew-belfast",
@@ -978,6 +1012,22 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "tui"
+  },
+  {
+   "id": "vistajet-cabin-host-hostess-europe-vip",
+   "org": "VistaJet",
+   "title": "Cabin Host / Hostess - Europe · VIP",
+   "location": "Europe",
+   "url": "https://careers-vistaglobal.icims.com/jobs/5648/cabin-host-ess---europe/job",
+   "region": "europe",
+   "positions": [
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "icims"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-chisinau-11-december-202",
@@ -1739,6 +1789,22 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "curated"
+  },
+  {
+   "id": "vistajet-vista-america-cabin-host-vip",
+   "org": "VistaJet · Vista America",
+   "title": "Cabin Host · VIP",
+   "location": "United States",
+   "url": "https://careers-vistaamerica.icims.com/jobs/6214/cabin-host/job",
+   "region": "americas",
+   "positions": [
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "icims"
   }
  ]
 }
