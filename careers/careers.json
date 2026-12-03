@@ -1,0 +1,1744 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-03T11:49:06Z",
+ "verifiedOn": "2026-12-03",
+ "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. No pilot, ground or engineering roles. No generic careers portals.",
+ "count": 101,
+ "acmiCount": 6,
+ "listings": [
+  {
+   "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
+   "org": "ASL Airlines France",
+   "iata": "5O",
+   "title": "CQP PNC – Cabin Crew (trainee)",
+   "location": "Paris CDG, France",
+   "url": "https://careers.aslairlines.com/offer/275",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
+   "org": "DAT Danish Air Transport",
+   "iata": "DX",
+   "title": "Airbus Cabin Attendants (Copenhagen base)",
+   "location": "Copenhagen, Denmark",
+   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "enter-air-junior-cabin-crew-m-odszy-cz-onek-personelu-pok-ad",
+   "org": "Enter Air",
+   "iata": "E4",
+   "title": "Junior Cabin Crew (Młodszy Członek Personelu Pokładowego)",
+   "location": "Warsaw · Katowice · Poznań · Wrocław · Gdańsk",
+   "url": "https://fly.enterair.pl/kariera/cabin-crew/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "helvetic-airways-cabin-attendant",
+   "org": "Helvetic Airways",
+   "iata": "2L",
+   "title": "Cabin Attendant",
+   "location": "Zurich, Switzerland",
+   "url": "https://career.helvetic.com/vacancies#bmsrij",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "helvetic-airways-direct-entry-senior-cabin-attendant",
+   "org": "Helvetic Airways",
+   "iata": "2L",
+   "title": "Direct Entry Senior Cabin Attendant",
+   "location": "Zurich, Switzerland",
+   "url": "https://career.helvetic.com/vacancies#wfycpm",
+   "region": "europe",
+   "positions": [
+    "senior"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "hi-fly-cabin-crew-members-with-or-without-attestation",
+   "org": "Hi Fly",
+   "iata": "5K",
+   "title": "Cabin Crew Members (with or without attestation)",
+   "location": "Lisbon, Portugal · worldwide ops",
+   "url": "https://hifly.factorialhr.pt/job_posting/cabin-crew-members-253623",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-recruitment-day-katowice-14th-january-2",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew Recruitment Day – Katowice – 14th January 2027",
+   "location": "Katowice",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-recruitment-day-katowice-14th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-recruitment-day-krakow-15th-january-202",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew Recruitment Day – Krakow – 15th January 2027",
+   "location": "Krakow",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-recruitment-day-krakow-15th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-recruitment-day-poznan-12th-january-202",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew Recruitment Day – Poznan 12th January 2027",
+   "location": "Poznan 12th January 2027",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-recruitment-day-poznan-12th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-recruitment-day-warsaw-13th-january-202",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew Recruitment Day – Warsaw – 13th January 2027",
+   "location": "Warsaw",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-recruitment-day-warsaw-13th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-recruitment-day-wroclaw-11th-january-20",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew Recruitment Day – Wroclaw – 11th January 2027",
+   "location": "Wroclaw",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-recruitment-day-wroclaw-11th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-budapest",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Budapest",
+   "location": "Budapest",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-budapest/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-gdansk",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Gdansk",
+   "location": "Gdansk",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-gdansk/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-katowice",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Katowice",
+   "location": "Katowice",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-katowice/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-kaunas",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Kaunas",
+   "location": "Kaunas",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-kaunas/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-krakow",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Krakow",
+   "location": "Krakow",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-krakow/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-poznan",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Poznan",
+   "location": "Poznan",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-poznan/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-sofia",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Sofia",
+   "location": "Sofia",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-sofia/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-tirana-albania",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Tirana, Albania",
+   "location": "Tirana, Albania",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-tirana-albania/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-vilnius",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Vilnius",
+   "location": "Vilnius",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-vilnius/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-warsaw",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Warsaw",
+   "location": "Warsaw",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-warsaw/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "buzz-buzz-cabin-crew-wroclaw",
+   "org": "Buzz",
+   "iata": "RR",
+   "title": "Buzz Cabin Crew – Wroclaw",
+   "location": "Wroclaw",
+   "url": "https://careers.ryanair.com/jobs/buzz-cabin-crew-wroclaw/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "emirates-cabin-crew-open-days-assessments-europe-58-upcoming",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – Europe (58 upcoming)",
+   "location": "London 03 Dec · Munich 03 Dec · Nice 03 Dec · Alicante 04 Dec · Vienna 04 Dec · Bari 05 Dec …",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-06",
+   "verified": "2026-12-03",
+   "source": "emirates-events"
+  },
+  {
+   "id": "eurowings-cabin-crew-member-with-flying-experience",
+   "org": "Eurowings",
+   "iata": "EW",
+   "title": "Cabin Crew Member – with flying experience",
+   "location": "Stuttgart, Germany",
+   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=137149",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "eurowings-cabin-crew-member-without-flying-experience",
+   "org": "Eurowings",
+   "iata": "EW",
+   "title": "Cabin Crew Member – without flying experience",
+   "location": "Stuttgart, Germany",
+   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=137147",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "flyone-armenia-flight-attendant",
+   "org": "FLYONE Armenia",
+   "iata": "3F",
+   "title": "Flight Attendant",
+   "location": "Yerevan, Armenia",
+   "url": "https://flyone.eu/en/About-FLYONE/Careers#FlightAttendant",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "jet2-cabin-crew-belfast",
+   "org": "Jet2",
+   "iata": "LS",
+   "title": "Cabin Crew - Belfast",
+   "location": "Belfast",
+   "url": "https://jet2careers.com/vacancy/7712/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "jet2"
+  },
+  {
+   "id": "jet2-cabin-crew-bristol",
+   "org": "Jet2",
+   "iata": "LS",
+   "title": "Cabin Crew - Bristol",
+   "location": "Bristol",
+   "url": "https://jet2careers.com/vacancy/7715/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "jet2"
+  },
+  {
+   "id": "klm-cityhopper-cabin-attendant-klm-cityhopper-2027",
+   "org": "KLM Cityhopper",
+   "iata": "WA",
+   "title": "Cabin Attendant KLM Cityhopper 2027",
+   "location": "Schiphol Centrum",
+   "url": "https://vacancy.klm.com/KLM-Cityhopper/job/Schiphol-Centrum-Cabin-Attendant-KLM-Cityhopper-2027/1367730657/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "la-compagnie-purser-capo-cabina",
+   "org": "La Compagnie",
+   "iata": "B0",
+   "title": "Purser (Capo Cabina)",
+   "location": "Milan, Italy",
+   "url": "https://careers.werecruit.io/fr/la-compagnie/offres/purser-capo-cabina-70d62e",
+   "region": "europe",
+   "positions": [
+    "senior"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "lauda-europe-lauda-cabin-crew-recruitment-day-vienna-11th-ja",
+   "org": "Lauda Europe",
+   "iata": "OE",
+   "title": "Lauda Cabin Crew Recruitment Day – Vienna – 11th January 2027",
+   "location": "Vienna",
+   "url": "https://careers.ryanair.com/jobs/lauda-cabin-crew-recruitment-day-vienna-11th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "lauda-europe-lauda-cabin-crew-vienna",
+   "org": "Lauda Europe",
+   "iata": "OE",
+   "title": "Lauda Cabin Crew – Vienna",
+   "location": "Vienna",
+   "url": "https://careers.ryanair.com/jobs/lauda-cabin-crew-vienna/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "lauda-europe-lauda-cabin-crew-zadar",
+   "org": "Lauda Europe",
+   "iata": "OE",
+   "title": "Lauda Cabin Crew – Zadar",
+   "location": "Zadar",
+   "url": "https://careers.ryanair.com/jobs/lauda-cabin-crew-zadar/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "lauda-europe-lauda-cabin-crew-zagreb",
+   "org": "Lauda Europe",
+   "iata": "OE",
+   "title": "Lauda Cabin Crew – Zagreb",
+   "location": "Zagreb",
+   "url": "https://careers.ryanair.com/jobs/lauda-cabin-crew-zagreb/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "lufthansa-city-airlines-cabin-crew-member-with-flying-experi",
+   "org": "Lufthansa City Airlines",
+   "iata": "VL",
+   "title": "Cabin Crew Member – with flying experience",
+   "location": "Munich · Frankfurt",
+   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=129898",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "lufthansa-city-airlines-cabin-crew-member-without-flying-exp",
+   "org": "Lufthansa City Airlines",
+   "iata": "VL",
+   "title": "Cabin Crew Member – without flying experience",
+   "location": "Munich · Frankfurt",
+   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=129246",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "marabu-airlines-cabin-crew-flight-attendant-m-f-d",
+   "org": "Marabu Airlines",
+   "iata": "DI",
+   "title": "Cabin Crew / Flight Attendant (m/f/d)",
+   "location": "Frankfurt am Main · Leipzig · Nuremberg",
+   "url": "https://apply.workable.com/marabu/j/960AC85A79/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-06-22",
+   "verified": "2026-12-03",
+   "source": "workable"
+  },
+  {
+   "id": "marabu-airlines-junior-cabin-crew-flight-attendant-m-f-d",
+   "org": "Marabu Airlines",
+   "iata": "DI",
+   "title": "Junior Cabin Crew / Flight Attendant (m/f/d)",
+   "location": "Frankfurt am Main · Leipzig · Nuremberg",
+   "url": "https://apply.workable.com/marabu/j/9A28465D33/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-06-22",
+   "verified": "2026-12-03",
+   "source": "workable"
+  },
+  {
+   "id": "marabu-airlines-senior-cabin-crew-purser-m-f-d",
+   "org": "Marabu Airlines",
+   "iata": "DI",
+   "title": "Senior Cabin Crew / Purser (m/f/d)",
+   "location": "Frankfurt am Main · Leipzig",
+   "url": "https://apply.workable.com/marabu/j/1F33F8E051/",
+   "region": "europe",
+   "positions": [
+    "senior"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-06-22",
+   "verified": "2026-12-03",
+   "source": "workable"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-bristol-11-january-2027",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Bristol – 11 January 2027",
+   "location": "Bristol",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-bristol-11-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-dublin-15th-december-2026",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Dublin – 15th December 2026",
+   "location": "Dublin",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-dublin-15th-december-2026/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-edinburgh-08-january-2027",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Edinburgh – 08 January 2027",
+   "location": "Edinburgh",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-edinburgh-08-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-manchester-21st-january-2",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Manchester – 21st January 2027",
+   "location": "Manchester",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-manchester-21st-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-porto-14-january-2027",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Porto – 14 January 2027",
+   "location": "Porto",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-porto-14-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-stansted-10th-december-20",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Stansted – 10th December 2026",
+   "location": "Stansted",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-stansted-10th-december-2026/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-cologne",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Cologne",
+   "location": "Cologne",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-cologne/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-dublin",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Dublin",
+   "location": "Dublin",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-dublin-2/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-edinburgh",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Edinburgh",
+   "location": "Edinburgh",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-edinburgh/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-frankfurt-hahn",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Frankfurt Hahn",
+   "location": "Frankfurt Hahn",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-frankfurt-hahn/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-nuremberg",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Nuremberg",
+   "location": "Nuremberg",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-nuremberg-2/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-stansted",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Stansted",
+   "location": "Stansted",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-stansted/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-weeze",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Weeze",
+   "location": "Weeze",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-weeze-2/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "ryanair"
+  },
+  {
+   "id": "sky-express-cabin-crew-member-no-easa-attestation-required",
+   "org": "SKY express",
+   "iata": "GQ",
+   "title": "Cabin Crew Member (no EASA attestation required)",
+   "location": "Athens, Greece",
+   "url": "https://eforms.skyexpress.aero/eforms/ccto_03/224/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "sky-express-senior-cabin-crew-member",
+   "org": "SKY express",
+   "iata": "GQ",
+   "title": "Senior Cabin Crew Member",
+   "location": "Athens, Greece",
+   "url": "https://eforms.skyexpress.aero/eforms/fops_sccm/292/",
+   "region": "europe",
+   "positions": [
+    "senior"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "swiss-cabin-crew-member-base-z-rich-100",
+   "org": "SWISS",
+   "iata": "LX",
+   "title": "Cabin Crew Member Base Zürich (100%)",
+   "location": "Zürich, Switzerland",
+   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=133802",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "sunclass-airlines-sunclass-airlines-s-ker-cabin-crew-till-ar",
+   "org": "Sunclass Airlines",
+   "iata": "DK",
+   "title": "Sunclass Airlines söker Cabin Crew till Arlanda och Landvetter",
+   "location": "—",
+   "url": "https://career.sunclassairlines.dk/jobs/8657835-sunclass-airlines-soker-cabin-crew-till-arlanda-och-landvetter",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "teamtailor"
+  },
+  {
+   "id": "tui-fly-belgium-cabin-crew-members-belgium",
+   "org": "TUI fly Belgium",
+   "iata": "TB",
+   "title": "Cabin Crew Members Belgium",
+   "location": "Zaventem",
+   "url": "https://careers.tuigroup.com/en/job/zaventem/cabin-crew-members-belgium/2937/47281106176",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "tui"
+  },
+  {
+   "id": "wizz-air-cabin-crew-recruitment-day-chisinau-11-december-202",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "Cabin Crew Recruitment Day - Chisinau - 11 December 2026",
+   "location": "Chisinau, MD",
+   "url": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-11-December-2026-2026/1454335233/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "wizz-air-cabin-crew-recruitment-day-chisinau-28-december-202",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "Cabin Crew Recruitment Day - Chisinau - 28 December 2026",
+   "location": "Chisinau, MD",
+   "url": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-28-December-2026-2026/1454337033/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "wizz-air-cabin-crew-recruitment-day-london-luton-28-january-",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "Cabin Crew Recruitment Day - London Luton - 28 January 2027",
+   "location": "Luton, GB",
+   "url": "https://careers.wizzair.com/job/Luton-Cabin-Crew-Recruitment-Day-London-Luton-28-January-2027-LU2-9LY/1458242533/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "wizz-air-cabin-crew-recruitment-day-milan-malpensa-for-milan",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "Cabin Crew Recruitment Day - Milan Malpensa (for Milan) - 11 January 2027",
+   "location": "Ferno, IT",
+   "url": "https://careers.wizzair.com/job/Ferno-Cabin-Crew-Recruitment-Day-Milan-Malpensa-%28for-Milan%29-11-January-2027-21010/1457713633/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "wizz-air-cabin-crew-recruitment-day-rome-fiumicino-for-rome-",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "Cabin Crew Recruitment Day - Rome Fiumicino (for Rome) - 14 January 2027",
+   "location": "Rome, IT",
+   "url": "https://careers.wizzair.com/job/Rome-Cabin-Crew-Recruitment-Day-Rome-Fiumicino-%28for-Rome%29-14-January-2027-00054/1458466733/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "wizz-air-cabin-crew-recruitment-day-tirana-for-tirana-10-dec",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "Cabin Crew Recruitment Day - Tirana (for Tirana) - 10 December 2026",
+   "location": "Rinas, AL",
+   "url": "https://careers.wizzair.com/job/Rinas-Cabin-Crew-Recruitment-Day-Tirana-%28for-Tirana%29-10-December-2026-1504/1461071333/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "wizz-air-cabin-crew-recruitment-day-yerevan-for-yerevan-base",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "Cabin Crew Recruitment Day - Yerevan for Yerevan Base - 17 December 2026",
+   "location": "Yerevan, AM",
+   "url": "https://careers.wizzair.com/job/Yerevan-Cabin-Crew-Recruitment-Day-Yerevan-for-Yerevan-Base-17-December-2026-0010/1461475233/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "emirates-cabin-crew-apply-online-rolling-recruitment",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew – apply online (rolling recruitment)",
+   "location": "Dubai (DXB)",
+   "url": "https://www.emiratesgroupcareers.com/search-and-apply/267/",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "etihad-airways-cabin-crew",
+   "org": "Etihad Airways",
+   "iata": "EY",
+   "title": "Cabin Crew",
+   "location": "Abu Dhabi, AE",
+   "url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000162452866",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-11-19",
+   "verified": "2026-12-03",
+   "source": "smartrecruiters"
+  },
+  {
+   "id": "etihad-airways-cabin-crew-cantonese-speakers",
+   "org": "Etihad Airways",
+   "iata": "EY",
+   "title": "Cabin Crew | Cantonese Speakers",
+   "location": "Abu Dhabi, AE",
+   "url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000160536448",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-11-09",
+   "verified": "2026-12-03",
+   "source": "smartrecruiters"
+  },
+  {
+   "id": "gulf-air-cabin-crew-antalya-turkey",
+   "org": "Gulf Air",
+   "iata": "GF",
+   "title": "Cabin Crew - Antalya, Turkey",
+   "location": "Antalya, Turkey",
+   "url": "https://gulfairgroup.sniperhire.net/vacancy/176531",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "closes": "2026-12-16",
+   "verified": "2026-12-03",
+   "source": "sniperhire"
+  },
+  {
+   "id": "gulf-air-cabin-crew-dubai-uae",
+   "org": "Gulf Air",
+   "iata": "GF",
+   "title": "Cabin Crew - Dubai, UAE",
+   "location": "Dubai, UAE",
+   "url": "https://gulfairgroup.sniperhire.net/vacancy/175924",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "closes": "2026-12-31",
+   "verified": "2026-12-03",
+   "source": "sniperhire"
+  },
+  {
+   "id": "riyadh-air-cabin-crew-recruitment-event-beijing-china",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew - Recruitment Event | Beijing, China",
+   "location": "Beijing, China",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/4688/cabin-crew---recruitment-event-%7c-beijing%2c-china/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-cabin-crew-recruitment-event-dubai-united-arab-em",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew - Recruitment Event | Dubai, United Arab Emirates",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/2535/cabin-crew---recruitment-event-%7c-dubai%2c-united-arab-emirates/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-cabin-crew-recruitment-event-riyadh-saudi-arabia",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew - Recruitment Event | Riyadh, Saudi Arabia",
+   "location": "Riyadh, Saudi Arabia",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/2485/cabin-crew---recruitment-event-%7c-riyadh%2c-saudi-arabia/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-cabin-crew-recruitment-event-shanghai-china",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew - Recruitment Event | Shanghai, China",
+   "location": "Shanghai, China",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/4689/cabin-crew---recruitment-event-%7c-shanghai%2c-china/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-cabin-crew-recruitment-event-jeddah-saudi-arabia",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew Recruitment Event | Jeddah, Saudi Arabia",
+   "location": "Jeddah, Saudi Arabia",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/2340/cabin-crew-recruitment-event-%7c-jeddah%2c-saudi-arabia/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-cabin-supervisor-direct-entry",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Supervisor - Direct Entry",
+   "location": "—",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/2371/cabin-supervisor---direct-entry/job",
+   "region": "middleEast",
+   "positions": [
+    "senior"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-purser-direct-entry",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Purser - Direct Entry",
+   "location": "—",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/2372/purser---direct-entry/job",
+   "region": "middleEast",
+   "positions": [
+    "senior"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-i-nawat-cabin-crew-recruitment-event",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "برنامج نواة للضيافة الجوية I NAWAT Cabin Crew Recruitment Event",
+   "location": "Riyadh",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/4655/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%86%d9%88%d8%a7%d8%a9-%d9%84%d9%84%d8%b6%d9%8a%d8%a7%d9%81%d8%a9-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9-i-nawat-cabin-crew-recruitment-event/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-03",
+   "source": "icims"
+  },
+  {
+   "id": "cathay-pacific-flight-attendant-based-in-hong-kong",
+   "org": "Cathay Pacific",
+   "iata": "CX",
+   "title": "Flight Attendant (Based in Hong Kong)",
+   "location": "Hong Kong (HKG)",
+   "url": "https://careers.cathaypacific.com/en/careers/jobs/hong-kong/flight-attendant-based-in-hong-kong-hong-kong-recruitment-29373",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "emirates-cabin-crew-open-days-assessments-asia-6-upcoming",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – Asia (6 upcoming)",
+   "location": "Kuala Lumpur 07 Dec · Singapore City 09 Dec · Macao 11 Dec · Jakarta 21 Dec · Yerevan 21 Dec · Phnom Penh 22 Dec",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#asia",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2026-12-22",
+   "verified": "2026-12-03",
+   "source": "emirates-events"
+  },
+  {
+   "id": "hk-express-flight-attendant",
+   "org": "HK Express",
+   "iata": "UO",
+   "title": "Flight Attendant",
+   "location": "Hong Kong (HKG)",
+   "url": "https://careers.hkexpress.com/cw/en/job/498117",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "hk-express-flight-attendant-chinese-mainland-recruitment-hon",
+   "org": "HK Express",
+   "iata": "UO",
+   "title": "Flight Attendant – Chinese Mainland recruitment (Hong Kong base)",
+   "location": "Chinese Mainland → HKG",
+   "url": "https://careers.hkexpress.com/cw/en/job/498141",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "scoot-cabin-crew-part-time-scheme-based-in-singapore-sg-asse",
+   "org": "Scoot",
+   "iata": "TR",
+   "title": "Cabin Crew (Part-Time Scheme) - Based in Singapore (SG Assessment Centre - 2026)",
+   "location": "Singapore HQ",
+   "url": "https://flyscoot.wd102.myworkdayjobs.com/en-US/ScootExternalCareers/job/Singapore-HQ/Cabin-Crew--Part-time-Scheme----Based-in-Singapore--SG-Assessment-Centre---2025-_R0005036",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "workday"
+  },
+  {
+   "id": "scoot-cabin-crew-based-in-singapore-sg-assessment-centre-202",
+   "org": "Scoot",
+   "iata": "TR",
+   "title": "Cabin Crew - Based in Singapore (SG Assessment Centre - 2026)",
+   "location": "Singapore HQ",
+   "url": "https://flyscoot.wd102.myworkdayjobs.com/en-US/ScootExternalCareers/job/Singapore-HQ/Cabin-Crew---Based-in-Singapore--SG-Assessment-Centre---FY2526-_R0005045",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "workday"
+  },
+  {
+   "id": "singapore-airlines-cabin-crew-malaysia",
+   "org": "Singapore Airlines",
+   "iata": "SQ",
+   "title": "Cabin Crew (Malaysia)",
+   "location": "Malaysia",
+   "url": "https://careers.singaporeair.com/sia/job/Cabin-Crew-%28Malaysia%29/19631444/",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "singapore-airlines-cabin-crew-singapore",
+   "org": "Singapore Airlines",
+   "iata": "SQ",
+   "title": "Cabin Crew (Singapore)",
+   "location": "Singapore",
+   "url": "https://careers.singaporeair.com/sia/job/Cabin-Crew-%28Singapore%29/19553544/",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "successfactors"
+  },
+  {
+   "id": "vietjet-aoc-online-interview-experienced-cabin-crew-recruitm",
+   "org": "Vietjet",
+   "iata": "VJ",
+   "title": "AOC - Online Interview - Experienced Cabin Crew Recruitment (Dec 2026)",
+   "location": "Vietnam",
+   "url": "https://jobs.vietjetair.com/Jobs/Vacancy/3262",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2026-12-31",
+   "verified": "2026-12-03",
+   "source": "vietjet"
+  },
+  {
+   "id": "vietjet-initial-cabin-crew-career-day-ha-noi-19-dec-2026",
+   "org": "Vietjet",
+   "iata": "VJ",
+   "title": "Initial Cabin Crew Career Day - Ha Noi (19 Dec, 2026)",
+   "location": "Vietnam",
+   "url": "https://jobs.vietjetair.com/Jobs/Vacancy/3174",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2026-12-19",
+   "verified": "2026-12-03",
+   "source": "vietjet"
+  },
+  {
+   "id": "vietjet-initial-cabin-crew-career-day-ho-chi-minh-5-dec-2026",
+   "org": "Vietjet",
+   "iata": "VJ",
+   "title": "Initial Cabin Crew Career Day - Ho Chi Minh (5 Dec, 2026)",
+   "location": "Vietnam",
+   "url": "https://jobs.vietjetair.com/Jobs/Vacancy/3173",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2026-12-05",
+   "verified": "2026-12-03",
+   "source": "vietjet"
+  },
+  {
+   "id": "emirates-cabin-crew-open-days-assessments-oceania-6-upcoming",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – Oceania (6 upcoming)",
+   "location": "Perth 04 Dec · Adelaide 06 Dec · Auckland 07 Dec · Melbourne 09 Dec · Gold Coast 15 Dec · Sydney 17 Dec",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#oceania",
+   "region": "oceania",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2026-12-17",
+   "verified": "2026-12-03",
+   "source": "emirates-events"
+  },
+  {
+   "id": "qantas-group-jetconnect-jetconnect-cabin-crew-expression-of-",
+   "org": "Qantas Group · Jetconnect",
+   "iata": "QF",
+   "title": "Jetconnect Cabin Crew - Expression of Interest",
+   "location": "Auckland, NZ",
+   "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001611331",
+   "region": "oceania",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-11-27",
+   "verified": "2026-12-03",
+   "source": "smartrecruiters"
+  },
+  {
+   "id": "virgin-australia-cabin-crew-perth",
+   "org": "Virgin Australia",
+   "iata": "VA",
+   "title": "Cabin Crew – Perth",
+   "location": "Perth, WA, Australia",
+   "url": "https://careers.virginaustralia.com/jobs/cabin-crew-perth-wa-australia-6eb698cf-3c4a-416c-8865-6a79421024f0",
+   "region": "oceania",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "emirates-cabin-crew-open-days-assessments-africa-6-upcoming",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – Africa (6 upcoming)",
+   "location": "Cape Town 03 Dec · Mauritius 03 Dec · Durban 08 Dec · Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
+   "region": "africa",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2026-12-20",
+   "verified": "2026-12-03",
+   "source": "emirates-events"
+  },
+  {
+   "id": "breeze-airways-breeze-airways-flight-attendant-pt-bdl",
+   "org": "Breeze Airways",
+   "iata": "MX",
+   "title": "Breeze Airways Flight Attendant- PT BDL",
+   "location": "Bradley International Airport",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100006",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "workday"
+  },
+  {
+   "id": "breeze-airways-breeze-airways-flight-attendant-pt-cak",
+   "org": "Breeze Airways",
+   "iata": "MX",
+   "title": "Breeze Airways Flight Attendant- PT CAK",
+   "location": "Akron-Canton Airport",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100007",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "workday"
+  },
+  {
+   "id": "breeze-airways-breeze-airways-flight-attendant-pt-fll",
+   "org": "Breeze Airways",
+   "iata": "MX",
+   "title": "Breeze Airways Flight Attendant- PT FLL",
+   "location": "Fort Lauderdale Airport",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Fort-Lauderdale-Airport/Breeze-Airways-Flight-Attendant--PT-FLL_JR100008",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "workday"
+  },
+  {
+   "id": "breeze-airways-breeze-airways-flight-attendant-pt-msy",
+   "org": "Breeze Airways",
+   "iata": "MX",
+   "title": "Breeze Airways Flight Attendant- PT MSY",
+   "location": "Louis Armstrong New Orleans International Airport",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100009",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "workday"
+  },
+  {
+   "id": "breeze-airways-breeze-airways-flight-attendant-pt-pvd",
+   "org": "Breeze Airways",
+   "iata": "MX",
+   "title": "Breeze Airways Flight Attendant- PT PVD",
+   "location": "Rhode Island T.F. Green International Airport",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100011",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "workday"
+  },
+  {
+   "id": "emirates-cabin-crew-open-days-assessments-north-america-5-up",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – North America (5 upcoming)",
+   "location": "Miami 04 Dec · Dallas 09 Dec · Los Angeles 11 Dec · Vancouver 17 Dec · Mexico City 19 Dec",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#north-america",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2026-12-19",
+   "verified": "2026-12-03",
+   "source": "emirates-events"
+  },
+  {
+   "id": "emirates-cabin-crew-open-days-assessments-south-america-3-up",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – South America (3 upcoming)",
+   "location": "Sao Paulo 12 Dec · Sao Paulo 13 Dec · Buenos Aires 30 Jan",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#south-america",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-30",
+   "verified": "2026-12-03",
+   "source": "emirates-events"
+  },
+  {
+   "id": "envoy-air-flight-attendant",
+   "org": "Envoy Air",
+   "iata": "MQ",
+   "title": "Flight Attendant",
+   "location": "Dallas-Fort Worth (DFW), USA",
+   "url": "https://careers-envoyair.icims.com/jobs/12624/flight-attendant/job",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  },
+  {
+   "id": "porter-airlines-bilingual-flight-attendant-ottawa-base-yow",
+   "org": "Porter Airlines",
+   "iata": "PD",
+   "title": "Bilingual Flight Attendant – Ottawa Base (YOW)",
+   "location": "Ottawa, Canada",
+   "url": "https://careers.flyporter.com/jobs/5453?lang=en-us",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
+  }
+ ]
+}
