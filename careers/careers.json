@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T11:52:33Z",
+ "generatedAt": "2026-12-03T14:29:01Z",
  "verifiedOn": "2026-12-03",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 105,
- "acmiCount": 6,
+ "count": 184,
+ "acmiCount": 5,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -30,23 +30,6 @@
    "title": "Airbus Cabin Attendants (Copenhagen base)",
    "location": "Copenhagen, Denmark",
    "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "acmi",
-   "isAcmi": true,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "curated"
-  },
-  {
-   "id": "enter-air-junior-cabin-crew-m-odszy-cz-onek-personelu-pok-ad",
-   "org": "Enter Air",
-   "iata": "E4",
-   "title": "Junior Cabin Crew (Młodszy Członek Personelu Pokładowego)",
-   "location": "Warsaw · Katowice · Poznań · Wrocław · Gdańsk",
-   "url": "https://fly.enterair.pl/kariera/cabin-crew/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -124,6 +107,72 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "successfactors"
+  },
+  {
+   "id": "ascend-airways-ascend-airways-cabin-crew-london-gatwick",
+   "org": "Ascend Airways",
+   "title": "Ascend Airways Cabin Crew – London Gatwick",
+   "location": "London Gatwick",
+   "url": "https://careers.aviasg.com/en/aviation-jobs/ascend-airways/cabin-crew-members",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "cabincrewwings"
+  },
+  {
+   "id": "astonjet-vip-flight-attendant-cessna-citation-latitude",
+   "org": "Astonjet",
+   "title": "VIP Flight Attendant – Cessna Citation Latitude",
+   "location": "Flexible / home-based",
+   "url": "https://careers.astonjet.com/o/vip-flight-attendant-cessna-citation-latitude-3",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "astonjet-vip-flight-attendant-global-7500",
+   "org": "Astonjet",
+   "title": "VIP Flight Attendant – Global 7500",
+   "location": "Flexible / home-based",
+   "url": "https://careers.astonjet.com/o/vip-flight-attendant-global-7500",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "bluebird-airways-cabin-crew-greece",
+   "org": "Bluebird Airways",
+   "title": "Cabin Crew - Greece",
+   "location": "Greece",
+   "url": "https://www.bluebirdair.com/About-us/Careers#cabin-crew-greece",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "buzz-buzz-cabin-crew-recruitment-day-katowice-14th-january-2",
@@ -398,6 +447,57 @@
    "source": "ryanair"
   },
   {
+   "id": "comlux-aviation-vip-cabin-crew-member",
+   "org": "Comlux Aviation",
+   "title": "VIP Cabin Crew Member",
+   "location": "Tashkent, Uzbekistan",
+   "url": "https://comlux.bamboohr.com/careers/166",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "comlux-aviation-vvip-cabin-crew-member-bombardier-global-fle",
+   "org": "Comlux Aviation",
+   "title": "VVIP Cabin Crew Member - Bombardier Global Fleet",
+   "location": "Dubai, Dubai South",
+   "url": "https://comlux.bamboohr.com/careers/195",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "comlux-aviation-vvip-cabin-crew-dubai-base",
+   "org": "Comlux Aviation",
+   "title": "VVIP Cabin Crew – Dubai Base",
+   "location": "Dubai, Dubai South",
+   "url": "https://comlux.bamboohr.com/careers/178",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "emirates-cabin-crew-open-days-assessments-europe-58-upcoming",
    "org": "Emirates",
    "iata": "EK",
@@ -414,6 +514,23 @@
    "closes": "2027-01-06",
    "verified": "2026-12-03",
    "source": "emirates-events"
+  },
+  {
+   "id": "enter-air-junior-cabin-crew-m-odszy-cz-onek-personelu-pok-ad",
+   "org": "Enter Air",
+   "iata": "E4",
+   "title": "Junior Cabin Crew (Młodszy Członek Personelu Pokładowego)",
+   "location": "Warsaw · Katowice · Poznań · Wrocław · Gdańsk",
+   "url": "https://fly.enterair.pl/kariera/cabin-crew/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "curated"
   },
   {
    "id": "eurowings-cabin-crew-member-with-flying-experience",
@@ -469,10 +586,9 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
-   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -481,7 +597,143 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-03",
-   "source": "workday"
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "global-jet-luxembourg-vip-flight-attendant",
+   "org": "Global Jet Luxembourg",
+   "title": "VIP Flight Attendant",
+   "location": "Flexible / home-based",
+   "url": "https://globaljetluxembourg.recruitee.com/o/vip-flight-attendant-10",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "global-jet-luxembourg-vip-flight-attendant-denmark-based",
+   "org": "Global Jet Luxembourg",
+   "title": "VIP Flight Attendant - Denmark based",
+   "location": "Flexible / home-based",
+   "url": "https://globaljetluxembourg.recruitee.com/o/vip-flight-attendant-denmark-based",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "global-jet-luxembourg-vip-flight-attendant-french-speaker",
+   "org": "Global Jet Luxembourg",
+   "title": "VIP Flight Attendant - French speaker",
+   "location": "Flexible / home-based",
+   "url": "https://globaljetluxembourg.recruitee.com/o/vip-flight-attendant-french",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "global-jet-luxembourg-vip-flight-attendant-geneva-based",
+   "org": "Global Jet Luxembourg",
+   "title": "VIP Flight Attendant - Geneva based",
+   "location": "Flexible / home-based",
+   "url": "https://globaljetluxembourg.recruitee.com/o/vip-flight-attendant-geneva-based-2-5",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "global-jet-luxembourg-vip-flight-attendant-nice-based",
+   "org": "Global Jet Luxembourg",
+   "title": "VIP Flight Attendant - Nice based",
+   "location": "Flexible / home-based",
+   "url": "https://globaljetluxembourg.recruitee.com/o/vip-flight-attendant-nice",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "global-jet-luxembourg-vip-flight-attendant-russian-speaker",
+   "org": "Global Jet Luxembourg",
+   "title": "VIP Flight Attendant - Russian speaker",
+   "location": "Flexible / home-based",
+   "url": "https://globaljetluxembourg.recruitee.com/o/vip-flight-attendant-russianspeaker",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jet-aviation-cabin-attendant-gulfstream-700-toluca-mexico-tl",
+   "org": "Jet Aviation",
+   "title": "Cabin Attendant - Gulfstream 700 - Toluca, Mexico (TLC) · VIP",
+   "location": "US",
+   "url": "https://jobs.jetaviation.com/job/Cabin-Attendant-Gulfstream-700-Toluca%2C-Mexico-%28TLC%29/1369464757/",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jet-aviation-vip-cabin-attendant-bratislava-based",
+   "org": "Jet Aviation",
+   "title": "VIP Cabin Attendant - Bratislava Based",
+   "location": "Kloten, Zurich, CH",
+   "url": "https://jobs.jetaviation.com/job/Kloten-VIP-Cabin-Attendant-Bratislava-Based-Zuri-8302/1330545957/",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "jet2-cabin-crew-belfast",
@@ -501,6 +753,38 @@
    "source": "jet2"
   },
   {
+   "id": "jet2-cabin-crew-birmingham",
+   "org": "Jet2",
+   "title": "Cabin Crew - Birmingham",
+   "location": "Birmingham Airport",
+   "url": "https://jet2careers.com/vacancy/7719/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jet2-cabin-crew-bournemouth",
+   "org": "Jet2",
+   "title": "Cabin Crew - Bournemouth",
+   "location": "Bournemouth Airport",
+   "url": "https://jet2careers.com/vacancy/7720/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "jet2-cabin-crew-bristol",
    "org": "Jet2",
    "iata": "LS",
@@ -518,6 +802,22 @@
    "source": "jet2"
   },
   {
+   "id": "jet2-cabin-crew-east-midlands",
+   "org": "Jet2",
+   "title": "Cabin Crew - East Midlands",
+   "location": "East Midlands Airport",
+   "url": "https://jet2careers.com/vacancy/7788/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "klm-cityhopper-cabin-attendant-klm-cityhopper-2027",
    "org": "KLM Cityhopper",
    "iata": "WA",
@@ -533,6 +833,24 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "successfactors"
+  },
+  {
+   "id": "km-malta-airlines-cabin-crew",
+   "org": "KM Malta Airlines",
+   "iata": "KM",
+   "title": "Cabin Crew",
+   "location": "Luqa, Malta",
+   "url": "https://km-malta-airlines-limited.indigo.jobs/jobs/cabin-crew-4837",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-12-03",
+   "verified": "2026-12-03",
+   "source": "indigo"
   },
   {
    "id": "la-compagnie-purser-capo-cabina",
@@ -654,6 +972,23 @@
    "source": "curated"
   },
   {
+   "id": "luxaviation-group-cabin-attendant-vip",
+   "org": "Luxaviation Group",
+   "title": "Cabin Attendant · VIP",
+   "location": "Dubai",
+   "url": "https://luxaviation.bamboohr.com/careers/455",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "marabu-airlines-cabin-crew-flight-attendant-m-f-d",
    "org": "Marabu Airlines",
    "iata": "DI",
@@ -706,6 +1041,38 @@
    "posted": "2026-06-22",
    "verified": "2026-12-03",
    "source": "workable"
+  },
+  {
+   "id": "ryanair-cabin-crew-madrid-spain",
+   "org": "Ryanair",
+   "title": "Cabin Crew - Madrid, Spain",
+   "location": "Madrid, Spain",
+   "url": "https://apply.workable.com/j/C3E5CF3E8A",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "ryanair-cabin-crew-shannon-ireland",
+   "org": "Ryanair",
+   "title": "Cabin Crew - Shannon, Ireland",
+   "location": "Shannon Airport, Ireland",
+   "url": "https://apply.workable.com/j/1DB87C4C02",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "ryanair-cabin-crew-recruitment-day-bristol-11-january-2027",
@@ -997,6 +1364,72 @@
    "source": "teamtailor"
   },
   {
+   "id": "tag-aviation-corporate-flight-attendant-hong-kong-vip",
+   "org": "TAG Aviation",
+   "title": "Corporate Flight Attendant - Hong Kong · VIP",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://career.tagaviation.com/o/corporate-flight-attendant-hong-kong-5",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "tag-aviation-freelance-crew-flight-attendant-multiple-locati",
+   "org": "TAG Aviation",
+   "title": "Freelance Crew - Flight Attendant - Multiple Locations · VIP",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://career.tagaviation.com/o/freelance-crew-flight-attendant-multiple-locations",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "tui-cabin-crew-members-belgium",
+   "org": "TUI",
+   "title": "Cabin Crew Members Belgium",
+   "location": "Zaventem, BEL",
+   "url": "https://careers.tuigroup.com/en/job/zaventem/cabin-crew-members-belgium/3118/47281170496",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "tui-student-job-cabin-crew-member-belgium",
+   "org": "TUI",
+   "title": "Student Job - Cabin Crew Member Belgium",
+   "location": "Zaventem, BEL",
+   "url": "https://careers.tuigroup.com/en/job/zaventem/student-job-cabin-crew-member-belgium/3118/46859172672",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "tui-fly-belgium-cabin-crew-members-belgium",
    "org": "TUI fly Belgium",
    "iata": "TB",
@@ -1012,6 +1445,22 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "tui"
+  },
+  {
+   "id": "transavia-cabin-attendant-bij-transavia",
+   "org": "Transavia",
+   "title": "Cabin Attendant bij Transavia",
+   "location": "Schiphol, NL",
+   "url": "https://www.youngcapital.nl/vacatures/8194787-word-cabin-attendant-bij-transavia-in-amsterdam",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "vistajet-cabin-host-hostess-europe-vip",
@@ -1238,6 +1687,145 @@
    "source": "sniperhire"
   },
   {
+   "id": "kuwait-airways-cabin-crew-indonesia-recruitment-for-indonesi",
+   "org": "Kuwait Airways",
+   "iata": "KU",
+   "title": "Cabin Crew - Indonesia Recruitment (For Indonesian nationals)",
+   "location": "Kuwait",
+   "url": "https://recruitcrm.io/apply/17634545460710021393and",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2025-11-18",
+   "verified": "2026-12-03",
+   "source": "meccti"
+  },
+  {
+   "id": "kuwait-airways-cabin-crew-morocco-recruitment-for-moroccan-n",
+   "org": "Kuwait Airways",
+   "iata": "KU",
+   "title": "Cabin Crew - Morocco Recruitment (For Moroccan nationals)",
+   "location": "Kuwait",
+   "url": "https://recruitcrm.io/apply/17630074135420021393tyF",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2025-11-13",
+   "verified": "2026-12-03",
+   "source": "meccti"
+  },
+  {
+   "id": "kuwait-airways-cabin-crew-vietnam-recruitment-for-vietnam-na",
+   "org": "Kuwait Airways",
+   "iata": "KU",
+   "title": "Cabin Crew - Vietnam Recruitment (For Vietnam nationals)",
+   "location": "Kuwait",
+   "url": "https://recruitcrm.io/apply/17630067890580021393cEs",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2025-11-13",
+   "verified": "2026-12-03",
+   "source": "meccti"
+  },
+  {
+   "id": "meccti-for-a-kuwait-based-airline-cabin-crew-kyrgyzstan-recr",
+   "org": "MECCTI (for a Kuwait-based airline)",
+   "title": "Cabin Crew - Kyrgyzstan Recruitment (For Kyrgyzstan nationals)",
+   "location": "Kuwait",
+   "url": "https://recruitcrm.io/apply/17706231892090021393Dnf",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-02-09",
+   "verified": "2026-12-03",
+   "source": "meccti"
+  },
+  {
+   "id": "meccti-for-a-kuwait-based-airline-cabin-crew-russia-recruitm",
+   "org": "MECCTI (for a Kuwait-based airline)",
+   "title": "Cabin Crew - Russia Recruitment (For Russian nationals)",
+   "location": "Kuwait",
+   "url": "https://recruitcrm.io/apply/17706227918410021393tJM",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-02-09",
+   "verified": "2026-12-03",
+   "source": "meccti"
+  },
+  {
+   "id": "meccti-for-a-kuwait-based-airline-cabin-crew-sri-lanka-recru",
+   "org": "MECCTI (for a Kuwait-based airline)",
+   "title": "Cabin Crew - Sri Lanka Recruitment (For Sri Lankan nationals)",
+   "location": "Kuwait",
+   "url": "https://recruitcrm.io/apply/17706330372240021393Fjs",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-02-09",
+   "verified": "2026-12-03",
+   "source": "meccti"
+  },
+  {
+   "id": "meccti-for-a-kuwait-based-airline-cabin-crew-turkey-recruitm",
+   "org": "MECCTI (for a Kuwait-based airline)",
+   "title": "Cabin Crew - Turkey Recruitment (Turkish citizens and nationals)",
+   "location": "Kuwait",
+   "url": "https://recruitcrm.io/apply/17876513526610021393Onz",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-08-25",
+   "verified": "2026-12-03",
+   "source": "meccti"
+  },
+  {
+   "id": "meccti-for-a-kuwait-based-airline-cabin-crew-uzbekistan-recr",
+   "org": "MECCTI (for a Kuwait-based airline)",
+   "title": "Cabin Crew - Uzbekistan Recruitment (For Uzbekistan nationals)",
+   "location": "Kuwait",
+   "url": "https://recruitcrm.io/apply/17706222725080021393YhL",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-02-09",
+   "verified": "2026-12-03",
+   "source": "meccti"
+  },
+  {
    "id": "riyadh-air-cabin-crew-recruitment-event-beijing-china",
    "org": "Riyadh Air",
    "iata": "RX",
@@ -1374,6 +1962,39 @@
    "source": "icims"
   },
   {
+   "id": "rotana-jet-cabin-crew-vip",
+   "org": "Rotana Jet",
+   "title": "Cabin crew · VIP",
+   "location": "Abu Dhabi, AE",
+   "url": "https://rotanajet.com/careers-1#cabin-crew",
+   "region": "middleEast",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "airasia-airasia-allstars-cabin-crew",
+   "org": "AirAsia",
+   "title": "AirAsia Allstars Cabin Crew",
+   "location": "Kuala Lumpur, MY",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeEff-cKKQc-f4_TDtBNuG-zEluL4VIRwhi-aJE2HiFbYfxnA/viewform?usp=sharing&ouid=100300606072591608736",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "cathay-pacific-flight-attendant-based-in-hong-kong",
    "org": "Cathay Pacific",
    "iata": "CX",
@@ -1441,6 +2062,40 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "curated"
+  },
+  {
+   "id": "jet-aviation-cabin-attendant-g7500-japan-korea-based-vip",
+   "org": "Jet Aviation",
+   "title": "Cabin Attendant G7500 (Japan/Korea-Based) · VIP",
+   "location": "Kowloon, HK",
+   "url": "https://jobs.jetaviation.com/job/Kowloon-Cabin-Attendant-G7500-%28JapanKorea-Based%29/1376498257/",
+   "region": "asia",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jet-aviation-cabin-attendant-vip",
+   "org": "Jet Aviation",
+   "title": "Cabin Attendant · VIP",
+   "location": "Singapore, SG",
+   "url": "https://jobs.jetaviation.com/job/Singapore-Cabin-Attendant-797520/1372396257/",
+   "region": "asia",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "scoot-cabin-crew-part-time-scheme-based-in-singapore-sg-asse",
@@ -1565,6 +2220,22 @@
    "source": "vietjet"
   },
   {
+   "id": "airnorth-airnorth-cabin-crew-darwin-and-perth",
+   "org": "Airnorth",
+   "title": "Airnorth Cabin Crew - Darwin and Perth",
+   "location": "2 Locations",
+   "url": "https://bristow.wd1.myworkdayjobs.com/AIRNORTH/job/Asia-Pacific--Australia--Northern-Territory--Darwin--Airnorth/Airnorth-Cabin-Crew---Darwin-and-Perth_R-0005890",
+   "region": "oceania",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "emirates-cabin-crew-open-days-assessments-oceania-6-upcoming",
    "org": "Emirates",
    "iata": "EK",
@@ -1581,24 +2252,6 @@
    "closes": "2026-12-17",
    "verified": "2026-12-03",
    "source": "emirates-events"
-  },
-  {
-   "id": "qantas-group-jetconnect-jetconnect-cabin-crew-expression-of-",
-   "org": "Qantas Group · Jetconnect",
-   "iata": "QF",
-   "title": "Jetconnect Cabin Crew - Expression of Interest",
-   "location": "Auckland, NZ",
-   "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001611331",
-   "region": "oceania",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "posted": "2026-11-27",
-   "verified": "2026-12-03",
-   "source": "smartrecruiters"
   },
   {
    "id": "virgin-australia-cabin-crew-perth",
@@ -1634,6 +2287,38 @@
    "closes": "2026-12-20",
    "verified": "2026-12-03",
    "source": "emirates-events"
+  },
+  {
+   "id": "avelo-airlines-flight-attendant",
+   "org": "Avelo Airlines",
+   "title": "Flight Attendant",
+   "location": "New Haven, CT",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672095",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "avelo-airlines-flight-attendant",
+   "org": "Avelo Airlines",
+   "title": "Flight Attendant",
+   "location": "Wilmington, DE",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672064",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-bdl",
@@ -1721,6 +2406,22 @@
    "source": "workday"
   },
   {
+   "id": "copa-airlines-tripulante-de-cabina",
+   "org": "Copa Airlines",
+   "title": "Tripulante de Cabina",
+   "location": "Panama",
+   "url": "https://ejom.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/12318",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "emirates-cabin-crew-open-days-assessments-north-america-5-up",
    "org": "Emirates",
    "iata": "EK",
@@ -1774,6 +2475,314 @@
    "source": "curated"
   },
   {
+   "id": "globalx-flight-attendant",
+   "org": "GlobalX",
+   "title": "Flight Attendant",
+   "location": "El Paso, TX, US",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ad752d0-c351-4566-8bab-f4d900fc65c3&ccId=19000101_000001&jobId=569994&lang=en_US",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "globalx-flight-attendant",
+   "org": "GlobalX",
+   "title": "Flight Attendant",
+   "location": "Miami, FL, US",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ad752d0-c351-4566-8bab-f4d900fc65c3&ccId=19000101_000001&jobId=569931&lang=en_US",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "gojet-airlines-flight-attendant-ewr",
+   "org": "GoJet Airlines",
+   "title": "FLIGHT ATTENDANT EWR",
+   "location": "GOJ Inflight - EWR, Newark, NJ, US",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a7828c0b-d30d-40a2-a3ee-61c80628985c&ccId=19000101_000001&jobId=472218&lang=en_US",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "gojet-airlines-flight-attendant-iad",
+   "org": "GoJet Airlines",
+   "title": "FLIGHT ATTENDANT IAD",
+   "location": "GOJ Inflight - IAD, Sterling, VA, US",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a7828c0b-d30d-40a2-a3ee-61c80628985c&ccId=19000101_000001&jobId=472219&lang=en_US",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "gojet-airlines-flight-attendant-iah",
+   "org": "GoJet Airlines",
+   "title": "FLIGHT ATTENDANT IAH",
+   "location": "Houston, TX, US",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a7828c0b-d30d-40a2-a3ee-61c80628985c&ccId=19000101_000001&jobId=569692&lang=en_US",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "gojet-airlines-flight-attendant-ord",
+   "org": "GoJet Airlines",
+   "title": "FLIGHT ATTENDANT ORD",
+   "location": "GOJ Inflight - ORD, Chicago, IL, US",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a7828c0b-d30d-40a2-a3ee-61c80628985c&ccId=19000101_000001&jobId=472216&lang=en_US",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "gojet-airlines-flight-attendant-stl",
+   "org": "GoJet Airlines",
+   "title": "FLIGHT ATTENDANT STL",
+   "location": "GOJ Inflight - STL, St. Louis, MO, US",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a7828c0b-d30d-40a2-a3ee-61c80628985c&ccId=19000101_000001&jobId=471713&lang=en_US",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "hawaiian-airlines-hawaiian-airlines-flight-attendant-greek-l",
+   "org": "Hawaiian Airlines",
+   "title": "Hawaiian Airlines Flight Attendant Greek Language Qualified",
+   "location": "Honolulu, HI",
+   "url": "https://careers.alaskaair.com/honolulu-hi/hawaiian-airlines-flight-attendant-greek-language-qualified/6682210B417C4AC8B7D13D8BDEF85E19/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "hawaiian-airlines-hawaiian-airlines-flight-attendant-greek-l",
+   "org": "Hawaiian Airlines",
+   "title": "Hawaiian Airlines Flight Attendant Greek Language Qualified",
+   "location": "Los Angeles, CA",
+   "url": "https://careers.alaskaair.com/los-angeles-ca/hawaiian-airlines-flight-attendant-greek-language-qualified/AC9D3A72B3B542E4A3E8B096350BF061/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "hawaiian-airlines-hawaiian-airlines-flight-attendant-greek-l",
+   "org": "Hawaiian Airlines",
+   "title": "Hawaiian Airlines Flight Attendant Greek Language Qualified",
+   "location": "Seattle, WA",
+   "url": "https://careers.alaskaair.com/seattle-wa/hawaiian-airlines-flight-attendant-greek-language-qualified/05CD0C80DAA34EEFA521E98BC8677447/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jet-aviation-cabin-attendant-global-8000-bradley-ct-vip",
+   "org": "Jet Aviation",
+   "title": "Cabin Attendant - Global 8000 (Bradley, CT) · VIP",
+   "location": "Windsor Locks, CT, US",
+   "url": "https://jobs.jetaviation.com/job/Windsor-Locks-Cabin-Attendant-Global-8000-%28Bradley%2C-CT%29-CT-6096/1378981257/",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jet-aviation-vip-cabin-attendant-global-8000-miami-fl-tmb",
+   "org": "Jet Aviation",
+   "title": "VIP Cabin Attendant - Global 8000 - Miami, FL (TMB)",
+   "location": "Miami, FL, US",
+   "url": "https://jobs.jetaviation.com/job/Miami-VIP-Cabin-Attendant-Global-8000-Miami%2C-FL-%28TMB%29-FL-33186/1377859157/",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jetsmart-tripulante-de-cabina-argentina",
+   "org": "JetSMART",
+   "title": "TRIPULANTE DE CABINA - ARGENTINA",
+   "location": "AR, Buenos Air",
+   "url": "https://recruitment.jetsmart.net/job/TRIPULANTE-DE-CABINA-ARGENTINA-Buenos-Air/1333844662/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jetsmart-tripulante-de-cabina-colombia",
+   "org": "JetSMART",
+   "title": "TRIPULANTE DE CABINA - COLOMBIA",
+   "location": "CO, Medellín (",
+   "url": "https://recruitment.jetsmart.net/job/Medellin-TRIPULANTE-DE-CABINA-COLOMBIA-Medell%C3%ADn-%28/1337292562/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jetsmart-tripulante-de-cabina-per",
+   "org": "JetSMART",
+   "title": "TRIPULANTE DE CABINA PERÚ",
+   "location": "PE, Lima (1004",
+   "url": "https://recruitment.jetsmart.net/job/Lima-TRIPULANTE-DE-CABINA-PER%C3%9A-Lima-%281004/1338526562/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "netjets-cabin-attendant-gulfstream-g550-vip",
+   "org": "NetJets",
+   "title": "Cabin Attendant Gulfstream G550 · VIP",
+   "location": "Las Vegas, NV, US",
+   "url": "https://netjets.jobs.hr.cloud.sap/ejm/job/Las-Vegas-Cabin-Attendant-Gulfstream-G550-NV-89169/1430821800/",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "netjets-flight-attendant-njus-vip",
+   "org": "NetJets",
+   "title": "Flight Attendant (NJUS) · VIP",
+   "location": "US",
+   "url": "https://netjets.jobs.hr.cloud.sap/us/job/Flight-Attendant-%28NJUS%29/1455123000/",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "psa-airlines-flight-attendant",
+   "org": "PSA Airlines",
+   "title": "Flight Attendant",
+   "location": "Charlotte | US-VA-Arlington | US-TX-Dallas | US-OH-Vandalia | US-PA-Philadelphia, NC, US",
+   "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant-trainee/job",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "porter-airlines-bilingual-flight-attendant-toronto-base-yto",
+   "org": "Porter Airlines",
+   "title": "Bilingual Flight Attendant - Toronto Base (YTO)",
+   "location": "Toronto, Canada",
+   "url": "https://careers.flyporter.com/jobs/5456?lang=en-us",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "porter-airlines-bilingual-flight-attendant-ottawa-base-yow",
    "org": "Porter Airlines",
    "iata": "PD",
@@ -1789,6 +2798,306 @@
    "kind": "posting",
    "verified": "2026-12-03",
    "source": "curated"
+  },
+  {
+   "id": "skywest-airlines-flight-attendant",
+   "org": "SkyWest Airlines",
+   "title": "Flight Attendant",
+   "location": "Salt Lake City, Utah; Colorado Springs, Colorado; Denver, Colorado; Fresno, California; Houston, Texas; Los Angeles, California; Minneapolis, Minnesota; Chicago, Illinois; Palm Springs, California; Phoenix, Arizona; Portland, Oregon; San Francisco, California; Seattle/Tacoma, Washington; Salt Lake City, Utah; Tucson, Arizona; Detroit, Michigan; Boise, Idaho; San Diego, California; Dallas/Fort Worth, Texas; Atlanta, Georgia; Milwaukee, Wisconsin",
+   "url": "https://jobs.skywest.com/jobs/17176?lang=en-us",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-flight-attendant-vip",
+   "org": "Solairus Aviation",
+   "title": "Flight Attendant · VIP",
+   "location": "US",
+   "url": "https://careers-solairus.icims.com/jobs/1018/flight-attendant/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-global-6000-flight-attendant-hayward-ca-vi",
+   "org": "Solairus Aviation",
+   "title": "Global 6000 Flight Attendant - Hayward, CA · VIP",
+   "location": "Hayward, CA, US",
+   "url": "https://careers-solairus.icims.com/jobs/2147/global-6000-flight-attendant---hayward%2c-ca/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-global-8000-flight-attendant-van-nuys-ca-v",
+   "org": "Solairus Aviation",
+   "title": "Global 8000 Flight Attendant - Van Nuys, CA · VIP",
+   "location": "Van Nuys, CA, US",
+   "url": "https://careers-solairus.icims.com/jobs/2334/global-8000-flight-attendant---van-nuys%2c-ca/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-global-express-flight-attendant-orange-cou",
+   "org": "Solairus Aviation",
+   "title": "Global Express Flight Attendant - Orange County, CA · VIP",
+   "location": "Santa Ana, CA, US",
+   "url": "https://careers-solairus.icims.com/jobs/2397/global-express-flight-attendant---orange-county%2c-ca/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-gulfstream-g600-g800-flight-attendant-san-",
+   "org": "Solairus Aviation",
+   "title": "Gulfstream G600 & G800 Flight Attendant - San Jose CA · VIP",
+   "location": "San Jose, CA, US",
+   "url": "https://careers-solairus.icims.com/jobs/1971/gulfstream-g600-%26-g800-flight-attendant---san-jose-ca/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-gulfstream-g650-flight-attendant-scottsdal",
+   "org": "Solairus Aviation",
+   "title": "Gulfstream G650 Flight Attendant - Scottsdale, AZ · VIP",
+   "location": "Scottsdale, AZ, US",
+   "url": "https://careers-solairus.icims.com/jobs/1962/gulfstream-g650-flight-attendant---scottsdale%2c-az/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-gulfstream-g650-g700-flight-attendant-van-",
+   "org": "Solairus Aviation",
+   "title": "Gulfstream G650/G700 Flight Attendant - Van Nuys, CA & Ronkonkoma, NY · VIP",
+   "location": "Van Nuys, CA, US",
+   "url": "https://careers-solairus.icims.com/jobs/2328/gulfstream-g650-g700-flight-attendant---van-nuys%2c-ca-%26-ronkonkoma%2c-ny/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-gulfstream-g650er-flight-attendant-las-veg",
+   "org": "Solairus Aviation",
+   "title": "Gulfstream G650ER Flight Attendant - Las Vegas, NV · VIP",
+   "location": "Las Vegas, NV, US",
+   "url": "https://careers-solairus.icims.com/jobs/2446/gulfstream-g650er-flight-attendant---las-vegas%2c-nv/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-gulfstream-g650er-flight-attendant-san-jos",
+   "org": "Solairus Aviation",
+   "title": "Gulfstream G650ER Flight Attendant - San Jose, CA · VIP",
+   "location": "San Jose, CA, US",
+   "url": "https://careers-solairus.icims.com/jobs/2465/gulfstream-g650er-flight-attendant---san-jose%2c-ca/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-gulfstream-g700-flight-attendant-san-jose-",
+   "org": "Solairus Aviation",
+   "title": "Gulfstream G700 Flight Attendant - San Jose, CA · VIP",
+   "location": "San Jose, CA, US",
+   "url": "https://careers-solairus.icims.com/jobs/1969/gulfstream-g700-flight-attendant---san-jose%2c-ca/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-gulfstream-g700-flight-attendant-van-nuys-",
+   "org": "Solairus Aviation",
+   "title": "Gulfstream G700 Flight Attendant - Van Nuys, CA · VIP",
+   "location": "Van Nuys, CA, US",
+   "url": "https://careers-solairus.icims.com/jobs/2006/gulfstream-g700-flight-attendant---van-nuys%2c-ca/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "solairus-aviation-gulfstream-gv-flight-attendant-austin-tx-v",
+   "org": "Solairus Aviation",
+   "title": "Gulfstream GV Flight Attendant - Austin, TX · VIP",
+   "location": "Austin, TX, US",
+   "url": "https://careers-solairus.icims.com/jobs/2335/gulfstream-gv-flight-attendant---austin%2c-tx/job",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "united-airlines-flight-attendant-dutch-speakers-only",
+   "org": "United Airlines",
+   "title": "Flight Attendant (Dutch Speakers Only)",
+   "location": "Newark, New Jersey, United States",
+   "url": "https://careers.united.com/us/en/job/FA2026-LQ-DUT-4/Flight-Attendant-Dutch-Speakers-Only",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "united-airlines-flight-attendant-german-speakers-only",
+   "org": "United Airlines",
+   "title": "Flight Attendant (German Speakers Only)",
+   "location": "Newark, New Jersey, United States",
+   "url": "https://careers.united.com/us/en/job/FA2026-LQ-GER-4/Flight-Attendant-German-Speakers-Only",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "united-airlines-flight-attendant-greek-speakers-only",
+   "org": "United Airlines",
+   "title": "Flight Attendant (Greek Speakers Only)",
+   "location": "Newark, New Jersey, United States",
+   "url": "https://careers.united.com/us/en/job/FA2026-LQ-GRE-4/Flight-Attendant-Greek-Speakers-Only",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "united-airlines-flight-attendant-hebrew-speakers-only",
+   "org": "United Airlines",
+   "title": "Flight Attendant (Hebrew Speakers Only)",
+   "location": "Newark, New Jersey, United States",
+   "url": "https://careers.united.com/us/en/job/FA2026-LQ-HEB-4/Flight-Attendant-Hebrew-Speakers-Only",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "united-airlines-flight-attendant-italian-speakers-only",
+   "org": "United Airlines",
+   "title": "Flight Attendant (Italian Speakers Only)",
+   "location": "Newark, New Jersey, United States",
+   "url": "https://careers.united.com/us/en/job/FA2026-LQ-ITA-4/Flight-Attendant-Italian-Speakers-Only",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-03",
+   "source": "thecrewtalk"
   },
   {
    "id": "vistajet-vista-america-cabin-host-vip",
