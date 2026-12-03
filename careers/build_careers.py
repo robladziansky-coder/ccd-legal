@@ -5,6 +5,8 @@ Cabin Crew Diary - live careers feed builder (careers.json).
 Runs daily in GitHub Actions (or by hand). Standard library only.
 1. Pulls cabin crew openings straight from airline job systems (Workable, SmartRecruiters,
    SuccessFactors RSS, Teamtailor, iCIMS, Ryanair / Jet2 / TUI / Gulf Air / Vietjet lists, Emirates events).
+1b. Takes leads from cabin-crew aggregators / agencies (The Crew Talk daily index, Cabin Crew Wings, CabinOpenings,
+   MECCTI inflightcrewjobs.com) and re-verifies every lead on the EMPLOYER's own page.
 2. Re-verifies a curated list of specific posting pages (HTTP 200 + cabin crew text + not "closed").
 3. Keeps ONLY cabin crew roles: drops pilots, engineers, ground, management, talent pools,
    open/spontaneous applications and any event or posting whose date / closing date has passed.
@@ -56,16 +58,20 @@ NOT_CABIN = re.compile(r'pilot|captain|first officer|\bf/?o\b|cadet|engineer|tec
                        r'cabinemonteur|maintenance|instructor|trainer|training captain|examiner|manager|management|head of|director|'
                        r'intern(ship)?\b|planner|planning|controller|coordinator|recruiter|analyst|specialist|officer|agent|'
                        r'demand|roster|scheduler|ground|ramp|baggage|customer service|sales|talent pool|future opportunit|'
-                       r'spontan|open application|general application|candidature spontan|webinar|sme\b|developer', re.I)
+                       r'spontan|open application|general application|candidature spontan|webinar|sme\b|developer|lounge|cabin service|cleaning|cleaner|'
+                       r'catering|appearance|groomer|hub lounges|demand|performance|cabin appearance|\bshift\b|airport cabin|overnight|'
+                       r'expression of interest|\beoi\b|register (your )?interest|future openings|talent pool|candidate pool|\bpool\b', re.I)
 
 def is_cabin(title):
+    if re.search(r'cabin crew (instructor|trainer)|cabin (safety )?instructor', title, re.I) and not re.search(r'pilot|captain|first officer|type rating|engineer', title, re.I):
+        return True
     return bool(CABIN.search(title)) and not NOT_CABIN.search(title)
 
 def positions(title):
     t = title.lower()
     p = []
     if re.search(r'purser|senior|supervisor|cabin manager|chief|sccm|\blead\b|capo cabina|direct entry', t): p.append('senior')
-    if re.search(r'\bvip\b|business jet|private|corporate', t): p.append('vip')
+    if re.search(r'\bv?vip\b|business jet|private|corporate|cabin host', t): p.append('vip')
     if not p or re.search(r'junior|member|attendant|cabin crew\b(?! manager)', t) and 'senior' not in p: p.insert(0, 'cabin')
     return sorted(set(p), key=['cabin', 'senior', 'vip'].index)
 
@@ -105,7 +111,9 @@ def close_date(text):
 GONE = re.compile(r'(job (is )?(no longer|not) (available|found)|requested job could not be found|position (has been )?(filled|closed)|'
                   r'has been filled|vacancy (has )?(expired|closed)|this job has expired|job has expired|no longer accepting applications|'
                   r'applications? (are|is) (now )?closed|recruitment (is )?closed|page (not found|no longer available)|error 404|'
-                  r'posting (is )?closed|this position is closed|offer (has )?expired|stellenanzeige ist nicht mehr)', re.I)
+                  r'posting (is )?closed|this position is closed|offer (has )?expired|stellenanzeige ist nicht mehr|no longer accepting responses|'
+                  r'don.t have any open days planned|no open days planned|all our positions are currently filled|no current vacancies|'
+                  r'there are no (open|current) (positions|vacancies))', re.I)
 
 # ───────────── helpers to build entries ─────────────
 ENTRIES = []
@@ -273,13 +281,161 @@ def emirates():
             'https://www.emiratesgroupcareers.com/cabin-crew/#' + re.sub(r'[^a-z]+', '-', reg.lower()), rmap.get(reg, 'global'), 'EK', kind='event', source='emirates-events',
             closes=evs[-1][0].isoformat(), check=False)
 
+# ───────────── broad sources: aggregators + agencies (every lead re-verified at the employer) ─────────────
+CC_REGION = {}
+for _r, _cs in {
+    'europe': 'AL AD AM AT AZ BA BE BG BY CH CY CZ DE DK EE ES FI FO FR GB GE GI GR HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SK SM TR UA UK XK',
+    'middleEast': 'AE BH IL IQ IR JO KW LB OM QA SA SY YE',
+    'asia': 'AF BD BN BT CN HK ID IN JP KG KH KR KZ LA LK MM MN MO MV MY NP PH PK SG TH TJ TL TM TW UZ VN',
+    'oceania': 'AU FJ NC NZ PF PG WS TO VU',
+    'africa': 'AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EG ER ET GA GH GM GN GQ GW KE KM LR LS LY MA MG ML MR MU MW MZ NA NE NG RE RW SC SD SL SN SO SS ST SZ TD TG TN TZ UG ZA ZM ZW',
+    'americas': 'AG AR AW BB BO BR BS BZ CA CL CO CR CU CW DM DO EC GD GT GY HN HT JM KN KY LC MX NI PA PE PR PY SR SV TC TT US UY VC VE VG VI',
+}.items():
+    for _c in _cs.split(): CC_REGION[_c] = _r
+TCT_REGION = {'Europe': 'europe', 'Amérique du Nord': 'americas', 'Amérique latine': 'americas', 'Afrique': 'africa', 'Asie-Pacifique': 'asia', 'Golfe': 'middleEast'}
+
+# Airlines / operators whose main business is ACMI (wet lease: aircraft + crew for other airlines).
+ACMI_ORG = re.compile(r'^(hi ?fly|dat\b|danish air transport|asl airlines|helvetic|avion express|smartlynx|airexplore|heston|getjet|'
+                      r'wamos|titan airways|air atlanta|jettime|electra|klasjet|privilege style|fly2sky|carpatair|air horizont|maleth|'
+                      r'swiftair|albastar|fly4|universal air|nordic aviation|xfly|go2sky|aerovista|bluebird nordic|amelia)', re.I)
+NOT_ACMI_ORG = re.compile(r'^enter air', re.I)
+GROUND_ORG = re.compile(r'unifi|\babm\b|swissport|menzies|dnata|worldwide flight|\bwfs\b|g2 secure|atlantic aviation|signature aviation|prospect airport|aviator|goodwin', re.I)   # Enter Air = tour-operator charter airline, not ACMI
+
+SEARCHY = re.compile(r'/search|search\.ftl|moresearch|job%20category|job category|/content/events|searchjobs|job-requisitions|/jobs/?\?|careercenter|candidateportal|jobboard/[^/]+/?$', re.I)
+GENERIC_PATH = re.compile(r'^/(?:[a-z]{2}(?:[-_][a-z]{2})?/)?(?:[a-z-]*careers?|jobs?|vacanc(?:y|ies)|cabin-?crew|karriere|kariera|kariyer|'
+                          r'empleo|recrutement|work-with-us|join-us|offres?)?/?$', re.I)
+def is_specific(url):
+    """A lead must point at ONE posting / event page, never a careers home or a generic department page."""
+    p = urllib.parse.urlparse(url)
+    p = p._replace(query='&'.join(x for x in p.query.split('&') if x and not re.match(r'(gclid|fbclid|utm_|_ga|mc_)', x, re.I)))
+    if not p.scheme.startswith('http'): return False
+    if re.search(r'/careers-with-us/|/cabin-crew/?$|/cabincrew/?$', p.path, re.I) and not p.query: return False
+    if SEARCHY.search(p.path + ('?' + p.query if p.query else '')) and not re.search(r'jobid=|opportunityid=|[?&]id=\d', p.query, re.I): return False
+    if GENERIC_PATH.match(p.path or '/') and not re.search(r'\d{3,}|jobid|job_?id|id=', p.query, re.I): return False
+    return True
+
+def norm_org(o):
+    o = {'TUI Airline': 'TUI', 'Vista Global (VistaJet, XO, Jet Edge)': 'VistaJet', 'TUI fly Nederland': 'TUI fly Netherlands'}.get(o, o)
+    return re.sub(r'\s*\([^()]*\)\s*$', '', o).strip() or o
+
+def lead(org, title, loc, url, region, source, vip=False, iata=None, agg_ok=False, kind=None):
+    if not url or not is_specific(url) or not is_cabin(title) or expired_by_title(title) or GROUND_ORG.search(org): return
+    org = norm_org(org)
+    if org.startswith('Alaska Airlines, Hawaiian'): org = 'Hawaiian Airlines' if title.lower().startswith('hawaiian') else 'Horizon Air' if 'horizon' in title.lower() else 'Alaska Airlines'
+    acmi = bool(ACMI_ORG.search(org)) and not NOT_ACMI_ORG.search(org)
+    if kind is None: kind = 'event' if re.search(r'recruitment day|open day|assessment day|recruitment event|open house', title, re.I) else 'posting'
+    add(org, title + (' · VIP' if vip and not re.search(r'\bv?vip\b', title, re.I) else ''), loc, url, region, iata, acmi, kind, source)
+    ENTRIES[-1]['agg_ok'] = agg_ok
+
+def _employer_link(page_url, pattern):
+    st, _, b = fetch(page_url, timeout=25)
+    if st != 200: return None
+    m = re.search(pattern, b)
+    return html.unescape(m.group(1)) if m else None
+
+def thecrewtalk():
+    """The Crew Talk reads ~165 European + private-aviation operators' career pages every morning and drops a job as soon
+    as it closes at the employer. We take its cabin-crew index, resolve each job to the EMPLOYER's own page, and verify it there."""
+    items = []
+    for sect, private in (('crew-commercial-airlines', False), ('crew-private-aviation', True)):
+        st, _, b = fetch(f'https://thecrewtalk.com/en/jobs/{sect}/index.json')
+        if st != 200: log('WARN thecrewtalk', sect, st); continue
+        d = json.loads(b)
+        for a in d['a']:
+            if a[8] != 'cabine': continue
+            org, title, loc = d['ops'][a[3]], a[1], d['lieux'][a[4]]
+            if not is_cabin(title) or expired_by_title(title) or org.lower().startswith('emirates'): continue  # Emirates: own fetcher
+            reg = CC_REGION.get(a[6]) or TCT_REGION.get(d['regions'][a[7]], 'global')
+            loc = re.sub(r'^(Grèce|Australie|Allemagne|Espagne|Italie|Pays-Bas|Belgique|Suisse|Autriche|Danemark|Suède|Norvège|Royaume-Uni|Irlande|Pologne|Hongrie|Roumanie|Croatie|Chypre|Malte|Portugal|France), ([A-Z]{2})$',
+                         lambda m: {'Grèce': 'Greece', 'Australie': 'Australia', 'Allemagne': 'Germany', 'Espagne': 'Spain', 'Italie': 'Italy', 'Pays-Bas': 'Netherlands', 'Belgique': 'Belgium', 'Suisse': 'Switzerland', 'Autriche': 'Austria', 'Danemark': 'Denmark', 'Suède': 'Sweden', 'Norvège': 'Norway', 'Royaume-Uni': 'United Kingdom', 'Irlande': 'Ireland', 'Pologne': 'Poland', 'Hongrie': 'Hungary', 'Roumanie': 'Romania', 'Croatie': 'Croatia', 'Chypre': 'Cyprus', 'Malte': 'Malta'}.get(m.group(1), m.group(1)), loc)
+            if loc == 'Remote job': loc = 'Flexible / home-based'
+            items.append((org, title, loc, 'https://thecrewtalk.com' + d['bases'][a[13]] + a[0] + '/', reg, private))
+    def res(it):
+        u = _employer_link(it[3], r'href="(https?://[^"]+)"[^>]*>\s*See and apply at the (?:employer|operator)')
+        return it, u
+    with cf.ThreadPoolExecutor(6) as ex:
+        for (org, title, loc, page, reg, private), u in ex.map(res, items):
+            if u: lead(org, title, loc, u, reg, 'thecrewtalk', vip=private, agg_ok=True)
+    log('thecrewtalk leads', len(items))
+
+def cabincrewwings():
+    """Cabin Crew Wings job board (UK-focused) - each job page links to the airline's apply page."""
+    links = []
+    for p in range(1, 6):
+        st, _, b = fetch('https://jobs.cabincrewwings.com/?feed=job_feed' + (f'&paged={p}' if p > 1 else ''))
+        if st != 200 or '<item>' not in b: break
+        root = ET.fromstring(b.encode('utf-8'))
+        links += [((it.findtext('title') or '').strip(), (it.findtext('link') or '').strip()) for it in root.iter('item')]
+    def res(x):
+        return x, _employer_link(x[1], r'href="(https?://(?!jobs\.cabincrewwings|www\.cabincrewwings)[^"]+)"[^>]*>\s*Apply\b')
+    with cf.ThreadPoolExecutor(4) as ex:
+        for (t, _), u in ex.map(res, links):
+            t = html.unescape(t)
+            parts = [s.strip() for s in re.split(r'\s[–-]\s', t, 1)]
+            org = re.sub(r'\s*(Cabin Crew|Flight Attendants?).*$', '', parts[0], flags=re.I).strip() or parts[0]
+            # airlines we already read straight from their own job system are skipped here (CCW links there are often stale)
+            if u and not re.match(r'(jet2|emirates|etihad|wizz|ryanair|tui|riyadh|qantas|virgin australia)', org, re.I):
+                lead(org, t, parts[1] if len(parts) > 1 else '', u, 'europe', 'cabincrewwings')
+    log('cabincrewwings leads', len(links))
+
+def cabinopenings():
+    """CabinOpenings.com (US/Canada flight attendant hiring tracker) - we take the 'evidence' link of rows marked Open."""
+    st, _, b = fetch('https://cabinopenings.com/')
+    if st != 200: log('WARN cabinopenings', st); return
+    for row in re.findall(r'<li class="mrow mr-open"[\s\S]*?</li>', b):
+        name = re.search(r'class="aname-t">([^<]+)<', row)
+        ev = re.search(r'<a href="(https?://[^"]+)"[^>]*>evidence</a>', row)
+        note = re.search(r'class="mr-n"[^>]*>([\s\S]*?)</p>', row)
+        if not (name and ev): continue
+        t = 'Flight Attendant'
+        m = re.search(r'&quot;([^&]*(?:flight attendant|cabin)[^&]*)&quot;', note.group(1) if note else '', re.I)
+        if m: t = clean(m.group(1))
+        loc = ''
+        lm = re.search(r'\bat ([A-Z][^,]{2,60}?\([A-Z]{3}\))', clean(note.group(1)) if note else '')
+        if lm: loc = lm.group(1)
+        lead(clean(name.group(1)), t, loc or 'United States', html.unescape(ev.group(1)), 'americas', 'cabinopenings')
+
+def meccti():
+    """MECCTI cabin crew recruitment agency (mecabincrew.com / inflightcrewjobs.com) - Kuwait Airways & partner campaigns."""
+    st, _, b = fetch('https://www.inflightcrewjobs.com/api/jobs?limit=100', headers={'Accept': 'application/json'})
+    if st != 200: log('WARN meccti', st); return
+    for x in json.loads(b).get('items', []):
+        if x.get('category') != 'cabin-crew': continue
+        org = (x.get('employer') or '').strip() or 'MECCTI (for a Kuwait-based airline)'
+        t = x['title'] + (f" ({x['summary']})" if x.get('summary') else '')
+        loc = x.get('location') or 'Kuwait'
+        add(org, t, loc, x['applyUrl'], 'middleEast', 'KU' if 'kuwait airways' in org.lower() else None, False, 'posting', 'meccti',
+            posted=(x.get('postedOn') or '')[:10])
+        ENTRIES[-1]['must'] = r'cabin crew'
+
+def indigo(sub, org, region, iata=None, acmi=False):
+    """Indigo ATS career pages (KM Malta Airlines...)."""
+    st, _, b = fetch(f'https://{sub}.indigo.jobs/')
+    if st != 200: log('WARN indigo', sub, st); return
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)</script>', b)
+    if not m: return
+    found = {}
+    def walk(o):
+        if isinstance(o, dict):
+            if 'title' in o and 'id' in o and o.get('status') == 'active' and isinstance(o.get('id'), int): found[o['id']] = o
+            for v in o.values(): walk(v)
+        elif isinstance(o, list):
+            for v in o: walk(v)
+    walk(json.loads(m.group(1)))
+    for jid, o in found.items():
+        t = o['title']
+        if is_cabin(t) and not expired_by_title(t):
+            slug = re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
+            add(org, t, 'Luqa, Malta' if 'malta' in sub else '', f'https://{sub}.indigo.jobs/jobs/{slug}-{jid}', region, iata, acmi, source='indigo',
+                posted=(o.get('original_publish_date') or '')[:10])
+
 # ───────────── curated specific postings (re-verified every run) ─────────────
 # (org, iata, title, location, url, region, acmi, must_contain_regex)
 CURATED = [
-    # ACMI / wet-lease & charter operators
+    # ACMI / wet-lease operators (Enter Air below = charter airline, NOT ACMI)
     ('Hi Fly', '5K', 'Cabin Crew Members (with or without attestation)', 'Lisbon, Portugal · worldwide ops', 'https://hifly.factorialhr.pt/job_posting/cabin-crew-members-253623', 'europe', True, r'cabin crew'),
     ('DAT Danish Air Transport', 'DX', 'Airbus Cabin Attendants (Copenhagen base)', 'Copenhagen, Denmark', 'https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/', 'europe', True, r'cabin attendant'),
-    ('Enter Air', 'E4', 'Junior Cabin Crew (Młodszy Członek Personelu Pokładowego)', 'Warsaw · Katowice · Poznań · Wrocław · Gdańsk', 'https://fly.enterair.pl/kariera/cabin-crew/', 'europe', True, r'stewardes|personel'),
+    ('Enter Air', 'E4', 'Junior Cabin Crew (Młodszy Członek Personelu Pokładowego)', 'Warsaw · Katowice · Poznań · Wrocław · Gdańsk', 'https://fly.enterair.pl/kariera/cabin-crew/', 'europe', False, r'stewardes|personel'),
     ('ASL Airlines France', '5O', 'CQP PNC – Cabin Crew (trainee)', 'Paris CDG, France', 'https://careers.aslairlines.com/offer/275', 'europe', True, r'PNC|CQP'),
     ('Sunclass Airlines', 'DK', 'Cabin Crew – Stockholm Arlanda & Gothenburg', 'Stockholm · Gothenburg', 'https://career.sunclassairlines.dk/jobs/8657835-sunclass-airlines-soker-cabin-crew-till-arlanda-och-landvetter', 'europe', False, r'cabin crew'),
     # (Helvetic Airways above is tagged ACMI: most of its fleet flies on wet-lease for SWISS.)
@@ -318,11 +474,16 @@ def verify(e):
     if not e.get('check'):
         return e, True, 'listed by employer job system'
     st, final, b = fetch(e['url'].split('#')[0])
-    if st != 200:
+    if st in (404, 410):
         return e, False, f'HTTP {st}'
-    v = visible(b)
-    if len(v) < 200 and e['source'] not in ('workable', 'smartrecruiters'):
-        return e, False, 'empty page (bot wall / JS only)'
+    v = visible(b) if st == 200 else ''
+    if st != 200 or (len(v) < 200 and e['source'] not in ('workable', 'smartrecruiters', 'meccti')):
+        # employer page is behind a bot wall / JS-only: accept ONLY if a daily aggregator confirmed it open this morning
+        if e.get('agg_ok'):
+            return e, True, f'employer page unreadable (HTTP {st}); confirmed open by The Crew Talk daily read'
+        return e, False, f'HTTP {st}' if st != 200 else 'empty page (bot wall / JS only)'
+    if e['source'] != 'curated' and not is_specific(final):
+        return e, False, f'redirects to a generic page ({final})'
     if GONE.search(v[:20000]):
         return e, False, 'page says closed / filled'
     must = e.get('must') or r'cabin|flight attendant|crew|purser|steward'
@@ -352,14 +513,25 @@ def main():
         lambda: workday('flybreeze.wd503.myworkdayjobs.com', 'flybreeze', 'Breeze_Airways', 'flight attendant', 'Breeze Airways', 'americas', 'MX'),
         lambda: icims('https://careers-vistaglobal.icims.com', 'VistaJet', 'europe', kw='cabin', vip=True),
         lambda: icims('https://careers-vistaamerica.icims.com', 'VistaJet · Vista America', 'americas', kw='cabin', vip=True),
-        ryanair_group, jet2, tui, gulf_air, vietjet, emirates, add_curated,
+        lambda: indigo('km-malta-airlines-limited', 'KM Malta Airlines', 'europe', 'KM'),
+        ryanair_group, jet2, tui, gulf_air, vietjet, emirates, meccti, add_curated,
+        thecrewtalk, cabincrewwings, cabinopenings,
     ]
     with cf.ThreadPoolExecutor(8) as ex:
         list(ex.map(lambda f: f(), jobs))
     # dedupe by URL (keep first)
+    AGG = {'thecrewtalk': 3, 'cabincrewwings': 4, 'cabinopenings': 5}
+    ENTRIES.sort(key=lambda e: AGG.get(e['source'], 0))
+    def nurl(u):
+        p = urllib.parse.urlparse(u.split('#')[0] if 'emiratesgroupcareers' not in u and 'helvetic' not in u else u)
+        q = '&'.join(x for x in sorted(p.query.split('&')) if x and not re.match(r'(utm_|feedid|source|lang|language|in_iframe)', x, re.I))
+        return (p.netloc.lower().replace('www.', '') + p.path.rstrip('/').lower() + ('?' + q if q else '') + ('#' + p.fragment if p.fragment else ''))
     seen, uniq = set(), []
     for e in ENTRIES:
-        k = e['url']; k2 = (e['org'].split()[0], e['title'].lower(), e['location'].lower())
+        org0 = e['org'].split()[0].lower()
+        toks = frozenset(w for w in re.findall(r'\w+', e['title'].lower()) if w not in set(re.findall(r'\w+', e['org'].lower())) | {'m', 'f', 'd', 'w', 'all', 'genders', 'vip', 'base', 'based', 'in'})
+        loc0 = (re.findall(r'[a-zà-ž]{3,}', e['location'].lower()) or [''])[0]
+        k = nurl(e['url']); k2 = (org0, toks, loc0)
         if k in seen or k2 in seen: continue
         seen.add(k); seen.add(k2); uniq.append(e)
     kept, dropped = [], []
