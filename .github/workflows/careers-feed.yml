@@ -1,0 +1,92 @@
+name: Careers feed refresh
+
+# Re-verifies every listing 3x a day; the heavier AI discovery runs once a day (morning run) or on manual start.
+# Everything runs on a temporary GitHub-hosted runner that is discarded after the job.
+on:
+  schedule:
+    - cron: '0 4 * * *'    # morning run: re-verify + AI discovery (05:00 Bratislava in winter, 06:00 in summer)
+    - cron: '0 12 * * *'   # re-verify only
+    - cron: '0 20 * * *'   # re-verify only
+  workflow_dispatch:
+    inputs:
+      ai:
+        description: 'Run AI discovery too'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: careers-feed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      CCD_MODEL: qwen2.5:1.5b
+      CCD_AI_BUDGET_S: '1800'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Keep a copy of the current feed
+        run: cp careers/careers.json "$RUNNER_TEMP/prev.json"
+
+      - name: Re-verify listings and rebuild from airline job systems
+        id: build
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python3 careers/build_careers.py 2> "$RUNNER_TEMP/build.log"
+
+      - name: Decide whether AI discovery runs
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 4 * * *" ]; then echo "ai=true" >> "$GITHUB_OUTPUT";
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.ai }}" = "true" ]; then echo "ai=true" >> "$GITHUB_OUTPUT";
+          else echo "ai=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Start language model on the runner
+        id: aisetup
+        if: steps.mode.outputs.ai == 'true' && steps.build.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:11434/api/tags >/dev/null && break; sleep 2; done
+          ollama pull "$CCD_MODEL"
+
+      - name: AI discovery of new openings
+        id: ai
+        if: steps.aisetup.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 40
+        run: python3 careers/ai_discover.py 2> "$RUNNER_TEMP/ai.log"
+
+      - name: Safety gates and publish decision
+        run: |
+          AI="${{ steps.ai.outcome }}"; [ -z "$AI" ] && AI=skipped
+          python3 careers/finalize.py --prev "$RUNNER_TEMP/prev.json" --build "${{ steps.build.outcome }}" --ai "$AI" --event "${{ github.event_name }} ${{ github.event.schedule }}"
+
+      - name: Commit refreshed feed
+        run: |
+          git config user.name "ccd-careers-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add careers/careers.json careers/runs.log
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "careers: automatic refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
+
+      - name: Keep run logs (14 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: careers-logs-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/build.log
+            ${{ runner.temp }}/ai.log
+            careers/ai_report.json
+          retention-days: 14
+          if-no-files-found: ignore
