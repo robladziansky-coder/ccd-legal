@@ -21,6 +21,7 @@ import build_careers as B
 MODEL = os.environ.get('CCD_MODEL', 'qwen2.5:1.5b')
 API = os.environ.get('CCD_LLM_API', 'http://127.0.0.1:11434')
 BUDGET_S = int(os.environ.get('CCD_AI_BUDGET_S', '1800'))       # hard time budget for the model calls
+MAX_PAGES = int(os.environ.get('CCD_AI_MAX_PAGES', '50'))       # pages sent to the model each run (rotation covers the rest within 2–3 days)
 MAX_LINKS = 50
 T0 = time.time()
 
@@ -94,9 +95,11 @@ def norm(u):
 def main():
     feed = json.loads((HERE / 'careers.json').read_text(encoding='utf-8'))
     srcs = json.loads((HERE / 'ai_sources.json').read_text(encoding='utf-8'))['sources']
-    # rotate the start so that, if the time budget runs out, other sources go first tomorrow
+    # Rotate the start and take a fixed daily batch, so every source is visited at least every 2–3 days
+    # without blowing the 30-minute model budget (~21 s/page on the first run).
     k = dt.date.today().toordinal() % len(srcs)
     srcs = srcs[k:] + srcs[:k]
+    srcs = srcs[:MAX_PAGES]
     have = {norm(l['url']) for l in feed['listings']}
     have_t = {(l['org'].split()[0].lower(), l['title'].lower()) for l in feed['listings']}
     report = {'model_calls': 0, 'sources': [], 'added': [], 'rejected': 0}

@@ -28,6 +28,7 @@ jobs:
     env:
       CCD_MODEL: qwen2.5:1.5b
       CCD_AI_BUDGET_S: '1800'
+      CCD_AI_MAX_PAGES: '50'
     steps:
       - uses: actions/checkout@v4
 

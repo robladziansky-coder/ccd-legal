@@ -1,0 +1,708 @@
+{
+ "note": "Probed but not added to ai_sources.json.",
+ "count": 117,
+ "sources": [
+  {
+   "org": "ASKY Airlines",
+   "reason": "JS-only / empty shell",
+   "url": "https://www.flyasky.com/careers",
+   "http": 200
+  },
+  {
+   "org": "Aeroitalia",
+   "reason": "HTTP 403",
+   "url": "https://www.aeroitalia.com/en/careers",
+   "http": 403
+  },
+  {
+   "org": "Aerolíneas Argentinas",
+   "reason": "HTTP 404",
+   "url": "https://www.aerolineas.com.ar/en-us/corporate/careers",
+   "http": 404
+  },
+  {
+   "org": "Aeroméxico",
+   "reason": "JS-only / empty shell",
+   "url": "https://aeromexico.com/en-us/about-us/careers",
+   "http": 200
+  },
+  {
+   "org": "Air Algérie",
+   "reason": "HTTP 404",
+   "url": "https://airalgerie.dz/en/careers/",
+   "http": 404
+  },
+  {
+   "org": "Air Belgium",
+   "reason": "HTTP 403",
+   "url": "https://www.airbelgium.com/en/careers",
+   "http": 403
+  },
+  {
+   "org": "Air Cairo",
+   "reason": "HTTP 404",
+   "url": "https://www.flyaircairo.com/careers",
+   "http": 404
+  },
+  {
+   "org": "Air China",
+   "reason": "HTTP 404",
+   "url": "https://www.airchina.com.cn/en/about_us/career/",
+   "http": 404
+  },
+  {
+   "org": "Air Dolomiti",
+   "reason": "HTTP 404",
+   "url": "https://www.airdolomiti.eu/careers",
+   "http": 404
+  },
+  {
+   "org": "Air Mauritius",
+   "reason": "HTTP 404",
+   "url": "https://www.airmauritius.com/careers",
+   "http": 404
+  },
+  {
+   "org": "Air Serbia",
+   "reason": "HTTP 403",
+   "url": "https://www.airserbia.com/en/corporate/careers",
+   "http": 403
+  },
+  {
+   "org": "Air Transat",
+   "reason": "HTTP 404",
+   "url": "https://www.airtransat.com/en-CA/about-air-transat/careers",
+   "http": 404
+  },
+  {
+   "org": "Air Wisconsin",
+   "reason": "HTTP 404",
+   "url": "https://www.airwis.com/careers",
+   "http": 404
+  },
+  {
+   "org": "AirHorizont",
+   "reason": "HTTP 404",
+   "url": "https://www.airhorizont.com/careers",
+   "http": 404
+  },
+  {
+   "org": "All Nippon Airways",
+   "reason": "HTTP 404",
+   "url": "https://www.ana.co.jp/group/en/careers/",
+   "http": 404
+  },
+  {
+   "org": "Allegiant Air",
+   "reason": "HTTP 403",
+   "url": "https://www.allegiantair.com/careers",
+   "http": 403
+  },
+  {
+   "org": "Amelia",
+   "reason": "HTTP 404",
+   "url": "https://www.flyamelia.com/en/careers/",
+   "http": 404
+  },
+  {
+   "org": "American Airlines",
+   "reason": "HTTP 403",
+   "url": "https://jobs.aa.com/",
+   "http": 403
+  },
+  {
+   "org": "Arajet",
+   "reason": "HTTP 403",
+   "url": "https://www.arajet.com/en/careers",
+   "http": 403
+  },
+  {
+   "org": "Arkia",
+   "reason": "HTTP 403",
+   "url": "https://www.arkia.com/careers",
+   "http": 403
+  },
+  {
+   "org": "Asiana Airlines",
+   "reason": "error page",
+   "url": "https://flyasiana.com/C/US/EN/contents/careers",
+   "http": 200
+  },
+  {
+   "org": "Austrian Airlines",
+   "reason": "HTTP 403",
+   "url": "https://www.austrianairlines.ag/en/career/",
+   "http": 403
+  },
+  {
+   "org": "Avion Express",
+   "reason": "HTTP 404",
+   "url": "https://avionexpress.aero/careers",
+   "http": 404
+  },
+  {
+   "org": "Azerbaijan Airlines",
+   "reason": "HTTP 403",
+   "url": "https://www.azal.az/en/about/career",
+   "http": 403
+  },
+  {
+   "org": "Azul",
+   "reason": "HTTP 403",
+   "url": "https://www.voeazul.com.br/en/about-azul/careers",
+   "http": 403
+  },
+  {
+   "org": "Bamboo Airways",
+   "reason": "no response (blocked or down)",
+   "url": "https://www.bambooairways.com/en/career",
+   "http": 0
+  },
+  {
+   "org": "Bangkok Airways",
+   "reason": "HTTP 403",
+   "url": "https://www.bangkokair.com/career",
+   "http": 403
+  },
+  {
+   "org": "Batik Air",
+   "reason": "HTTP 403",
+   "url": "https://www.batikair.com/en/Corporate/Career",
+   "http": 403
+  },
+  {
+   "org": "Biman Bangladesh",
+   "reason": "HTTP 403",
+   "url": "https://www.biman-airlines.com/about/career",
+   "http": 403
+  },
+  {
+   "org": "Breeze Airways",
+   "reason": "JS-only / empty shell",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways",
+   "http": 200
+  },
+  {
+   "org": "Brussels Airlines",
+   "reason": "no response (blocked or down)",
+   "url": "https://careers.brusselsairlines.com/",
+   "http": 0
+  },
+  {
+   "org": "Bulgaria Air",
+   "reason": "HTTP 404",
+   "url": "https://www.air.bg/en/career",
+   "http": 404
+  },
+  {
+   "org": "Caribbean Airlines",
+   "reason": "airline homepage, not a careers page",
+   "url": "https://www.caribbean-airlines.com/about-us/careers",
+   "http": 200
+  },
+  {
+   "org": "Cebu Pacific",
+   "reason": "no response (blocked or down)",
+   "url": "https://www.cebupacificair.com/en-int/careers",
+   "http": 0
+  },
+  {
+   "org": "China Airlines",
+   "reason": "no response (blocked or down)",
+   "url": "https://career.china-airlines.com/",
+   "http": 0
+  },
+  {
+   "org": "China Eastern",
+   "reason": "no response (blocked or down)",
+   "url": "https://en.ceair.com/newCMS/en/about/careers.html",
+   "http": 0
+  },
+  {
+   "org": "China Southern",
+   "reason": "HTTP 404",
+   "url": "https://www.csair.com/en/about/job/",
+   "http": 404
+  },
+  {
+   "org": "Condor",
+   "reason": "HTTP 403",
+   "url": "https://www.condor.com/eu/en/career",
+   "http": 403
+  },
+  {
+   "org": "Contour Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.contourairlines.com/about/careers",
+   "http": 404
+  },
+  {
+   "org": "Conviasa",
+   "reason": "airline homepage, not a careers page",
+   "url": "https://www.conviasa.aero/",
+   "http": 200
+  },
+  {
+   "org": "Copa Airlines",
+   "reason": "HTTP 401",
+   "url": "https://www.copaair.com/en/web/gs/careers",
+   "http": 401
+  },
+  {
+   "org": "Croatia Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.croatiaairlines.com/About-us/Career",
+   "http": 404
+  },
+  {
+   "org": "Czech Airlines",
+   "reason": "HTTP 403",
+   "url": "https://www.csa.cz/cz-en/about-us/career/",
+   "http": 403
+  },
+  {
+   "org": "Discover Airlines",
+   "reason": "HTTP 403",
+   "url": "https://www.discover-airlines.com/en/career",
+   "http": 403
+  },
+  {
+   "org": "EL AL",
+   "reason": "JS-only / empty shell",
+   "url": "https://www.elal.com/en/about-elal/pages/careers.aspx",
+   "http": 247
+  },
+  {
+   "org": "EVA Air",
+   "reason": "HTTP 403",
+   "url": "https://www.evaair.com/en-global/about-eva-air/careers/",
+   "http": 403
+  },
+  {
+   "org": "Edelweiss Air",
+   "reason": "HTTP 403",
+   "url": "https://www.flyedelweiss.com/en/flights-and-destinations/edelweiss-jobs",
+   "http": 403
+  },
+  {
+   "org": "EgyptAir",
+   "reason": "HTTP 404",
+   "url": "https://www.egyptair.com/en/about-egyptair/Pages/careers.aspx",
+   "http": 404
+  },
+  {
+   "org": "Ethiopian Airlines",
+   "reason": "HTTP 404",
+   "url": "https://corporate.ethiopianairlines.com/careers",
+   "http": 404
+  },
+  {
+   "org": "Eurowings",
+   "reason": "HTTP 403",
+   "url": "https://www.eurowings.com/en/information/about-us/career.html",
+   "http": 403
+  },
+  {
+   "org": "Fiji Airways",
+   "reason": "no response (blocked or down)",
+   "url": "https://www.fijiairways.com/en-us/about-fiji-airways/careers",
+   "http": 0
+  },
+  {
+   "org": "Finnair",
+   "reason": "no response (blocked or down)",
+   "url": "https://jobs.finnair.com/",
+   "http": 0
+  },
+  {
+   "org": "Flair Airlines",
+   "reason": "HTTP 403",
+   "url": "https://flyflair.com/careers",
+   "http": 403
+  },
+  {
+   "org": "FlySafair",
+   "reason": "JS-only / empty shell",
+   "url": "https://www.flysafair.co.za/careers",
+   "http": 200
+  },
+  {
+   "org": "Freebird Airlines",
+   "reason": "airline homepage, not a careers page",
+   "url": "https://www.freebirdairlines.com/career",
+   "http": 200
+  },
+  {
+   "org": "Frontier Airlines",
+   "reason": "JS-only / empty shell",
+   "url": "https://frontierairlines.wd1.myworkdayjobs.com/frontierairlines",
+   "http": 200
+  },
+  {
+   "org": "GOL",
+   "reason": "HTTP 404",
+   "url": "https://www.voegol.com.br/en/about-us/careers",
+   "http": 404
+  },
+  {
+   "org": "GetJet Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.getjet.aero/career",
+   "http": 404
+  },
+  {
+   "org": "GoJet Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.gojetairlines.com/careers/",
+   "http": 404
+  },
+  {
+   "org": "Hawaiian Airlines",
+   "reason": "same career site as Alaska Airlines (careers.alaskaair.com)",
+   "url": "https://careers.alaskaair.com/",
+   "http": 404
+  },
+  {
+   "org": "Heston Airlines",
+   "reason": "airline homepage, not a careers page",
+   "url": "https://heston.aero/careers",
+   "http": 200
+  },
+  {
+   "org": "ITA Airways",
+   "reason": "HTTP 403",
+   "url": "https://www.ita-airways.com/en_en/fly-ita/ita-world/work-with-us.html",
+   "http": 403
+  },
+  {
+   "org": "Iberia",
+   "reason": "HTTP 403",
+   "url": "https://www.iberia.com/es/empleo/",
+   "http": 403
+  },
+  {
+   "org": "Iberojet",
+   "reason": "HTTP 404",
+   "url": "https://www.iberojet.com/en/work-with-us/",
+   "http": 404
+  },
+  {
+   "org": "Icelandair",
+   "reason": "HTTP 403",
+   "url": "https://www.icelandair.com/about/careers/",
+   "http": 403
+  },
+  {
+   "org": "IndiGo",
+   "reason": "HTTP 403",
+   "url": "https://careers.goindigo.in/",
+   "http": 403
+  },
+  {
+   "org": "Israir",
+   "reason": "HTTP 302",
+   "url": "https://www.israir.co.il/en/careers",
+   "http": 302
+  },
+  {
+   "org": "Japan Airlines",
+   "reason": "HTTP 403",
+   "url": "https://www.jal.com/en/employment/",
+   "http": 403
+  },
+  {
+   "org": "Jazeera Airways",
+   "reason": "HTTP 403",
+   "url": "https://www.jazeeraairways.com/en-kw/information/careers",
+   "http": 403
+  },
+  {
+   "org": "Jeju Air",
+   "reason": "too little text, no cabin-crew wording",
+   "url": "https://www.jejuair.net/en/company/recruit.do",
+   "http": 200
+  },
+  {
+   "org": "Jetstar",
+   "reason": "no response (blocked or down)",
+   "url": "https://www.jetstar.com/au/en/about-us/careers",
+   "http": 0
+  },
+  {
+   "org": "Jin Air",
+   "reason": "HTTP 403",
+   "url": "https://www.jinair.com/company/recruit",
+   "http": 403
+  },
+  {
+   "org": "KLM",
+   "reason": "no response (blocked or down)",
+   "url": "https://careers.klm.com/search/?q=cabin",
+   "http": 0
+  },
+  {
+   "org": "KM Malta Airlines",
+   "reason": "JS-only / empty shell",
+   "url": "https://km-malta-airlines-limited.indigo.jobs/",
+   "http": 200
+  },
+  {
+   "org": "Kenya Airways",
+   "reason": "HTTP 404",
+   "url": "https://www.kenya-airways.com/en-ke/about-us/careers/",
+   "http": 404
+  },
+  {
+   "org": "Korean Air",
+   "reason": "HTTP 403",
+   "url": "https://www.koreanair.com/contents/about/careers",
+   "http": 403
+  },
+  {
+   "org": "LATAM Airlines",
+   "reason": "no response (blocked or down)",
+   "url": "https://www.latamairlines.com/us/en/about-us/careers",
+   "http": 0
+  },
+  {
+   "org": "LOT Polish Airlines",
+   "reason": "too little text, no cabin-crew wording",
+   "url": "https://www.lot.com/pl/en/explore/about-lot/careers",
+   "http": 200
+  },
+  {
+   "org": "Lion Air",
+   "reason": "no response (blocked or down)",
+   "url": "https://lionairgroupcareers.com/",
+   "http": 0
+  },
+  {
+   "org": "Lufthansa",
+   "reason": "no response (blocked or down)",
+   "url": "https://www.be-lufthansa.com/en/jobs",
+   "http": 0
+  },
+  {
+   "org": "Luxair",
+   "reason": "JS-only / empty shell",
+   "url": "https://jobs.luxair.lu/",
+   "http": 200
+  },
+  {
+   "org": "Malaysia Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.malaysiaairlines.com/hq/en/careers.html",
+   "http": 404
+  },
+  {
+   "org": "Middle East Airlines",
+   "reason": "HTTP 403",
+   "url": "https://www.mea.com.lb/english/about-mea/careers",
+   "http": 403
+  },
+  {
+   "org": "Norwegian",
+   "reason": "HTTP 403",
+   "url": "https://www.norwegian.com/en/about/careers/",
+   "http": 403
+  },
+  {
+   "org": "Oman Air",
+   "reason": "JS-only / empty shell",
+   "url": "https://www.omanair.com/en/about-us/careers",
+   "http": 200
+  },
+  {
+   "org": "PLAY",
+   "reason": "no response (blocked or down)",
+   "url": "https://www.flyplay.com/careers",
+   "http": 0
+  },
+  {
+   "org": "Philippine Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.philippineairlines.com/en/about-us/careers",
+   "http": 404
+  },
+  {
+   "org": "Qantas",
+   "reason": "no response (blocked or down)",
+   "url": "https://jobs.qantas.com/search/?q=cabin+crew",
+   "http": 0
+  },
+  {
+   "org": "Republic Airways",
+   "reason": "JS-only / empty shell",
+   "url": "https://rjet.com/careers",
+   "http": 200
+  },
+  {
+   "org": "Rex Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.rex.com.au/AboutRex/Corporate/Careers.aspx",
+   "http": 404
+  },
+  {
+   "org": "Royal Air Maroc",
+   "reason": "HTTP 404",
+   "url": "https://www.royalairmaroc.com/int-en/careers",
+   "http": 404
+  },
+  {
+   "org": "Royal Jordanian",
+   "reason": "airline homepage, not a careers page",
+   "url": "https://rj.com/en/about-us/careers",
+   "http": 200
+  },
+  {
+   "org": "SKY Airline",
+   "reason": "JS-only / empty shell",
+   "url": "https://www.skyairline.com/en/work-with-us",
+   "http": 200
+  },
+  {
+   "org": "STARLUX Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.starlux-airlines.com/en-US/about/career",
+   "http": 404
+  },
+  {
+   "org": "Scoot",
+   "reason": "HTTP 403",
+   "url": "https://careers.flyscoot.com/",
+   "http": 403
+  },
+  {
+   "org": "Silver Airways",
+   "reason": "HTTP 522",
+   "url": "https://www.silverairways.com/about-us/careers",
+   "http": 522
+  },
+  {
+   "org": "Singapore Airlines",
+   "reason": "too little text, no cabin-crew wording",
+   "url": "https://careers.singaporeair.com/",
+   "http": 200
+  },
+  {
+   "org": "Smartwings",
+   "reason": "HTTP 403",
+   "url": "https://www.smartwings.com/en/career",
+   "http": 403
+  },
+  {
+   "org": "South African Airways",
+   "reason": "HTTP 503",
+   "url": "https://www.flysaa.com/about-us/careers",
+   "http": 503
+  },
+  {
+   "org": "SpiceJet",
+   "reason": "JS-only / empty shell",
+   "url": "https://www.spicejet.com/careers",
+   "http": 200
+  },
+  {
+   "org": "TAP Air Portugal",
+   "reason": "HTTP 404",
+   "url": "https://www.flytap.com/en-pt/careers",
+   "http": 404
+  },
+  {
+   "org": "TAROM",
+   "reason": "HTTP 404",
+   "url": "https://www.tarom.ro/en/about-tarom/career",
+   "http": 404
+  },
+  {
+   "org": "Thai Airways",
+   "reason": "no response (blocked or down)",
+   "url": "https://careers.thaiairways.com/",
+   "http": 0
+  },
+  {
+   "org": "Titan Airways",
+   "reason": "HTTP 404",
+   "url": "https://www.titan-airways.com/careers/",
+   "http": 404
+  },
+  {
+   "org": "Transavia",
+   "reason": "HTTP 403",
+   "url": "https://www.transavia.com/nl-NL/over-transavia/werken-bij/",
+   "http": 403
+  },
+  {
+   "org": "Tunisair",
+   "reason": "HTTP 404",
+   "url": "https://www.tunisair.com/en/careers",
+   "http": 404
+  },
+  {
+   "org": "United Airlines",
+   "reason": "talent-community / pool page",
+   "url": "https://careers.united.com/us/en/flightattendantjobs",
+   "http": 200
+  },
+  {
+   "org": "Uzbekistan Airways",
+   "reason": "HTTP 404",
+   "url": "https://www.uzairways.com/en/about/career",
+   "http": 404
+  },
+  {
+   "org": "Vietnam Airlines",
+   "reason": "HTTP 404",
+   "url": "https://www.vietnamairlines.com/vn/en/about-us/careers",
+   "http": 404
+  },
+  {
+   "org": "VivaAerobus",
+   "reason": "no response (blocked or down)",
+   "url": "https://www.vivaaerobus.com/en/careers",
+   "http": 0
+  },
+  {
+   "org": "Volotea",
+   "reason": "JS-only / empty shell",
+   "url": "https://www.volotea.com/en/work-with-us/",
+   "http": 200
+  },
+  {
+   "org": "WestJet",
+   "reason": "HTTP 404",
+   "url": "https://www.westjet.com/en-ca/about-us/careers",
+   "http": 404
+  },
+  {
+   "org": "Widerøe",
+   "reason": "HTTP 403",
+   "url": "https://www.wideroe.no/en/about/career",
+   "http": 403
+  },
+  {
+   "org": "World2Fly",
+   "reason": "no response (blocked or down)",
+   "url": "https://world2fly.com/en/careers/",
+   "http": 0
+  },
+  {
+   "org": "airBaltic",
+   "reason": "HTTP 404",
+   "url": "https://www.airbaltic.com/career",
+   "http": 404
+  },
+  {
+   "org": "flyadeal",
+   "reason": "HTTP 403",
+   "url": "https://www.flyadeal.com/en/careers",
+   "http": 403
+  },
+  {
+   "org": "flynas",
+   "reason": "HTTP 403",
+   "url": "https://www.flynas.com/en/careers",
+   "http": 403
+  }
+ ]
+}

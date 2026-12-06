@@ -5,9 +5,10 @@ https://robladziansky-coder.github.io/ccd-legal/careers/careers.json
 
 Automatic refresh (`.github/workflows/careers-feed.yml`, GitHub Actions, temporary runner discarded after each run):
 - **3× a day** (04:00, 12:00, 20:00 UTC) `build_careers.py` re-verifies every listing and rebuilds the feed.
-- **Once a day** (04:00 UTC run) `ai_discover.py` reads the airline career pages in `ai_sources.json` (Europe, Middle East,
-  Asia-Pacific and US major / regional carriers) with an open-source language model on a server, and adds a new listing only
-  if its link exists on that page, is a specific posting, and passes the same verification (HTTP 2xx + cabin crew text + not closed).
+- **Once a day** (04:00 UTC run) `ai_discover.py` reads a rotating batch of up to 50 pages from `ai_sources.json` (86 readable
+  career sites across Europe, the Middle East, Africa, Asia, the Americas and Oceania) with an open-source language model on a
+  server, and adds a new listing only if its link exists on that page, is a specific posting, and passes the same verification
+  (HTTP 2xx + cabin crew text + not closed). At this size every source is visited at least every two days.
 - `finalize.py` publishes only a well-formed, non-empty feed with at least 50 % of the previous count; otherwise the previous
   feed stays. Every run is recorded in `runs.log`.
 
