@@ -11,12 +11,16 @@ openings or recruitment days, and adds a listing ONLY when:
   * the posting page itself verifies today: HTTP 2xx, cabin crew text, not closed, closing date not passed.
 Input:  careers/careers.json (output of build_careers.py)   Output: careers/careers.ai.json + careers/ai_report.json
 Never touches careers.json itself; finalize.py decides what gets published.
+If an already-fetched career page talks about a cessation, administration or liquidation,
+a suggestion is appended to defunct_suggestions.log for human review. Suggestions are never
+applied automatically and cannot drop a live airline from the feed.
 """
 import concurrent.futures as cf, datetime as dt, json, os, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 import build_careers as B
+import defunct as DF
 
 MODEL = os.environ.get('CCD_MODEL', 'qwen2.5:1.5b')
 API = os.environ.get('CCD_LLM_API', 'http://127.0.0.1:11434')
@@ -102,7 +106,7 @@ def main():
     srcs = srcs[:MAX_PAGES]
     have = {norm(l['url']) for l in feed['listings']}
     have_t = {(l['org'].split()[0].lower(), l['title'].lower()) for l in feed['listings']}
-    report = {'model_calls': 0, 'sources': [], 'added': [], 'rejected': 0}
+    report = {'model_calls': 0, 'sources': [], 'added': [], 'rejected': 0, 'defunctSuggestions': []}
     pages = {}
     with cf.ThreadPoolExecutor(8) as ex:
         for s, r in zip(srcs, ex.map(lambda s: B.fetch(s['url'], timeout=25), srcs)):
@@ -114,6 +118,10 @@ def main():
         lk = links_of(final, body) if v else []
         rec = {'org': s['org'], 'url': s['url'], 'http': st, 'read': False, 'found': 0}
         report['sources'].append(rec)
+        if v:
+            sug = DF.scan_page_for_suggestion(s['org'], s['url'], v)
+            if sug:
+                report['defunctSuggestions'].append(sug)
         if len(v) < 150 or not lk:
             rec['why'] = f'HTTP {st}' if not (st and 200 <= st < 300) else 'page needs a browser (JS only / bot wall)'
             continue
@@ -165,6 +173,18 @@ def main():
             else:
                 report['rejected'] += 1
     used = {l['id'] for l in feed['listings']}
+    kept_added = []
+    for e in added:
+        if DF.matching_entry({'org': e.get('org'), 'iata': e.get('iata'), 'url': e.get('url')}):
+            report['rejected'] += 1
+            report['defunctSuggestions'].append({
+                'org': e.get('org'), 'url': e.get('url'),
+                'reason': 'new AI listing matches the verified-defunct blocklist; not added',
+                'status': 'suggestion', 'alreadyBlocked': True,
+            })
+            continue
+        kept_added.append(e)
+    added = kept_added
     for e in added:
         loc = e['location'] or '—'
         slug = re.sub(r'[^a-z0-9]+', '-', f"{e['org']}-{e['title']}".lower()).strip('-')[:60]
@@ -180,6 +200,8 @@ def main():
         report['added'].append({'org': e['org'], 'title': e['title'], 'url': e['url']})
     feed['count'] = len(feed['listings'])
     feed['acmiCount'] = sum(1 for l in feed['listings'] if l.get('isAcmi'))
+    at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
+    DF.append_suggestions(report['defunctSuggestions'], at=at)
     (HERE / 'careers.ai.json').write_text(json.dumps(feed, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     report['seconds'] = round(time.time() - T0)
     (HERE / 'ai_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

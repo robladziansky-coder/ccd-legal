@@ -4,13 +4,15 @@ Cabin Crew Diary - safety gates before the careers feed is published (last step 
 
 Picks the candidate (AI-extended feed if the AI step succeeded, else the re-verified feed from build_careers.py),
 checks it against the schema the app parses (src/careers/careersData.ts) and publishes it to careers/careers.json
-ONLY if it is well-formed, non-empty and has at least 50 % of the previous listing count. Otherwise the previous
+ONLY if it is well-formed, non-empty and has at least 50 % of the previous listing count. Listings for airlines on the verified-defunct blocklist (defunct_airlines.json) are dropped before those checks. Otherwise the previous
 feed is kept unchanged (including its verifiedOn date, so the app never claims a fresh check that did not happen).
 Every run is appended to careers/runs.log (one JSON line, newest last; no secrets, no personal data).
 """
 import argparse, datetime as dt, json, re, sys
 from pathlib import Path
 HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE))
+import defunct as DF
 REGIONS = {'europe', 'middleEast', 'africa', 'asia', 'americas', 'oceania', 'global'}
 POSITIONS = {'cabin', 'senior', 'vip'}
 # same cabin-crew-only rule as isCabinCrewOnly() in the app
@@ -105,6 +107,10 @@ def main():
             # drop anything the app would hide anyway, then recount
             cand['listings'] = drop_bad([l for l in cand.get('listings') or [] if INCLUDE.search(str(l.get('title', '')))
                                 and not EXCLUDE.search(str(l.get('title', ''))) and not EXCLUDE.search(re.sub(r'[-_/]', ' ', str(l.get('url', ''))))])
+            cand['listings'], dropped_defunct = DF.drop_defunct(cand['listings'])
+            if dropped_defunct:
+                rec['defunctDropped'] = len(dropped_defunct)
+                rec['defunctIds'] = sorted({d['blocked'] for d in dropped_defunct if d.get('blocked')})
             cand['count'] = len(cand['listings']); cand['acmiCount'] = sum(1 for l in cand['listings'] if l.get('isAcmi'))
             pr = problems(cand, today)
             if pr: reason = 'schema problems: ' + '; '.join(pr[:5])

@@ -15,6 +15,10 @@ Automatic refresh (`.github/workflows/careers-feed.yml`, GitHub Actions, tempora
   (HTTP 2xx + cabin crew text + not closed). At this size every source is visited at least every two days.
 - `finalize.py` publishes only a well-formed, non-empty feed with at least 50 % of the previous count (and never an empty
   one); otherwise the previous feed stays, so a partial failure cannot wipe the live list. Every run is recorded in `runs.log`.
+  Airlines on the verified-defunct blocklist (`defunct_airlines.json`, checked in `finalize.py` by name, aliases, IATA/ICAO
+  together with a name match, or URL slug) are removed and cannot reappear. The daily AI step may only append a human-review
+  suggestion to `defunct_suggestions.log` when an already-fetched career page looks like a cessation; it never auto-removes
+  a listing.
 - A weekly Sunday 03:17 UTC keepalive writes a timestamp only if `main` has had no commit for 30 days, so GitHub does not
   auto-disable scheduled workflows after 60 days of repository inactivity. Successful refresh runs already commit often
   enough that this is only a fallback.

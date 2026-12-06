@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "note": "Permanent blocklist of verified-defunct airlines, applied in finalize.py so they cannot reappear in the published feed. Suggestions from the daily AI step go to defunct_suggestions.log and are never applied automatically. Match by organisation name/aliases, IATA/ICAO (only together with a name match, in case a code is later reissued), or a distinctive URL slug. Exclusions are checked first.",
+  "airlines": [
+    {
+      "id": "ascend-airways-uk",
+      "names": [
+        "Ascend Airways",
+        "Ascend Airways Limited",
+        "Ascend Airways Ltd",
+        "Ascend Airways UK",
+        "Ascend Airways Ltd."
+      ],
+      "iata": ["YD"],
+      "icao": ["SYG"],
+      "url_slugs": ["ascend-airways"],
+      "exclusions": [
+        "Ascend Airways Malaysia",
+        "Ascend Airways Malaysia Sdn",
+        "Ascend Airways Malaysia Sdn. Bhd.",
+        "Ascend Airways Malaysia Sdn Bhd"
+      ],
+      "exclude_iata": ["AU"],
+      "exclude_icao": ["AXN"],
+      "exclude_url_slugs": ["ascend-airways-malaysia"],
+      "ceased": "2026-04-28",
+      "status": "Ceased operations and surrendered its UK AOC on 28 April 2026; in creditors' voluntary liquidation (Companies House 05228762, wound up 14 May 2026).",
+      "do_not_block": "Ascend Airways Malaysia (IATA AU / ICAO AXN) is a separate legal entity and remains in operation (CAAM air service permit to 31 October 2027; AOC renewed through 2028).",
+      "sources": [
+        {
+          "title": "Aerospace Global News — UK ACMI airline Ascend Airways collapses in liquidation",
+          "url": "https://aerospaceglobalnews.com/news/ascend-airways-collapse-uk-wet-lease-carrier/",
+          "date": "2026-04-28",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "ch-aviation — UK’s Ascend Airways to surrender UK AOC (ASG confirmed the Malaysian AOC is unaffected)",
+          "url": "https://www.ch-aviation.com/news/166584-uks-ascend-airways-to-surrender-uk-aoc",
+          "date": "2026-04-28",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "Companies House — ASCEND AIRWAYS LIMITED (05228762), status Liquidation",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/05228762",
+          "date": "2026-05-28",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "The Star / Bernama — Ascend Airways Malaysia unaffected by UK unit's wind-down",
+          "url": "https://www.thestar.com.my/business/business-news/2026/04/29/ascend-airways-malaysia-unaffected-by-uk-unit039s-wind-down",
+          "date": "2026-04-29",
+          "verified": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "airexplore",
+      "names": [
+        "Air Explore",
+        "AirExplore",
+        "Air-Explore",
+        "AirExplore, s. r. o.",
+        "AirExplore s.r.o.",
+        "Air Explore s.r.o."
+      ],
+      "iata": ["ED"],
+      "icao": ["AXE"],
+      "url_slugs": ["airexplore", "air-explore", "air_explore"],
+      "exclusions": [],
+      "ceased": "2026-11-10",
+      "status": "Slovak ACMI/charter carrier ceased operations on 10 November 2026 and applied to surrender its AOC. Okresný súd Nitra declared bankruptcy (konkurz) on 24 November 2026, case 32K/24/2026, IČO 44168802, trustee CUBE RECOVERY, k.s.",
+      "sources": [
+        {
+          "title": "AirExplore official site — Air Explore has ceased operations",
+          "url": "https://airexplore.aero/air-explore/our-company/",
+          "date": "2026-11-10",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "FlightGlobal — Avia Solutions Group blames persistent losses and excess AOCs for AirExplore axing",
+          "url": "https://www.flightglobal.com/airlines/2026/11/avia-solutions-group-blames-persistent-losses-and-excess-aocs-for-airexplore-axing/",
+          "date": "2026-11-26",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "Slovak insolvency register (REPLIK) — AirExplore, s. r. o., IČO 44168802, vyhlásený konkurz 24. 11. 2026",
+          "url": "https://sk.konkurseridag.com/konkurz/airexplore-s-r-o/44168802",
+          "date": "2026-11-24",
+          "verified": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "smartlynx",
+      "names": [
+        "SmartLynx",
+        "Smart Lynx",
+        "Smartlynx",
+        "SmartLynx Airlines",
+        "SmartLynx Airlines Latvia",
+        "SmartLynx Airlines Latvija",
+        "SIA SmartLynx Airlines",
+        "SmartLynx Airlines Estonia",
+        "Smartlynx Airlines Estonia",
+        "Smartlynx Airlines Estonia OÜ",
+        "SmartLynx Airlines Malta"
+      ],
+      "iata": ["6Y", "2N"],
+      "icao": ["ART", "MYX", "LYX"],
+      "url_slugs": ["smartlynx", "smart-lynx", "smartlynx-airlines"],
+      "exclusions": [],
+      "ceased": "2025-11-24",
+      "status": "All three AOCs ceased: Latvia operations stopped on 24 November 2025 and the company later filed for insolvency; Estonia's AOC and operating licence were revoked effective 18 December 2025; Malta also ceased commercial operations in November 2025 (IATA 2N / ICAO LYX).",
+      "entities": [
+        {
+          "name": "SmartLynx Airlines (Latvia)",
+          "iata": "6Y",
+          "icao": "ART",
+          "note": "Ceased 24 November 2025; insolvency filing reported 10 December 2025."
+        },
+        {
+          "name": "SmartLynx Airlines Estonia OÜ",
+          "icao": "MYX",
+          "note": "AOC, operations specifications and operating licence revoked from 18 December 2025 (Estonian Transport Administration)."
+        },
+        {
+          "name": "SmartLynx Airlines Malta",
+          "iata": "2N",
+          "icao": "LYX",
+          "note": "Commercial operations ceased around 24 November 2025, confirmed by the company together with the Estonia unit; all three AOCs were suspended."
+        }
+      ],
+      "sources": [
+        {
+          "title": "LSM (Latvian Public Media) — Latvia's SmartLynx Airlines ceases operations",
+          "url": "https://eng.lsm.lv/article/economy/transport/24.11.2025-latvias-smartlynx-airlines-ceases-operations.a623637/",
+          "date": "2025-11-24",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "BB.LV / LETA — company confirmed Estonia and Malta also ceased commercial operations and all three AOCs were suspended",
+          "url": "https://en.bb.lv/article/business/2025/12/12/intentional-bankruptcy-smartlynx-airlines-defends-itself-80603",
+          "date": "2025-12-12",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "Estonian Transport Administration — Smartlynx Airlines Estonia OÜ, AOC revoked from 18.12.2025",
+          "url": "https://transpordiamet.ee/lennuettevotjad/smartlynx_airlines_estonia_ou",
+          "date": "2025-12-18",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "Eurofound restructuring factsheet — SmartLynx Airlines bankruptcy, all three AOCs suspended",
+          "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/203833",
+          "date": "2025-12-10",
+          "verified": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}
