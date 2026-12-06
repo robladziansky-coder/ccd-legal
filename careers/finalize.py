@@ -16,6 +16,40 @@ POSITIONS = {'cabin', 'senior', 'vip'}
 # same cabin-crew-only rule as isCabinCrewOnly() in the app
 EXCLUDE = re.compile(r'\b(pilot|pilots|captain|first\s*officer|f/o|cadet|flight\s*deck|cockpit|engineer|engineering|technician|mechanic|dispatch(er)?|ground\s*(staff|handling|crew|operations)|check-?in|loadmaster|atc|air\s*traffic|talent\s*pool)\b', re.I)
 INCLUDE = re.compile(r'(cabin|flight\s*attendant|purser|steward|host|crew|flugbegleit|capo\s*cabina|tcp|pnc|personelu|nawat)', re.I)
+POOL = re.compile(r'expression.of.interest|\beoi\b|talent.?pool|open.?application|spontaneous|register.(your.?)?interest|general.?application|candidate.?pool', re.I)
+
+def norm_url(u):
+    """Same posting = same host+path+query; keep a hash only when it identifies a specific vacancy (Helvetic, Emirates events)."""
+    from urllib.parse import urlparse
+    raw = u or ''
+    keep_hash = 'emiratesgroupcareers' in raw or 'helvetic' in raw
+    p = urlparse(raw if keep_hash else raw.split('#')[0])
+    frag = ('#' + p.fragment) if (keep_hash and p.fragment) else ''
+    return (p.netloc.lower().replace('www.', '') + p.path.rstrip('/').lower() + (('?' + p.query) if p.query else '') + frag)
+
+def drop_bad(listings):
+    """Drop talent-pool / EOI postings and exact URL duplicates. AI listings are also unique by org+title+location,
+    and must have cabin-crew language in the URL so a model cannot relabel an office job."""
+    out, seen_u, seen_k = [], set(), set()
+    for l in listings:
+        blob = ' '.join([str(l.get('title','')), str(l.get('url','')), str(l.get('location',''))]).replace('-', ' ')
+        if POOL.search(blob):
+            continue
+        if l.get('source') == 'ai':
+            path = str(l.get('url','')).replace('-', ' ')
+            if not re.search(r'cabin|attendant|flight attendant|steward|purser|inflight|tripulante|flugbegleit|pnc|tcp', path, re.I):
+                continue
+        u = norm_url(l.get('url',''))
+        k = (str(l.get('org','')).split()[0].lower(), str(l.get('title','')).strip().lower(), str(l.get('location','')).strip().lower())
+        if not u or u in seen_u:
+            continue
+        if l.get('source') == 'ai' and k in seen_k:
+            continue
+        seen_u.add(u)
+        if l.get('source') == 'ai':
+            seen_k.add(k)
+        out.append(l)
+    return out
 
 def problems(feed, today):
     p = []
@@ -69,8 +103,8 @@ def main():
             reason = 'candidate is not valid JSON'
         if cand is not None:
             # drop anything the app would hide anyway, then recount
-            cand['listings'] = [l for l in cand.get('listings') or [] if INCLUDE.search(str(l.get('title', '')))
-                                and not EXCLUDE.search(str(l.get('title', ''))) and not EXCLUDE.search(re.sub(r'[-_/]', ' ', str(l.get('url', ''))))]
+            cand['listings'] = drop_bad([l for l in cand.get('listings') or [] if INCLUDE.search(str(l.get('title', '')))
+                                and not EXCLUDE.search(str(l.get('title', ''))) and not EXCLUDE.search(re.sub(r'[-_/]', ' ', str(l.get('url', ''))))])
             cand['count'] = len(cand['listings']); cand['acmiCount'] = sum(1 for l in cand['listings'] if l.get('isAcmi'))
             pr = problems(cand, today)
             if pr: reason = 'schema problems: ' + '; '.join(pr[:5])

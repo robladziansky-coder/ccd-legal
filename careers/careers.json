@@ -3,7 +3,7 @@
  "generatedAt": "2026-12-06T11:00:37Z",
  "verifiedOn": "2026-12-06",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 183,
+ "count": 179,
  "acmiCount": 5,
  "listings": [
   {
@@ -3023,74 +3023,6 @@
    "kind": "posting",
    "verified": "2026-12-06",
    "source": "icims"
-  },
-  {
-   "id": "virgin-australia-cabin-crew",
-   "org": "Virgin Australia",
-   "iata": "VA",
-   "title": "Cabin Crew",
-   "location": "Perth, WA, Australia",
-   "url": "https://careers.virginaustralia.com/jobs/cabin-crew-expression-of-interest-melbourne-vic-australia-5faa9415-fd49-4170-b711-42d8ef7579ec",
-   "region": "oceania",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-06",
-   "source": "ai"
-  },
-  {
-   "id": "virgin-australia-cabin-crew-brisbane-qld-australia",
-   "org": "Virgin Australia",
-   "iata": "VA",
-   "title": "Cabin Crew",
-   "location": "Brisbane, QLD, Australia",
-   "url": "https://careers.virginaustralia.com/jobs/cabin-crew-expression-of-interest-brisbane-qld-australia-ebbc63ac-54a6-466d-a796-141d5c977011",
-   "region": "oceania",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-06",
-   "source": "ai"
-  },
-  {
-   "id": "virgin-australia-cabin-crew-brisbane-qld-australia~2",
-   "org": "Virgin Australia",
-   "iata": "VA",
-   "title": "Cabin Crew",
-   "location": "Brisbane, QLD, Australia",
-   "url": "https://careers.virginaustralia.com/jobs/cabin-crew-expression-of-interest-adelaide-sa-australia-5737cd71-39c2-476e-bec6-bdb4464c4b32",
-   "region": "oceania",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-06",
-   "source": "ai"
-  },
-  {
-   "id": "virgin-australia-cabin-crew-brisbane-qld-australia~3",
-   "org": "Virgin Australia",
-   "iata": "VA",
-   "title": "Cabin Crew",
-   "location": "Brisbane, QLD, Australia",
-   "url": "https://careers.virginaustralia.com/jobs/leader-group-reporting-brisbane-qld-australia-2c536b0d-9398-437e-a7d5-52d12ad8757e",
-   "region": "oceania",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-06",
-   "source": "ai"
   }
  ]
 }

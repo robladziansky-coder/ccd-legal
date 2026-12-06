@@ -67,6 +67,26 @@ POSTING_URL = re.compile(r'(/jobs?/[^?]*\d{3,}|/job/[^/]+/|/jobs/[a-z0-9-]+-[0-9
                          r'/vacanc(?:y|ies)/\d+|/job_posting/|/careers/\d+$|jobid=|jobad&id=\d+|[?&]id=\d+|requisition|/apply/\d+|_R-?\d{4,}|/\d{5,}(?:/|$)|'
                          r'/(?:jobs?|vacatures|vacancy|offres|stellen|aviation-jobs)/[^?#]*(?:cabin|attendant|crew|steward|purser|tcp|pnc))', re.I)
 
+CABIN_IN_LINK = re.compile(r'cabin.?crew|cabin.?attendant|flight.?attendant|steward|purser|inflight|tripulante|flugbegleit|h[oô]tesse|personel.? pok|kabin|assistente di volo|\bPNC\b|\bTCP\b|nawat', re.I)
+POOL = re.compile(r'expression.of.interest|\beoi\b|talent.?pool|open.?application|spontaneous|register.(your.?)?interest|general.?application|candidate.?pool', re.I)
+
+# Prefer a city encoded in the posting slug over a location the model may have copied from another link.
+CITY_IN_SLUG = [
+    (re.compile(r'\bmelbourne\b', re.I), 'Melbourne, VIC, Australia'),
+    (re.compile(r'\bbrisbane\b', re.I), 'Brisbane, QLD, Australia'),
+    (re.compile(r'\badelaide\b', re.I), 'Adelaide, SA, Australia'),
+    (re.compile(r'\bperth\b', re.I), 'Perth, WA, Australia'),
+    (re.compile(r'\bsydney\b', re.I), 'Sydney, NSW, Australia'),
+    (re.compile(r'\bcanberra\b', re.I), 'Canberra, ACT, Australia'),
+]
+
+def loc_from_url(url, fallback):
+    path = urllib.parse.urlparse(url).path.replace('-', ' ')
+    for rx, loc in CITY_IN_SLUG:
+        if rx.search(path):
+            return loc
+    return fallback
+
 def norm(u):
     p = urllib.parse.urlparse(u)
     return (p.netloc.lower().replace('www.', '') + p.path.rstrip('/').lower() + ('?' + p.query if p.query else ''))
@@ -109,6 +129,12 @@ def main():
             except Exception: continue
             if not (0 <= n < len(lk)): continue          # model may only choose links that exist on the page
             anchor, url = lk[n]
+            blob = f"{anchor} {url}"
+            # Visible link text or the URL must already be a cabin-crew posting. Never let the model relabel another job.
+            if not CABIN_IN_LINK.search(blob):
+                report['rejected'] += 1; continue
+            if POOL.search(blob.replace('-', ' ')):
+                report['rejected'] += 1; continue
             title = anchor if B.is_cabin(anchor) else str(j.get('title') or '')[:120]
             if not B.is_cabin(title) or re.search(r'pilot|captain|first officer|engineer', title + ' ' + url, re.I):
                 report['rejected'] += 1; continue
@@ -117,16 +143,21 @@ def main():
             if not B.is_specific(url) or norm(url) in have or (s['org'].split()[0].lower(), B.clean(title).lower()) in have_t:
                 continue
             kind = 'event' if (j.get('kind') == 'event' or re.search(r'recruitment day|open day|assessment|event', title, re.I)) else 'posting'
-            loc = B.clean(str(j.get('location') or ''))[:80]
+            loc = loc_from_url(url, B.clean(str(j.get('location') or ''))[:80])
             cands.append(dict(org=s['org'], iata=s.get('iata'), title=title, location=loc, url=url,
                               region=s['region'], acmi=bool(s.get('acmi')), kind=kind, source='ai', posted=None, closes=None, check=True,
                               must=r'cabin crew|cabin attendant|flight attendant|steward|purser|inflight crew|cabin host|flugbegleit|tripulante|\bPNC\b|\bTCP\b'))
             have.add(norm(url))
             rec['found'] += 1
     added = []
+    seen_loc = set()
     with cf.ThreadPoolExecutor(8) as ex:
         for e, ok, why in ex.map(B.verify, cands):
             if ok and not B.expired_by_title(e['title']):
+                loc_key = (e['org'].split()[0].lower(), B.clean(e['title']).lower(), B.clean(e.get('location') or '').lower())
+                if loc_key in seen_loc:
+                    report['rejected'] += 1; continue
+                seen_loc.add(loc_key)
                 added.append(e)
             else:
                 report['rejected'] += 1
