@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T11:00:37Z",
+ "generatedAt": "2026-12-06T15:41:36Z",
  "verifiedOn": "2026-12-06",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
  "count": 179,
@@ -2302,9 +2302,10 @@
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-bdl",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT BDL",
    "location": "Bradley International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100507",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100507",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2313,14 +2314,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-06",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-cak",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT CAK",
-   "location": "Akron-Guangzhou Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100508-1",
+   "location": "Akron-Canton Airport",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100508-1",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2329,14 +2331,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-06",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-fll",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT FLL",
    "location": "Fort Lauderdale Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Fort-Lauderdale-Airport/Breeze-Airways-Flight-Attendant--PT-FLL_JR100509",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Fort-Lauderdale-Airport/Breeze-Airways-Flight-Attendant--PT-FLL_JR100509",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2345,14 +2348,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-06",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-msy",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT MSY",
    "location": "Louis Armstrong New Orleans International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100506",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100506",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2361,14 +2365,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-06",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-pvd",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT PVD",
    "location": "Rhode Island T.F. Green International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100505",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100505",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2377,7 +2382,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-06",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "copa-airlines-tripulante-de-cabina",
