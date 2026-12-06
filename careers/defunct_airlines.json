@@ -12,18 +12,30 @@
         "Ascend Airways UK",
         "Ascend Airways Ltd."
       ],
-      "iata": ["YD"],
-      "icao": ["SYG"],
-      "url_slugs": ["ascend-airways"],
+      "iata": [
+        "YD"
+      ],
+      "icao": [
+        "SYG"
+      ],
+      "url_slugs": [
+        "ascend-airways"
+      ],
       "exclusions": [
         "Ascend Airways Malaysia",
         "Ascend Airways Malaysia Sdn",
         "Ascend Airways Malaysia Sdn. Bhd.",
         "Ascend Airways Malaysia Sdn Bhd"
       ],
-      "exclude_iata": ["AU"],
-      "exclude_icao": ["AXN"],
-      "exclude_url_slugs": ["ascend-airways-malaysia"],
+      "exclude_iata": [
+        "AU"
+      ],
+      "exclude_icao": [
+        "AXN"
+      ],
+      "exclude_url_slugs": [
+        "ascend-airways-malaysia"
+      ],
       "ceased": "2026-04-28",
       "status": "Ceased operations and surrendered its UK AOC on 28 April 2026; in creditors' voluntary liquidation (Companies House 05228762, wound up 14 May 2026).",
       "do_not_block": "Ascend Airways Malaysia (IATA AU / ICAO AXN) is a separate legal entity and remains in operation (CAAM air service permit to 31 October 2027; AOC renewed through 2028).",
@@ -64,9 +76,17 @@
         "AirExplore s.r.o.",
         "Air Explore s.r.o."
       ],
-      "iata": ["ED"],
-      "icao": ["AXE"],
-      "url_slugs": ["airexplore", "air-explore", "air_explore"],
+      "iata": [
+        "ED"
+      ],
+      "icao": [
+        "AXE"
+      ],
+      "url_slugs": [
+        "airexplore",
+        "air-explore",
+        "air_explore"
+      ],
       "exclusions": [],
       "ceased": "2026-11-10",
       "status": "Slovak ACMI/charter carrier ceased operations on 10 November 2026 and applied to surrender its AOC. Okresný súd Nitra declared bankruptcy (konkurz) on 24 November 2026, case 32K/24/2026, IČO 44168802, trustee CUBE RECOVERY, k.s.",
@@ -106,9 +126,20 @@
         "Smartlynx Airlines Estonia OÜ",
         "SmartLynx Airlines Malta"
       ],
-      "iata": ["6Y", "2N"],
-      "icao": ["ART", "MYX", "LYX"],
-      "url_slugs": ["smartlynx", "smart-lynx", "smartlynx-airlines"],
+      "iata": [
+        "6Y",
+        "2N"
+      ],
+      "icao": [
+        "ART",
+        "MYX",
+        "LYX"
+      ],
+      "url_slugs": [
+        "smartlynx",
+        "smart-lynx",
+        "smartlynx-airlines"
+      ],
       "exclusions": [],
       "ceased": "2025-11-24",
       "status": "All three AOCs ceased: Latvia operations stopped on 24 November 2025 and the company later filed for insolvency; Estonia's AOC and operating licence were revoked effective 18 December 2025; Malta also ceased commercial operations in November 2025 (IATA 2N / ICAO LYX).",
@@ -154,6 +185,83 @@
           "title": "Eurofound restructuring factsheet — SmartLynx Airlines bankruptcy, all three AOCs suspended",
           "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/203833",
           "date": "2025-12-10",
+          "verified": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "norse-atlantic",
+      "names": [
+        "Norse Atlantic",
+        "Norse Atlantic Airways",
+        "Norse Atlantic Airways AS",
+        "Norse Atlantic ASA",
+        "Norse Atlantic UK",
+        "Norse Atlantic UK Limited",
+        "Norse Atlantic UK Ltd",
+        "Norse Atlantic UK Ltd."
+      ],
+      "iata": [
+        "N0",
+        "Z0"
+      ],
+      "icao": [
+        "NBT",
+        "UBT"
+      ],
+      "url_slugs": [
+        "norse-atlantic",
+        "norse-atlantic-airways",
+        "norse-atlantic-uk",
+        "flynorse"
+      ],
+      "exclusions": [],
+      "ceased": "2026-11-26",
+      "status": "Operations suspended on 26 November 2026; all flights cancelled and ticket sales discontinued. The Norwegian operating subsidiary Norse Atlantic Airways AS filed for bankruptcy at Agder District Court on 27 November 2026. The listed parent, Norse Atlantic ASA, filed for bankruptcy on 30 November 2026. Norse Atlantic UK Limited also cancelled all flights and suspended operations on 27 November 2026 (UK CAA). Official ICAO for the UK unit is UBT, not NRS.",
+      "instruction": "Added 2026-12-06 on Róbert's instruction after he confirmed Norse had ended.",
+      "entities": [
+        {
+          "name": "Norse Atlantic Airways AS (Norway)",
+          "iata": "N0",
+          "icao": "NBT",
+          "note": "Suspended operations 26 November 2026; bankruptcy petition 27 November 2026."
+        },
+        {
+          "name": "Norse Atlantic UK Limited",
+          "iata": "Z0",
+          "icao": "UBT",
+          "note": "Cancelled all flights and suspended operations on 27 November 2026. Authoritative code databases list ICAO UBT (callsign LONGBOAT); NRS was not a verified designator and is not used for matching."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Norse Atlantic ASA stock exchange notice — Update on financial situation – suspension of operations",
+          "url": "https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--update-on-financial-situation---suspension-of-operations,c4429581",
+          "date": "2026-11-26",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "Norse Atlantic ASA stock exchange notice — Norwegian operating subsidiary filing for bankruptcy; all flights cancelled",
+          "url": "https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--norwegian-operating-subsidiary-filing-for-bankruptcy,c4430282",
+          "date": "2026-11-27",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "Norse Atlantic ASA stock exchange notice — Filing for bankruptcy (listed parent, Agder District Court)",
+          "url": "https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--filing-for-bankruptcy,c4431267",
+          "date": "2026-11-30",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "UK Civil Aviation Authority — Statement on Norse Atlantic UK Limited (all flights cancelled, 27 November 2026)",
+          "url": "https://www.caa.co.uk/newsroom/news/uk-civil-aviation-authority-statement-norse-atlantic-uk-limited-norse",
+          "date": "2026-11-27",
+          "verified": "2026-12-06"
+        },
+        {
+          "title": "UK CAA consumer letter — Norse Atlantic UK Limited suspension of operations (cancelled all further flights on 27 November 2026)",
+          "url": "https://www.caa.co.uk/media/ccwjbcv4/20261130-norse-negative-response-letter.pdf",
+          "date": "2026-11-30",
           "verified": "2026-12-06"
         }
       ]

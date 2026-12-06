@@ -100,15 +100,17 @@ def _code_and_name_match(listing: dict, entry: dict, org_n: str) -> bool:
 
 
 def _slug_match(url: str, entry: dict) -> bool:
-    path = urlparse(url or "").path.lower()
-    if not path:
+    parsed = urlparse(url or "")
+    hay = (parsed.netloc.lower().replace("www.", "") + "/" + parsed.path.lower()).strip("/")
+    if not hay:
         return False
+    blob = "/" + hay + "/"
     for sl in entry.get("exclude_url_slugs") or []:
-        if sl and sl.lower() in path:
+        if sl and sl.lower() in hay:
             return False
     for sl in entry.get("url_slugs") or []:
         token = (sl or "").lower().strip("/")
-        if token and re.search(rf"[/._-]{re.escape(token)}(?:[/._-]|$)", "/" + path.strip("/") + "/"):
+        if token and re.search(rf"[/._-]{re.escape(token)}(?:[/._-]|$)", blob):
             return True
     return False
 
