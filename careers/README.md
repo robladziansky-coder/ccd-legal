@@ -3,8 +3,15 @@
 `careers.json` is read by the Careers (Kariéra) tab of Cabin Crew Diary:
 https://robladziansky-coder.github.io/ccd-legal/careers/careers.json
 
-`build_careers.py` (Python 3, standard library only) rebuilds it every day via
-`.github/workflows/careers-feed.yml`: it pulls cabin crew openings straight from airline job systems
+Automatic refresh (`.github/workflows/careers-feed.yml`, GitHub Actions, temporary runner discarded after each run):
+- **3× a day** (04:00, 12:00, 20:00 UTC) `build_careers.py` re-verifies every listing and rebuilds the feed.
+- **Once a day** (04:00 UTC run) `ai_discover.py` reads the airline career pages in `ai_sources.json` (Europe, Middle East,
+  Asia-Pacific and US major / regional carriers) with an open-source language model on a server, and adds a new listing only
+  if its link exists on that page, is a specific posting, and passes the same verification (HTTP 2xx + cabin crew text + not closed).
+- `finalize.py` publishes only a well-formed, non-empty feed with at least 50 % of the previous count; otherwise the previous
+  feed stays. Every run is recorded in `runs.log`.
+
+`build_careers.py` (Python 3, standard library only): it pulls cabin crew openings straight from airline job systems
 (Workable, SmartRecruiters, SuccessFactors RSS, Workday, Teamtailor, iCIMS, Ryanair/Jet2/TUI/Gulf Air/Vietjet
 lists, Emirates open days), re-verifies a curated list of specific postings, and keeps only open cabin crew
 roles and upcoming recruitment events. Pilot, ground, engineering, management roles, talent pools,

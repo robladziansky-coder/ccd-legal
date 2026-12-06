@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""
+Cabin Crew Diary - safety gates before the careers feed is published (last step of every run).
+
+Picks the candidate (AI-extended feed if the AI step succeeded, else the re-verified feed from build_careers.py),
+checks it against the schema the app parses (src/careers/careersData.ts) and publishes it to careers/careers.json
+ONLY if it is well-formed, non-empty and has at least 50 % of the previous listing count. Otherwise the previous
+feed is kept unchanged (including its verifiedOn date, so the app never claims a fresh check that did not happen).
+Every run is appended to careers/runs.log (one JSON line, newest last; no secrets, no personal data).
+"""
+import argparse, datetime as dt, json, re, sys
+from pathlib import Path
+HERE = Path(__file__).parent
+REGIONS = {'europe', 'middleEast', 'africa', 'asia', 'americas', 'oceania', 'global'}
+POSITIONS = {'cabin', 'senior', 'vip'}
+# same cabin-crew-only rule as isCabinCrewOnly() in the app
+EXCLUDE = re.compile(r'\b(pilot|pilots|captain|first\s*officer|f/o|cadet|flight\s*deck|cockpit|engineer|engineering|technician|mechanic|dispatch(er)?|ground\s*(staff|handling|crew|operations)|check-?in|loadmaster|atc|air\s*traffic|talent\s*pool)\b', re.I)
+INCLUDE = re.compile(r'(cabin|flight\s*attendant|purser|steward|host|crew|flugbegleit|capo\s*cabina|tcp|pnc|personelu|nawat)', re.I)
+
+def problems(feed, today):
+    p = []
+    if not isinstance(feed, dict): return ['not an object']
+    if not isinstance(feed.get('version'), int): p.append('version')
+    if not re.match(r'^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$', str(feed.get('generatedAt', ''))): p.append('generatedAt')
+    if not re.match(r'^\d{4}-\d\d-\d\d$', str(feed.get('verifiedOn', ''))): p.append('verifiedOn')
+    L = feed.get('listings')
+    if not isinstance(L, list) or not L: return p + ['listings empty']
+    ids = set()
+    for i, l in enumerate(L):
+        miss = [k for k in ('id', 'org', 'title', 'location', 'url', 'region', 'positions', 'category', 'isAcmi', 'kind', 'verified') if k not in l]
+        if miss: p.append(f'listing {i} missing {miss}'); continue
+        if not str(l['url']).startswith('https://'): p.append(f'listing {i} url')
+        if l['region'] not in REGIONS: p.append(f'listing {i} region {l["region"]}')
+        if not l['positions'] or not set(l['positions']) <= POSITIONS: p.append(f'listing {i} positions')
+        if l['kind'] not in ('posting', 'event'): p.append(f'listing {i} kind')
+        if not isinstance(l['isAcmi'], bool): p.append(f'listing {i} isAcmi')
+        if l['id'] in ids: p.append(f'listing {i} duplicate id')
+        ids.add(l['id'])
+    if feed.get('count') != len(L): p.append('count mismatch')
+    if feed.get('acmiCount') != sum(1 for l in L if l.get('isAcmi')): p.append('acmiCount mismatch')
+    return p
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--prev', required=True)
+    ap.add_argument('--build', default='success')
+    ap.add_argument('--ai', default='skipped')
+    ap.add_argument('--event', default='manual')
+    a = ap.parse_args()
+    today = dt.date.today().isoformat()
+    prev = json.loads(Path(a.prev).read_text(encoding='utf-8'))
+    prev_n = len(prev.get('listings') or [])
+    out = HERE / 'careers.json'
+    rec = {'at': dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z'), 'event': a.event,
+           'reverify': a.build, 'ai': a.ai, 'prevCount': prev_n}
+    cand, reason = None, ''
+    if a.build != 'success':
+        reason = 'verification run failed'
+    else:
+        src = HERE / 'careers.ai.json'
+        if a.ai == 'success' and src.exists():
+            rec['candidate'] = 'reverified+ai'
+        else:
+            src = out; rec['candidate'] = 'reverified'
+            if a.ai not in ('skipped', 'success'): rec['aiNote'] = 'AI step failed - its results were discarded'
+        try:
+            cand = json.loads(src.read_text(encoding='utf-8'))
+        except Exception as e:
+            reason = 'candidate is not valid JSON'
+        if cand is not None:
+            # drop anything the app would hide anyway, then recount
+            cand['listings'] = [l for l in cand.get('listings') or [] if INCLUDE.search(str(l.get('title', '')))
+                                and not EXCLUDE.search(str(l.get('title', ''))) and not EXCLUDE.search(re.sub(r'[-_/]', ' ', str(l.get('url', ''))))]
+            cand['count'] = len(cand['listings']); cand['acmiCount'] = sum(1 for l in cand['listings'] if l.get('isAcmi'))
+            pr = problems(cand, today)
+            if pr: reason = 'schema problems: ' + '; '.join(pr[:5])
+            elif cand['verifiedOn'] != today: reason = f'candidate verifiedOn {cand["verifiedOn"]} is not today'
+            elif cand['count'] < 15 or cand['count'] < 0.5 * prev_n: reason = f'count {cand["count"]} below 50% of previous {prev_n}'
+    if reason:
+        out.write_text(json.dumps(prev, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        rec.update(result='kept-previous', reason=reason, count=prev_n, verifiedOn=prev.get('verifiedOn'))
+    else:
+        cand['note'] = ('Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. '
+                        'Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. '
+                        'No pilot, ground or engineering roles. No generic careers portals.')
+        out.write_text(json.dumps(cand, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        rec.update(result='published', count=cand['count'], acmiCount=cand['acmiCount'], verifiedOn=cand['verifiedOn'],
+                   aiAdded=sum(1 for l in cand['listings'] if l.get('source') == 'ai'))
+    rep = HERE / 'ai_report.json'
+    if rep.exists() and a.ai != 'skipped':
+        try:
+            r = json.loads(rep.read_text(encoding='utf-8'))
+            rec['aiPagesRead'] = sum(1 for s in r['sources'] if s.get('read'))
+            rec['aiNewFound'] = len(r.get('added', []))
+            rec['aiUnreadable'] = sorted({s['org'] for s in r['sources'] if not s.get('read')})
+            rec['aiSeconds'] = r.get('seconds')
+        except Exception:
+            pass
+    logf = HERE / 'runs.log'
+    lines = logf.read_text(encoding='utf-8').splitlines() if logf.exists() else []
+    lines = (lines + [json.dumps(rec, ensure_ascii=False)])[-500:]
+    logf.write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    print(json.dumps(rec, ensure_ascii=False))
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,404 @@
+{
+ "note": "Career pages read once a day by the AI discovery step (careers/ai_discover.py). Region uses the app schema: europe, middleEast, africa, asia, americas, oceania, global.",
+ "sources": [
+  {
+   "org": "American Airlines",
+   "iata": "AA",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://jobs.aa.com/flight-attendants"
+  },
+  {
+   "org": "American Airlines",
+   "iata": "AA",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://jobs.aa.com/search/?q=flight+attendant"
+  },
+  {
+   "org": "Delta Air Lines",
+   "iata": "DL",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.delta.com/us/en/careers/flight-attendants"
+  },
+  {
+   "org": "Delta Air Lines",
+   "iata": "DL",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://delta.avature.net/en_US/careers/SearchJobs/flight%20attendant"
+  },
+  {
+   "org": "United Airlines",
+   "iata": "UA",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.united.com/us/en/search-results?keywords=flight%20attendant"
+  },
+  {
+   "org": "Southwest Airlines",
+   "iata": "WN",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.southwestair.com/flight-attendants"
+  },
+  {
+   "org": "Southwest Airlines",
+   "iata": "WN",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.southwestair.com/search-results?keywords=flight%20attendant"
+  },
+  {
+   "org": "Alaska Airlines",
+   "iata": "AS",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.alaskaair.com/"
+  },
+  {
+   "org": "JetBlue",
+   "iata": "B6",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.jetblue.com/search/?q=crewmember+inflight"
+  },
+  {
+   "org": "JetBlue",
+   "iata": "B6",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.jetblue.com/go/Inflight-Crewmembers/"
+  },
+  {
+   "org": "Spirit Airlines",
+   "iata": "NK",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.spirit.com/flight-attendants"
+  },
+  {
+   "org": "Frontier Airlines",
+   "iata": "F9",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.flyfrontier.com/careers/"
+  },
+  {
+   "org": "Allegiant Air",
+   "iata": "G4",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.allegiantair.com/flight-attendants"
+  },
+  {
+   "org": "Allegiant Air",
+   "iata": "G4",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.allegiantair.com/search/?q=flight+attendant"
+  },
+  {
+   "org": "Sun Country Airlines",
+   "iata": "SY",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.suncountry.com/"
+  },
+  {
+   "org": "Avelo Airlines",
+   "iata": "XP",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.aveloair.com/careers"
+  },
+  {
+   "org": "Breeze Airways",
+   "iata": "MX",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.flybreeze.com/careers"
+  },
+  {
+   "org": "Envoy Air",
+   "iata": "MQ",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers-envoyair.icims.com/jobs/search?ss=1&searchKeyword=flight+attendant"
+  },
+  {
+   "org": "PSA Airlines",
+   "iata": "OH",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers-psaairlines.icims.com/jobs/search?ss=1&searchKeyword=flight+attendant"
+  },
+  {
+   "org": "Piedmont Airlines",
+   "iata": "PT",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://piedmont-airlines.com/careers/"
+  },
+  {
+   "org": "SkyWest Airlines",
+   "iata": "OO",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://jobs.skywest.com/jobs?keywords=flight%20attendant"
+  },
+  {
+   "org": "Republic Airways",
+   "iata": "YX",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://rjet.com/careers/"
+  },
+  {
+   "org": "Endeavor Air",
+   "iata": "9E",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.endeavorair.com/content/endeavor-air/en_us/careers/flight-attendants.html"
+  },
+  {
+   "org": "Mesa Airlines",
+   "iata": "YV",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.mesa-air.com/careers"
+  },
+  {
+   "org": "GoJet Airlines",
+   "iata": "G7",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.gojetairlines.com/careers"
+  },
+  {
+   "org": "Air Wisconsin",
+   "iata": "ZW",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://airwis.com/careers/"
+  },
+  {
+   "org": "CommuteAir",
+   "iata": "C5",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.commuteair.com/careers/flight-attendants"
+  },
+  {
+   "org": "Silver Airways",
+   "iata": "3M",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.silverairways.com/careers"
+  },
+  {
+   "org": "Contour Airlines",
+   "iata": "LF",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.contourairlines.com/careers/"
+  },
+  {
+   "org": "Porter Airlines",
+   "iata": "PD",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers.flyporter.com/jobs?keywords=flight%20attendant"
+  },
+  {
+   "org": "Solairus Aviation",
+   "iata": null,
+   "region": "americas",
+   "acmi": false,
+   "url": "https://careers-solairus.icims.com/jobs/search?ss=1&searchKeyword=flight+attendant"
+  },
+  {
+   "org": "NetJets",
+   "iata": null,
+   "region": "americas",
+   "acmi": false,
+   "url": "https://netjets.jobs.hr.cloud.sap/ejm/search/?q=cabin+attendant"
+  },
+  {
+   "org": "Jet2",
+   "iata": "LS",
+   "region": "europe",
+   "acmi": false,
+   "url": "https://jet2careers.com/"
+  },
+  {
+   "org": "Helvetic Airways",
+   "iata": "2L",
+   "region": "europe",
+   "acmi": true,
+   "url": "https://career.helvetic.com/vacancies"
+  },
+  {
+   "org": "DAT Danish Air Transport",
+   "iata": "DX",
+   "region": "europe",
+   "acmi": true,
+   "url": "https://dat.dk/corporate/careers/"
+  },
+  {
+   "org": "Hi Fly",
+   "iata": "5K",
+   "region": "europe",
+   "acmi": true,
+   "url": "https://hifly.factorialhr.pt/"
+  },
+  {
+   "org": "ASL Airlines France",
+   "iata": "5O",
+   "region": "europe",
+   "acmi": true,
+   "url": "https://careers.aslairlines.com/"
+  },
+  {
+   "org": "Global Jet Luxembourg",
+   "iata": null,
+   "region": "europe",
+   "acmi": false,
+   "url": "https://globaljetluxembourg.recruitee.com/"
+  },
+  {
+   "org": "Astonjet",
+   "iata": null,
+   "region": "europe",
+   "acmi": false,
+   "url": "https://careers.astonjet.com/"
+  },
+  {
+   "org": "TAG Aviation",
+   "iata": null,
+   "region": "europe",
+   "acmi": false,
+   "url": "https://career.tagaviation.com/"
+  },
+  {
+   "org": "Comlux Aviation",
+   "iata": null,
+   "region": "europe",
+   "acmi": false,
+   "url": "https://comlux.bamboohr.com/careers"
+  },
+  {
+   "org": "Luxaviation Group",
+   "iata": null,
+   "region": "europe",
+   "acmi": false,
+   "url": "https://luxaviation.bamboohr.com/careers"
+  },
+  {
+   "org": "Jet Aviation",
+   "iata": null,
+   "region": "europe",
+   "acmi": false,
+   "url": "https://jobs.jetaviation.com/search/?q=cabin"
+  },
+  {
+   "org": "Lufthansa Group",
+   "iata": null,
+   "region": "europe",
+   "acmi": false,
+   "url": "https://apply.lufthansagroup.careers/index.php?ac=search_result&search_criterion_activity_level[]=&search_criterion_keyword=cabin+crew"
+  },
+  {
+   "org": "Cathay Pacific",
+   "iata": "CX",
+   "region": "asia",
+   "acmi": false,
+   "url": "https://careers.cathaypacific.com/en/careers/jobs?keywords=flight+attendant"
+  },
+  {
+   "org": "HK Express",
+   "iata": "UO",
+   "region": "asia",
+   "acmi": false,
+   "url": "https://careers.hkexpress.com/cw/en/listing/"
+  },
+  {
+   "org": "Virgin Australia",
+   "iata": "VA",
+   "region": "oceania",
+   "acmi": false,
+   "url": "https://careers.virginaustralia.com/"
+  },
+  {
+   "org": "Bluebird Airways",
+   "iata": "BZ",
+   "region": "europe",
+   "acmi": false,
+   "url": "https://www.bluebirdair.com/About-us/Careers"
+  },
+  {
+   "org": "Rotana Jet",
+   "iata": "RG",
+   "region": "middleEast",
+   "acmi": false,
+   "url": "https://rotanajet.com/careers-1"
+  },
+  {
+   "org": "FLYONE",
+   "iata": "3F",
+   "region": "europe",
+   "acmi": false,
+   "url": "https://flyone.eu/en/About-FLYONE/Careers"
+  },
+  {
+   "org": "Enter Air",
+   "iata": "E4",
+   "region": "europe",
+   "acmi": false,
+   "url": "https://fly.enterair.pl/kariera/"
+  },
+  {
+   "org": "La Compagnie",
+   "iata": "B0",
+   "region": "europe",
+   "acmi": false,
+   "url": "https://careers.werecruit.io/fr/la-compagnie"
+  },
+  {
+   "org": "SKY express",
+   "iata": "GQ",
+   "region": "europe",
+   "acmi": false,
+   "url": "https://www.skyexpress.gr/en/about-us/careers"
+  },
+  {
+   "org": "Transavia",
+   "iata": "HV",
+   "region": "europe",
+   "acmi": false,
+   "url": "https://werkenbijtransavia.nl/vacatures/"
+  },
+  {
+   "org": "Kuwait Airways",
+   "iata": "KU",
+   "region": "middleEast",
+   "acmi": false,
+   "url": "https://www.mecabincrew.com/"
+  },
+  {
+   "org": "Copa Airlines",
+   "iata": "CM",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://www.copaair.com/en/web/us/careers"
+  },
+  {
+   "org": "JetSMART",
+   "iata": "JA",
+   "region": "americas",
+   "acmi": false,
+   "url": "https://recruitment.jetsmart.net/search/?q=tripulante"
+  }
+ ]
+}
