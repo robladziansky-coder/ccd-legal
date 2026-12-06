@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T15:41:36Z",
+ "generatedAt": "2026-12-06T21:59:27Z",
  "verifiedOn": "2026-12-06",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 179,
+ "count": 175,
  "acmiCount": 5,
  "listings": [
   {
@@ -123,22 +123,6 @@
    "kind": "posting",
    "verified": "2026-12-06",
    "source": "thecrewtalk"
-  },
-  {
-   "id": "ascend-airways-ascend-airways-cabin-crew-london-gatwick",
-   "org": "Ascend Airways",
-   "title": "Ascend Airways Cabin Crew – London Gatwick",
-   "location": "London Gatwick",
-   "url": "https://careers.aviasg.com/en/aviation-jobs/ascend-airways/cabin-crew-members",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-06",
-   "source": "cabincrewwings"
   },
   {
    "id": "astonjet-vip-flight-attendant-cessna-citation-latitude",
@@ -2549,54 +2533,6 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "hawaiian-airlines-hawaiian-airlines-flight-attendant-greek-l",
-   "org": "Hawaiian Airlines",
-   "title": "Hawaiian Airlines Flight Attendant Greek Language Qualified",
-   "location": "Honolulu, HI",
-   "url": "https://careers.alaskaair.com/honolulu-hi/hawaiian-airlines-flight-attendant-greek-language-qualified/6682210B417C4AC8B7D13D8BDEF85E19/job/",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-06",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "hawaiian-airlines-hawaiian-airlines-flight-attendant-greek-l-los-angeles-ca",
-   "org": "Hawaiian Airlines",
-   "title": "Hawaiian Airlines Flight Attendant Greek Language Qualified",
-   "location": "Los Angeles, CA",
-   "url": "https://careers.alaskaair.com/los-angeles-ca/hawaiian-airlines-flight-attendant-greek-language-qualified/AC9D3A72B3B542E4A3E8B096350BF061/job/",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-06",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "hawaiian-airlines-hawaiian-airlines-flight-attendant-greek-l-seattle-wa",
-   "org": "Hawaiian Airlines",
-   "title": "Hawaiian Airlines Flight Attendant Greek Language Qualified",
-   "location": "Seattle, WA",
-   "url": "https://careers.alaskaair.com/seattle-wa/hawaiian-airlines-flight-attendant-greek-language-qualified/05CD0C80DAA34EEFA521E98BC8677447/job/",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-06",
-   "source": "thecrewtalk"
-  },
-  {
    "id": "jet-aviation-cabin-attendant-global-8000-bradley-ct-vip",
    "org": "Jet Aviation",
    "title": "Cabin Attendant - Global 8000 (Bradley, CT) · VIP",
@@ -2734,7 +2670,7 @@
    "org": "PSA Airlines",
    "title": "Flight Attendant",
    "location": "Charlotte | US-VA-Arlington | US-TX-Dallas | US-OH-Vandalia | US-PA-Philadelphia, NC, US",
-   "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant/job",
+   "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant-trainee/job",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2750,7 +2686,7 @@
    "org": "PSA Airlines",
    "title": "Flight Attendant",
    "location": "Charlotte | US-VA-Arlington | US-TX-Dallas | US-OH-Vandalia | US-PA-Philadelphia, NC, US",
-   "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant-trainee/job",
+   "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant/job",
    "region": "americas",
    "positions": [
     "cabin"
