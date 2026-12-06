@@ -1,12 +1,37 @@
 name: Careers feed refresh
 
-# Re-verifies every listing 3x a day; the heavier AI discovery runs once a day (morning run) or on manual start.
-# Everything runs on a temporary GitHub-hosted runner that is discarded after the job.
+# Re-verifies listings three times a day; the heavier AI discovery runs in the
+# morning slot (or its backups) if it has not already succeeded that UTC day,
+# and on manual start when the "ai" input is true.
+# Everything runs on a temporary GitHub-hosted runner discarded after the job.
+#
+# Crons are at minute 17, not the top of the hour: GitHub schedule triggers are
+# best-effort and often delayed or skipped when many repositories fire at :00.
+# Each primary slot has +1h and +2h backups. A run exits green in seconds, with
+# no commit, when its work is already done (fresh feed, or AI already succeeded
+# today). workflow_dispatch always proceeds and honours the ai input.
 on:
   schedule:
-    - cron: '0 4 * * *'    # morning run: re-verify + AI discovery (05:00 Bratislava in winter, 06:00 in summer)
-    - cron: '0 12 * * *'   # re-verify only
-    - cron: '0 20 * * *'   # re-verify only
+    # Morning: re-verify + AI discovery if none succeeded yet today
+    # 04:17 UTC = 05:17 Europe/Bratislava in winter, 06:17 in summer
+    - cron: '17 4 * * *'
+    - cron: '17 5 * * *'   # backup +1h
+    - cron: '17 6 * * *'   # backup +2h
+    # Midday re-verify only
+    # 12:17 UTC = 13:17 Europe/Bratislava in winter, 14:17 in summer
+    - cron: '17 12 * * *'
+    - cron: '17 13 * * *'  # backup +1h
+    - cron: '17 14 * * *'  # backup +2h
+    # Evening re-verify only
+    # 20:17 UTC = 21:17 Europe/Bratislava in winter, 22:17 in summer
+    - cron: '17 20 * * *'
+    - cron: '17 21 * * *'  # backup +1h
+    - cron: '17 22 * * *'  # backup +2h
+    # Weekly keepalive: commit only if main has had no commit for 30 days.
+    # GitHub auto-disables scheduled workflows on public repos after 60 days
+    # of repository inactivity; regular feed commits usually prevent that.
+    # Sunday 03:17 UTC = 04:17 Europe/Bratislava in winter, 05:17 in summer
+    - cron: '17 3 * * 0'
   workflow_dispatch:
     inputs:
       ai:
@@ -32,25 +57,39 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Decide whether this run should proceed
+        id: guard
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_AI: ${{ inputs.ai }}
+        run: python3 careers/schedule_guard.py
+
+      - name: Skip — work already done
+        if: steps.guard.outputs.skip == 'true'
+        run: echo "${{ steps.guard.outputs.reason }}"
+
+      - name: Record a keepalive commit if the repo would otherwise go stale
+        if: steps.guard.outputs.keepalive == 'true'
+        run: |
+          mkdir -p .github
+          date -u +%Y-%m-%dT%H:%MZ > .github/careers-keepalive
+          echo "keepalive written: $(cat .github/careers-keepalive)"
+
       - name: Keep a copy of the current feed
+        if: steps.guard.outputs.skip != 'true' && steps.guard.outputs.keepalive != 'true'
         run: cp careers/careers.json "$RUNNER_TEMP/prev.json"
 
       - name: Re-verify listings and rebuild from airline job systems
         id: build
+        if: steps.guard.outputs.skip != 'true' && steps.guard.outputs.keepalive != 'true'
         continue-on-error: true
         timeout-minutes: 25
         run: python3 careers/build_careers.py 2> "$RUNNER_TEMP/build.log"
 
-      - name: Decide whether AI discovery runs
-        id: mode
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 4 * * *" ]; then echo "ai=true" >> "$GITHUB_OUTPUT";
-          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.ai }}" = "true" ]; then echo "ai=true" >> "$GITHUB_OUTPUT";
-          else echo "ai=false" >> "$GITHUB_OUTPUT"; fi
-
       - name: Start language model on the runner
         id: aisetup
-        if: steps.mode.outputs.ai == 'true' && steps.build.outcome == 'success'
+        if: steps.guard.outputs.ai == 'true' && steps.build.outcome == 'success'
         continue-on-error: true
         timeout-minutes: 10
         run: |
@@ -66,22 +105,29 @@ jobs:
         run: python3 careers/ai_discover.py 2> "$RUNNER_TEMP/ai.log"
 
       - name: Safety gates and publish decision
+        if: steps.guard.outputs.skip != 'true' && steps.guard.outputs.keepalive != 'true'
         run: |
           AI="${{ steps.ai.outcome }}"; [ -z "$AI" ] && AI=skipped
           python3 careers/finalize.py --prev "$RUNNER_TEMP/prev.json" --build "${{ steps.build.outcome }}" --ai "$AI" --event "${{ github.event_name }} ${{ github.event.schedule }}"
 
       - name: Commit refreshed feed
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "ccd-careers-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add careers/careers.json careers/runs.log
+          if [ -f .github/careers-keepalive ]; then git add .github/careers-keepalive; fi
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
-          git commit -m "careers: automatic refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          if [ "${{ steps.guard.outputs.keepalive }}" = "true" ]; then
+            git commit -m "careers: keepalive $(date -u +%Y-%m-%dT%H:%MZ)"
+          else
+            git commit -m "careers: automatic refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          fi
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
           exit 1
 
       - name: Keep run logs (14 days)
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true' && steps.guard.outputs.keepalive != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: careers-logs-${{ github.run_id }}

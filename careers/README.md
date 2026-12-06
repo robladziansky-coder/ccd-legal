@@ -4,13 +4,20 @@
 https://robladziansky-coder.github.io/ccd-legal/careers/careers.json
 
 Automatic refresh (`.github/workflows/careers-feed.yml`, GitHub Actions, temporary runner discarded after each run):
-- **3× a day** (04:00, 12:00, 20:00 UTC) `build_careers.py` re-verifies every listing and rebuilds the feed.
-- **Once a day** (04:00 UTC run) `ai_discover.py` reads a rotating batch of up to 50 pages from `ai_sources.json` (86 readable
+- **3× a day** at 04:17, 12:17 and 20:17 UTC (05:17, 13:17 and 21:17 Europe/Bratislava in winter; one hour later in summer)
+  `build_careers.py` re-verifies every listing and rebuilds the feed. Each slot has +1h and +2h backups. Runs start at
+  minute 17 so GitHub is less likely to skip them than jobs scheduled on the hour. A backup exits in seconds, with no
+  commit, when the feed was already refreshed in the last 4 hours.
+- **Once a day** (04:17 UTC morning slot, or a backup if that run did not succeed) `ai_discover.py` reads a rotating batch of
+  up to 50 pages from `ai_sources.json` (86 readable
   career sites across Europe, the Middle East, Africa, Asia, the Americas and Oceania) with an open-source language model on a
   server, and adds a new listing only if its link exists on that page, is a specific posting, and passes the same verification
   (HTTP 2xx + cabin crew text + not closed). At this size every source is visited at least every two days.
-- `finalize.py` publishes only a well-formed, non-empty feed with at least 50 % of the previous count; otherwise the previous
-  feed stays. Every run is recorded in `runs.log`.
+- `finalize.py` publishes only a well-formed, non-empty feed with at least 50 % of the previous count (and never an empty
+  one); otherwise the previous feed stays, so a partial failure cannot wipe the live list. Every run is recorded in `runs.log`.
+- A weekly Sunday 03:17 UTC keepalive writes a timestamp only if `main` has had no commit for 30 days, so GitHub does not
+  auto-disable scheduled workflows after 60 days of repository inactivity. Successful refresh runs already commit often
+  enough that this is only a fallback.
 
 `build_careers.py` (Python 3, standard library only): it pulls cabin crew openings straight from airline job systems
 (Workable, SmartRecruiters, SuccessFactors RSS, Workday, Teamtailor, iCIMS, Ryanair/Jet2/TUI/Gulf Air/Vietjet
