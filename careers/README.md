@@ -33,3 +33,9 @@ Quality gate: cabin crew / flight attendant / purser / senior / VIP / cabin crew
 dispatchers, ground handlers (e.g. airport "cabin supervisor" cleaning roles), lounges, talent pools, expressions of interest,
 open applications, generic careers or search pages, closed/filled postings or past dates. Dedupe by URL and by airline + role + location.
 ACMI tag = operators whose core business is wet lease (Enter Air is a charter airline and is NOT tagged ACMI).
+
+## Model licence notice
+The daily AI step (`ai_discover.py`, set in `.github/workflows/careers-feed.yml`) downloads the open-source model
+**qwen2.5:1.5b** (Qwen2.5 1.5B Instruct, Apache License 2.0, © Alibaba Cloud) and the Ollama runtime (MIT License) onto
+the temporary GitHub runner only; nothing is redistributed. Do not switch to qwen2.5:3b or 72b – those use the
+non-commercial Qwen Research / Qwen licence and this app is paid. Licence: https://www.apache.org/licenses/LICENSE-2.0

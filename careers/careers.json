@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T14:29:01Z",
- "verifiedOn": "2026-12-03",
- "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 184,
+ "generatedAt": "2026-12-06T10:43:27Z",
+ "verifiedOn": "2026-12-06",
+ "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
+ "count": 179,
  "acmiCount": 5,
  "listings": [
   {
@@ -20,7 +20,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -37,7 +37,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -54,7 +54,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -71,7 +71,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -88,7 +88,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -105,8 +105,24 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
+  },
+  {
+   "id": "air-europa-administrativo-a-de-gesti-n-de-tripulantes-de-cab",
+   "org": "Air Europa",
+   "title": "Administrativo/a de Gestión de Tripulantes de Cabina (TCP) – Madrid aeropuerto",
+   "location": "Madrid",
+   "url": "https://vacantes.aireuropa.com/jobs/administrativo-a-de-gestion-de-tripulantes-de-cabina-tcp-madrid-aeropuerto",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-06",
+   "source": "thecrewtalk"
   },
   {
    "id": "ascend-airways-ascend-airways-cabin-crew-london-gatwick",
@@ -121,7 +137,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "cabincrewwings"
   },
   {
@@ -138,7 +154,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -155,7 +171,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -171,7 +187,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -188,7 +204,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -205,7 +221,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -222,7 +238,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -239,7 +255,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -256,7 +272,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -273,7 +289,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -290,7 +306,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -307,7 +323,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -324,7 +340,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -341,7 +357,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -358,7 +374,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -375,7 +391,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -392,7 +408,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -409,7 +425,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -426,7 +442,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -443,15 +459,15 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-58-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-49-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (58 upcoming)",
-   "location": "London 03 Dec · Munich 03 Dec · Nice 03 Dec · Alicante 04 Dec · Vienna 04 Dec · Bari 05 Dec …",
+   "title": "Cabin Crew Open Days & Assessments – Europe (49 upcoming)",
+   "location": "Bucharest 06 Dec · Krakow 06 Dec · Nottingham 06 Dec · Valencia 06 Dec · Antwerp 07 Dec · Nis 07 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
    "positions": [
@@ -461,7 +477,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2027-01-06",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "emirates-events"
   },
   {
@@ -478,41 +494,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "curated"
-  },
-  {
-   "id": "eurowings-cabin-crew-member-with-flying-experience",
-   "org": "Eurowings",
-   "iata": "EW",
-   "title": "Cabin Crew Member – with flying experience",
-   "location": "Stuttgart, Germany",
-   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=137149",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "curated"
-  },
-  {
-   "id": "eurowings-cabin-crew-member-without-flying-experience",
-   "org": "Eurowings",
-   "iata": "EW",
-   "title": "Cabin Crew Member – without flying experience",
-   "location": "Stuttgart, Germany",
-   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=137147",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -529,15 +511,16 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
+   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -545,8 +528,8 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
+   "verified": "2026-12-06",
+   "source": "workday"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -562,7 +545,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -579,7 +562,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -596,7 +579,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -613,7 +596,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -630,7 +613,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -647,24 +630,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "jet-aviation-vip-cabin-attendant-bratislava-based",
-   "org": "Jet Aviation",
-   "title": "VIP Cabin Attendant - Bratislava Based",
-   "location": "Kloten, Zurich, CH",
-   "url": "https://jobs.jetaviation.com/job/Kloten-VIP-Cabin-Attendant-Bratislava-Based-Zuri-8302/1330545957/",
-   "region": "europe",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -681,7 +647,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "jet2"
   },
   {
@@ -697,7 +663,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -713,7 +679,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -730,7 +696,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "jet2"
   },
   {
@@ -746,7 +712,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -763,7 +729,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -781,7 +747,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-12-03",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "indigo"
   },
   {
@@ -798,7 +764,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -815,7 +781,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -832,7 +798,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -849,7 +815,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -866,7 +832,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -883,7 +849,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -900,7 +866,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -918,7 +884,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-06-22",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workable"
   },
   {
@@ -936,7 +902,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-06-22",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workable"
   },
   {
@@ -954,7 +920,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-06-22",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workable"
   },
   {
@@ -970,7 +936,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -986,7 +952,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1003,7 +969,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1020,7 +986,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1037,7 +1003,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1054,7 +1020,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1071,7 +1037,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1088,7 +1054,24 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-stansted-15th-january-202",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Stansted – 15th January 2027",
+   "location": "Stansted",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-stansted-15th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1105,7 +1088,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1122,7 +1105,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1139,7 +1122,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1156,7 +1139,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1173,7 +1156,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1190,7 +1173,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1207,7 +1190,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "ryanair"
   },
   {
@@ -1224,7 +1207,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -1241,7 +1224,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -1258,7 +1241,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -1275,7 +1258,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "teamtailor"
   },
   {
@@ -1291,7 +1274,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1307,7 +1290,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1324,7 +1307,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "tui"
   },
   {
@@ -1340,7 +1323,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1356,7 +1339,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1373,7 +1356,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -1390,7 +1373,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -1407,7 +1390,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -1424,7 +1407,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -1441,7 +1424,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -1458,7 +1441,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -1475,7 +1458,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -1492,7 +1475,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1509,7 +1492,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1526,7 +1509,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -1544,7 +1527,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-11-19",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "smartrecruiters"
   },
   {
@@ -1562,7 +1545,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-11-09",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "smartrecruiters"
   },
   {
@@ -1580,7 +1563,7 @@
    "isAcmi": false,
    "kind": "posting",
    "closes": "2026-12-16",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "sniperhire"
   },
   {
@@ -1598,7 +1581,7 @@
    "isAcmi": false,
    "kind": "posting",
    "closes": "2026-12-31",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "sniperhire"
   },
   {
@@ -1616,7 +1599,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2025-11-18",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "meccti"
   },
   {
@@ -1634,7 +1617,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2025-11-13",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "meccti"
   },
   {
@@ -1652,7 +1635,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2025-11-13",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "meccti"
   },
   {
@@ -1669,7 +1652,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1686,7 +1669,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-02-09",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "meccti"
   },
   {
@@ -1703,7 +1686,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-02-09",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "meccti"
   },
   {
@@ -1720,7 +1703,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-02-09",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "meccti"
   },
   {
@@ -1737,7 +1720,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-08-25",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "meccti"
   },
   {
@@ -1754,7 +1737,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-02-09",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "meccti"
   },
   {
@@ -1771,7 +1754,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1788,7 +1771,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1805,7 +1788,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1822,7 +1805,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1839,7 +1822,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1856,7 +1839,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1873,7 +1856,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1890,7 +1873,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   },
   {
@@ -1907,7 +1890,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1923,7 +1906,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1940,7 +1923,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -1957,7 +1940,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -1975,7 +1958,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-22",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "emirates-events"
   },
   {
@@ -1992,7 +1975,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -2009,7 +1992,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
@@ -2026,7 +2009,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2043,7 +2026,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2060,7 +2043,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workday"
   },
   {
@@ -2077,7 +2060,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workday"
   },
   {
@@ -2094,7 +2077,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -2111,7 +2094,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "successfactors"
   },
   {
@@ -2128,7 +2111,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2145,7 +2128,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2163,7 +2146,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-31",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "vietjet"
   },
   {
@@ -2181,25 +2164,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-19",
-   "verified": "2026-12-03",
-   "source": "vietjet"
-  },
-  {
-   "id": "vietjet-initial-cabin-crew-career-day-ho-chi-minh-5-dec-2026",
-   "org": "Vietjet",
-   "iata": "VJ",
-   "title": "Initial Cabin Crew Career Day - Ho Chi Minh (5 Dec, 2026)",
-   "location": "Vietnam",
-   "url": "https://jobs.vietjetair.com/Jobs/Vacancy/3173",
-   "region": "asia",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "closes": "2026-12-05",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "vietjet"
   },
   {
@@ -2215,15 +2180,15 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-oceania-6-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-oceania-5-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Oceania (6 upcoming)",
-   "location": "Perth 04 Dec · Adelaide 06 Dec · Auckland 07 Dec · Melbourne 09 Dec · Gold Coast 15 Dec · Sydney 17 Dec",
+   "title": "Cabin Crew Open Days & Assessments – Oceania (5 upcoming)",
+   "location": "Adelaide 06 Dec · Auckland 07 Dec · Melbourne 09 Dec · Gold Coast 15 Dec · Sydney 17 Dec",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#oceania",
    "region": "oceania",
    "positions": [
@@ -2233,8 +2198,24 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-17",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "emirates-events"
+  },
+  {
+   "id": "rex-flight-attendant-perth-wa",
+   "org": "Rex",
+   "title": "Flight Attendant - Perth, WA",
+   "location": "Sydney (SYD)",
+   "url": "https://careers.rex.com.au/job-details/query/Flight+Attendant+-+Perth%2C+WA/in/Australia/9856895/",
+   "region": "oceania",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-06",
+   "source": "thecrewtalk"
   },
   {
    "id": "virgin-australia-cabin-crew-perth",
@@ -2250,15 +2231,15 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-africa-6-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-africa-4-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Africa (6 upcoming)",
-   "location": "Cape Town 03 Dec · Mauritius 03 Dec · Durban 08 Dec · Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec",
+   "title": "Cabin Crew Open Days & Assessments – Africa (4 upcoming)",
+   "location": "Durban 08 Dec · Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
    "region": "africa",
    "positions": [
@@ -2268,8 +2249,24 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-20",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "emirates-events"
+  },
+  {
+   "id": "air-canada-flight-attendant",
+   "org": "Air Canada",
+   "title": "Flight Attendant",
+   "location": "TORONTO, ONTARIO, CANADA",
+   "url": "https://careers.aircanada.com/ca/en/job/40058/Flight-Attendant",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-06",
+   "source": "thecrewtalk"
   },
   {
    "id": "avelo-airlines-flight-attendant",
@@ -2284,7 +2281,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2300,7 +2297,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2309,7 +2306,7 @@
    "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT BDL",
    "location": "Bradley International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100006",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100507",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2317,7 +2314,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workday"
   },
   {
@@ -2326,7 +2323,7 @@
    "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT CAK",
    "location": "Akron-Canton Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100007",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100508-1",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2334,7 +2331,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workday"
   },
   {
@@ -2343,7 +2340,7 @@
    "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT FLL",
    "location": "Fort Lauderdale Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Fort-Lauderdale-Airport/Breeze-Airways-Flight-Attendant--PT-FLL_JR100008",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Fort-Lauderdale-Airport/Breeze-Airways-Flight-Attendant--PT-FLL_JR100509",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2351,7 +2348,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workday"
   },
   {
@@ -2360,7 +2357,7 @@
    "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT MSY",
    "location": "Louis Armstrong New Orleans International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100009",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100506",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2368,7 +2365,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workday"
   },
   {
@@ -2377,7 +2374,7 @@
    "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT PVD",
    "location": "Rhode Island T.F. Green International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100011",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100505",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2385,7 +2382,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "workday"
   },
   {
@@ -2401,15 +2398,15 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-north-america-5-up",
+   "id": "emirates-cabin-crew-open-days-assessments-north-america-4-up",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – North America (5 upcoming)",
-   "location": "Miami 04 Dec · Dallas 09 Dec · Los Angeles 11 Dec · Vancouver 17 Dec · Mexico City 19 Dec",
+   "title": "Cabin Crew Open Days & Assessments – North America (4 upcoming)",
+   "location": "Dallas 09 Dec · Los Angeles 11 Dec · Vancouver 17 Dec · Mexico City 19 Dec",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#north-america",
    "region": "americas",
    "positions": [
@@ -2419,7 +2416,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-19",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "emirates-events"
   },
   {
@@ -2437,25 +2434,8 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2027-01-30",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "emirates-events"
-  },
-  {
-   "id": "envoy-air-flight-attendant",
-   "org": "Envoy Air",
-   "iata": "MQ",
-   "title": "Flight Attendant",
-   "location": "Dallas-Fort Worth (DFW), USA",
-   "url": "https://careers-envoyair.icims.com/jobs/12624/flight-attendant/job",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "curated"
   },
   {
    "id": "globalx-flight-attendant",
@@ -2470,7 +2450,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2486,7 +2466,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2502,7 +2482,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2518,7 +2498,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2534,7 +2514,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2550,7 +2530,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2566,7 +2546,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2582,7 +2562,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2598,7 +2578,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2614,7 +2594,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2631,7 +2611,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2648,7 +2628,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2665,7 +2645,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2681,7 +2661,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2697,7 +2677,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2713,7 +2693,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2730,7 +2710,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2747,11 +2727,27 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
    "id": "psa-airlines-flight-attendant",
+   "org": "PSA Airlines",
+   "title": "Flight Attendant",
+   "location": "Charlotte | US-VA-Arlington | US-TX-Dallas | US-OH-Vandalia | US-PA-Philadelphia, NC, US",
+   "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant/job",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-06",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "psa-airlines-flight-attendant-charlotte-us-va-arlington-us-tx-dallas-us-oh-vanda",
    "org": "PSA Airlines",
    "title": "Flight Attendant",
    "location": "Charlotte | US-VA-Arlington | US-TX-Dallas | US-OH-Vandalia | US-PA-Philadelphia, NC, US",
@@ -2763,7 +2759,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2779,7 +2775,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2796,8 +2792,24 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "curated"
+  },
+  {
+   "id": "republic-airways-flight-attendant",
+   "org": "Republic Airways",
+   "title": "Flight Attendant",
+   "location": "12 Locations",
+   "url": "https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/United-States/Flight-Attendant_JR-004855-1",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-06",
+   "source": "thecrewtalk"
   },
   {
    "id": "skywest-airlines-flight-attendant",
@@ -2812,7 +2824,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2829,7 +2841,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2846,7 +2858,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2863,7 +2875,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2880,7 +2892,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2897,7 +2909,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2914,7 +2926,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2931,7 +2943,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2948,7 +2960,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2965,7 +2977,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -2982,24 +2994,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-g700-flight-attendant-van-nuys-",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream G700 Flight Attendant - Van Nuys, CA · VIP",
-   "location": "Van Nuys, CA, US",
-   "url": "https://careers-solairus.icims.com/jobs/2006/gulfstream-g700-flight-attendant---van-nuys%2c-ca/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -3016,87 +3011,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "united-airlines-flight-attendant-dutch-speakers-only",
-   "org": "United Airlines",
-   "title": "Flight Attendant (Dutch Speakers Only)",
-   "location": "Newark, New Jersey, United States",
-   "url": "https://careers.united.com/us/en/job/FA2026-LQ-DUT-4/Flight-Attendant-Dutch-Speakers-Only",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "united-airlines-flight-attendant-german-speakers-only",
-   "org": "United Airlines",
-   "title": "Flight Attendant (German Speakers Only)",
-   "location": "Newark, New Jersey, United States",
-   "url": "https://careers.united.com/us/en/job/FA2026-LQ-GER-4/Flight-Attendant-German-Speakers-Only",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "united-airlines-flight-attendant-greek-speakers-only",
-   "org": "United Airlines",
-   "title": "Flight Attendant (Greek Speakers Only)",
-   "location": "Newark, New Jersey, United States",
-   "url": "https://careers.united.com/us/en/job/FA2026-LQ-GRE-4/Flight-Attendant-Greek-Speakers-Only",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "united-airlines-flight-attendant-hebrew-speakers-only",
-   "org": "United Airlines",
-   "title": "Flight Attendant (Hebrew Speakers Only)",
-   "location": "Newark, New Jersey, United States",
-   "url": "https://careers.united.com/us/en/job/FA2026-LQ-HEB-4/Flight-Attendant-Hebrew-Speakers-Only",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "united-airlines-flight-attendant-italian-speakers-only",
-   "org": "United Airlines",
-   "title": "Flight Attendant (Italian Speakers Only)",
-   "location": "Newark, New Jersey, United States",
-   "url": "https://careers.united.com/us/en/job/FA2026-LQ-ITA-4/Flight-Attendant-Italian-Speakers-Only",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "thecrewtalk"
   },
   {
@@ -3112,7 +3027,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-03",
+   "verified": "2026-12-06",
    "source": "icims"
   }
  ]

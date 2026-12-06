@@ -1,0 +1,1 @@
+{"at": "2026-12-06T10:44:46Z", "event": "manual re-verify (model step pending workflow)", "reverify": "success", "ai": "skipped", "prevCount": 184, "candidate": "reverified", "result": "published", "count": 179, "acmiCount": 5, "verifiedOn": "2026-12-06", "aiAdded": 0}
