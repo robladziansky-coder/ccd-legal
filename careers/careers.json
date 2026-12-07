@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T02:35:23Z",
+ "generatedAt": "2026-12-07T15:12:35Z",
  "verifiedOn": "2026-12-07",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 176,
+ "count": 178,
  "acmiCount": 5,
  "listings": [
   {
@@ -501,10 +501,9 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
-   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -513,7 +512,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-07",
-   "source": "workday"
+   "source": "thecrewtalk"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -963,6 +962,23 @@
    "title": "Cabin Crew Recruitment Day – Dublin – 15th December 2026",
    "location": "Dublin",
    "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-dublin-15th-december-2026/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-07",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-dublin-8th-january-2027",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Dublin – 8th January 2027",
+   "location": "Dublin",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-dublin-8th-january-2027/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -1656,6 +1672,23 @@
    "kind": "posting",
    "verified": "2026-12-07",
    "source": "thecrewtalk"
+  },
+  {
+   "id": "meccti-for-a-kuwait-based-airline-cabin-crew-india-recruitme",
+   "org": "MECCTI (for a Kuwait-based airline)",
+   "title": "Cabin Crew - India Recruitment (Indian Citizens and Nationals)",
+   "location": "Jordan",
+   "url": "https://recruitcrm.io/apply/17961204529200021393atI",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-12-01",
+   "verified": "2026-12-07",
+   "source": "meccti"
   },
   {
    "id": "meccti-for-a-kuwait-based-airline-cabin-crew-kyrgyzstan-recr",
