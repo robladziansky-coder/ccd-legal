@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T15:30:06Z",
+ "generatedAt": "2026-12-08T23:36:04Z",
  "verifiedOn": "2026-12-08",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 179,
+ "count": 181,
  "acmiCount": 5,
  "listings": [
   {
@@ -1691,23 +1691,6 @@
    "source": "meccti"
   },
   {
-   "id": "luxaviation-group-cabin-attendant-vip",
-   "org": "Luxaviation Group",
-   "title": "Cabin Attendant · VIP",
-   "location": "Dubai",
-   "url": "https://luxaviation.bamboohr.com/careers/455",
-   "region": "middleEast",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-08",
-   "source": "thecrewtalk"
-  },
-  {
    "id": "meccti-for-a-kuwait-based-airline-cabin-crew-kyrgyzstan-recr",
    "org": "MECCTI (for a Kuwait-based airline)",
    "title": "Cabin Crew - Kyrgyzstan Recruitment (For Kyrgyzstan nationals)",
@@ -2046,6 +2029,23 @@
    "kind": "posting",
    "verified": "2026-12-08",
    "source": "curated"
+  },
+  {
+   "id": "jet-aviation-cabin-attendant-g7500-japan-hongkong-based-vip",
+   "org": "Jet Aviation",
+   "title": "Cabin Attendant G7500 (Japan/HongKong-based) · VIP",
+   "location": "Kowloon, HK",
+   "url": "https://jobs.jetaviation.com/job/Kowloon-Cabin-Attendant-G7500-%28JapanHongKong-based%29/1376498257/",
+   "region": "asia",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-08",
+   "source": "thecrewtalk"
   },
   {
    "id": "jet-aviation-cabin-attendant-g7500-japan-korea-based-vip",
@@ -2753,6 +2753,22 @@
    "source": "thecrewtalk"
   },
   {
+   "id": "nolinor-aviation-flight-attendant-ready-for-takeoff",
+   "org": "Nolinor Aviation",
+   "title": "Flight Attendant – Ready for Takeoff",
+   "location": "Mirabel (YMX)",
+   "url": "https://nolinor.com/en/careers/flight-attendant-ready-for-takeoff-3/?id=Flight%20Attendant%20–%20Ready%20for%20Takeoff&location=Mirabel%20(YMX)",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-08",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "psa-airlines-flight-attendant",
    "org": "PSA Airlines",
    "title": "Flight Attendant",
@@ -2816,6 +2832,23 @@
    "kind": "posting",
    "verified": "2026-12-08",
    "source": "curated"
+  },
+  {
+   "id": "schubach-aviation-cabin-attendant-vip",
+   "org": "Schubach Aviation",
+   "title": "Cabin Attendant · VIP",
+   "location": "Oxford, CT, US",
+   "url": "https://schubachaviation.isolvedhire.com/jobs/1918291",
+   "region": "americas",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-08",
+   "source": "thecrewtalk"
   },
   {
    "id": "skywest-airlines-flight-attendant",
