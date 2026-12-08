@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T02:02:26Z",
+ "generatedAt": "2026-12-08T06:47:42Z",
  "verifiedOn": "2026-12-08",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
  "count": 178,
@@ -501,9 +501,10 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
+   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -512,7 +513,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-08",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
