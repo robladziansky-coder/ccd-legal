@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T23:36:04Z",
- "verifiedOn": "2026-12-08",
+ "generatedAt": "2026-12-09T04:48:28Z",
+ "verifiedOn": "2026-12-09",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 181,
+ "count": 180,
  "acmiCount": 5,
  "listings": [
   {
@@ -20,7 +20,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -37,7 +37,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -54,7 +54,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -71,7 +71,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -88,7 +88,7 @@
    "category": "acmi",
    "isAcmi": true,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -105,7 +105,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -121,7 +121,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -138,7 +138,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -155,7 +155,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -171,7 +171,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -188,7 +188,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -205,7 +205,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -222,7 +222,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -239,7 +239,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -256,7 +256,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -273,7 +273,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -290,7 +290,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -307,7 +307,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -324,7 +324,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -341,7 +341,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -358,7 +358,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -375,7 +375,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -392,7 +392,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -409,7 +409,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -426,7 +426,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -443,15 +443,15 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-45-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-42-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (45 upcoming)",
-   "location": "Budapest 08 Dec · Dortmund 08 Dec · Edinburgh 08 Dec · Bristol 09 Dec · Brussels 09 Dec · Frankfurt 10 Dec …",
+   "title": "Cabin Crew Open Days & Assessments – Europe (42 upcoming)",
+   "location": "Bristol 09 Dec · Brussels 09 Dec · Frankfurt 10 Dec · Newcastle 10 Dec · Sarajevo 10 Dec · Palermo 11 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
    "positions": [
@@ -461,7 +461,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2027-01-25",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "emirates-events"
   },
   {
@@ -478,7 +478,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -495,7 +495,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -511,7 +511,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -528,7 +528,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -545,7 +545,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -562,7 +562,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -579,7 +579,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -596,7 +596,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -613,7 +613,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -630,7 +630,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "jet2"
   },
   {
@@ -646,7 +646,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -662,7 +662,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -679,7 +679,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "jet2"
   },
   {
@@ -695,7 +695,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -712,7 +712,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -730,7 +730,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-12-03",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "indigo"
   },
   {
@@ -747,7 +747,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -764,7 +764,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -781,7 +781,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -798,7 +798,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -815,7 +815,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -832,7 +832,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -849,7 +849,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -867,7 +867,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-06-22",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workable"
   },
   {
@@ -885,7 +885,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-06-22",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workable"
   },
   {
@@ -903,7 +903,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-06-22",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workable"
   },
   {
@@ -919,7 +919,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -935,7 +935,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -952,7 +952,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -969,7 +969,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -986,7 +986,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1003,7 +1003,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1020,7 +1020,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1037,24 +1037,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
-   "source": "ryanair"
-  },
-  {
-   "id": "ryanair-cabin-crew-recruitment-day-stansted-10th-december-20",
-   "org": "Ryanair",
-   "iata": "FR",
-   "title": "Cabin Crew Recruitment Day – Stansted – 10th December 2026",
-   "location": "Stansted",
-   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-stansted-10th-december-2026/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1071,7 +1054,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1088,7 +1071,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1105,7 +1088,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1122,7 +1105,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1139,7 +1122,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1156,7 +1139,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1173,7 +1156,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1190,7 +1173,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "ryanair"
   },
   {
@@ -1207,7 +1190,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -1224,7 +1207,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -1241,7 +1224,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -1258,7 +1241,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "teamtailor"
   },
   {
@@ -1274,7 +1257,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -1290,7 +1273,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -1307,7 +1290,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "tui"
   },
   {
@@ -1323,7 +1306,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -1339,7 +1322,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1356,7 +1339,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1373,7 +1356,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1390,7 +1373,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1407,7 +1390,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1424,7 +1407,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1441,7 +1424,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1458,7 +1441,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1475,7 +1458,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1492,7 +1475,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -1509,7 +1492,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -1526,7 +1509,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -1543,7 +1526,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -1561,7 +1544,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-11-19",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "smartrecruiters"
   },
   {
@@ -1579,7 +1562,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-11-09",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "smartrecruiters"
   },
   {
@@ -1597,7 +1580,7 @@
    "isAcmi": false,
    "kind": "posting",
    "closes": "2026-12-16",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "sniperhire"
   },
   {
@@ -1615,7 +1598,7 @@
    "isAcmi": false,
    "kind": "posting",
    "closes": "2026-12-31",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "sniperhire"
   },
   {
@@ -1633,7 +1616,7 @@
    "isAcmi": false,
    "kind": "posting",
    "closes": "2026-12-31",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "sniperhire"
   },
   {
@@ -1651,7 +1634,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2025-11-18",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "meccti"
   },
   {
@@ -1669,7 +1652,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2025-11-13",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "meccti"
   },
   {
@@ -1687,7 +1670,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2025-11-13",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "meccti"
   },
   {
@@ -1704,7 +1687,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-02-09",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "meccti"
   },
   {
@@ -1721,7 +1704,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-02-09",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "meccti"
   },
   {
@@ -1738,7 +1721,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-02-09",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "meccti"
   },
   {
@@ -1755,7 +1738,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-08-25",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "meccti"
   },
   {
@@ -1772,7 +1755,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-02-09",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "meccti"
   },
   {
@@ -1789,7 +1772,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1806,7 +1789,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1823,7 +1806,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1840,7 +1823,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1857,7 +1840,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1874,7 +1857,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1891,7 +1874,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1908,7 +1891,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   },
   {
@@ -1925,7 +1908,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -1941,7 +1924,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -1958,7 +1941,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -1975,7 +1958,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -1993,7 +1976,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-22",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "emirates-events"
   },
   {
@@ -2010,7 +1993,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -2027,7 +2010,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -2044,7 +2027,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2061,7 +2044,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2078,7 +2061,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2095,7 +2078,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workday"
   },
   {
@@ -2112,7 +2095,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workday"
   },
   {
@@ -2129,7 +2112,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -2146,7 +2129,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "successfactors"
   },
   {
@@ -2163,7 +2146,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2180,7 +2163,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2198,7 +2181,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-31",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "vietjet"
   },
   {
@@ -2216,7 +2199,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-19",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "vietjet"
   },
   {
@@ -2232,7 +2215,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2250,7 +2233,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-17",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "emirates-events"
   },
   {
@@ -2268,7 +2251,7 @@
    "isAcmi": false,
    "kind": "posting",
    "posted": "2026-12-07",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "smartrecruiters"
   },
   {
@@ -2284,7 +2267,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2301,15 +2284,15 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-africa-6-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-africa-5-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Africa (6 upcoming)",
-   "location": "Durban 08 Dec · Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec",
+   "title": "Cabin Crew Open Days & Assessments – Africa (5 upcoming)",
+   "location": "Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
    "region": "africa",
    "positions": [
@@ -2319,7 +2302,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-26",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "emirates-events"
   },
   {
@@ -2335,7 +2318,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2351,7 +2334,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2367,7 +2350,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2384,7 +2367,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workday"
   },
   {
@@ -2401,7 +2384,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workday"
   },
   {
@@ -2418,7 +2401,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workday"
   },
   {
@@ -2435,7 +2418,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workday"
   },
   {
@@ -2452,7 +2435,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "workday"
   },
   {
@@ -2468,7 +2451,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2486,7 +2469,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2027-01-22",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "emirates-events"
   },
   {
@@ -2504,7 +2487,7 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2027-01-30",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "emirates-events"
   },
   {
@@ -2520,7 +2503,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2536,7 +2519,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2552,7 +2535,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2568,7 +2551,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2584,7 +2567,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2600,7 +2583,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2616,7 +2599,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2633,7 +2616,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2650,7 +2633,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2667,7 +2650,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2683,7 +2666,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2699,7 +2682,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2715,7 +2698,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2732,7 +2715,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2749,7 +2732,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2765,7 +2748,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2781,7 +2764,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2797,7 +2780,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2813,7 +2796,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2830,7 +2813,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "curated"
   },
   {
@@ -2847,7 +2830,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2863,7 +2846,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2880,7 +2863,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2897,7 +2880,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2914,7 +2897,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2931,7 +2914,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2948,7 +2931,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2965,7 +2948,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2982,7 +2965,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -2999,7 +2982,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -3016,7 +2999,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -3033,7 +3016,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -3050,7 +3033,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "thecrewtalk"
   },
   {
@@ -3066,7 +3049,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "source": "icims"
   }
  ]
