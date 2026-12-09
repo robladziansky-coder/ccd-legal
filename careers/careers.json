@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T04:48:28Z",
+ "generatedAt": "2026-12-09T17:55:38Z",
  "verifiedOn": "2026-12-09",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 180,
+ "count": 183,
  "acmiCount": 5,
  "listings": [
   {
@@ -447,10 +447,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-42-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-44-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (42 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (44 upcoming)",
    "location": "Bristol 09 Dec · Brussels 09 Dec · Frankfurt 10 Dec · Newcastle 10 Dec · Sarajevo 10 Dec · Palermo 11 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -460,7 +460,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2027-01-25",
+   "closes": "2027-01-31",
    "verified": "2026-12-09",
    "source": "emirates-events"
   },
@@ -1445,23 +1445,6 @@
    "source": "successfactors"
   },
   {
-   "id": "wizz-air-cabin-crew-recruitment-day-tirana-for-tirana-10-dec",
-   "org": "Wizz Air",
-   "iata": "W6",
-   "title": "Cabin Crew Recruitment Day - Tirana (for Tirana) - 10 December 2026",
-   "location": "Rinas, AL",
-   "url": "https://careers.wizzair.com/job/Rinas-Cabin-Crew-Recruitment-Day-Tirana-%28for-Tirana%29-10-December-2026-1504/1461071333/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-09",
-   "source": "successfactors"
-  },
-  {
    "id": "wizz-air-cabin-crew-recruitment-day-yerevan-for-yerevan-base",
    "org": "Wizz Air",
    "iata": "W6",
@@ -2185,6 +2168,60 @@
    "source": "vietjet"
   },
   {
+   "id": "vietjet-aoc-online-interview-experienced-cabin-crew-recruitm-vietnam",
+   "org": "Vietjet",
+   "iata": "VJ",
+   "title": "AOC - Online Interview - Experienced Cabin Crew Recruitment (Feb 2027)",
+   "location": "Vietnam",
+   "url": "https://jobs.vietjetair.com/Jobs/Vacancy/3412",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-02-28",
+   "verified": "2026-12-09",
+   "source": "vietjet"
+  },
+  {
+   "id": "vietjet-aoc-online-interview-experienced-cabin-crew-recruitm-vietnam~2",
+   "org": "Vietjet",
+   "iata": "VJ",
+   "title": "AOC - Online Interview - Experienced Cabin Crew Recruitment (Jan 2027)",
+   "location": "Vietnam",
+   "url": "https://jobs.vietjetair.com/Jobs/Vacancy/3411",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-31",
+   "verified": "2026-12-09",
+   "source": "vietjet"
+  },
+  {
+   "id": "vietjet-initial-cabin-crew-career-day-ha-noi-16-jan-2027",
+   "org": "Vietjet",
+   "iata": "VJ",
+   "title": "Initial Cabin Crew Career Day - Ha Noi (16 Jan, 2027)",
+   "location": "Vietnam",
+   "url": "https://jobs.vietjetair.com/Jobs/Vacancy/3414",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-16",
+   "verified": "2026-12-09",
+   "source": "vietjet"
+  },
+  {
    "id": "vietjet-initial-cabin-crew-career-day-ha-noi-19-dec-2026",
    "org": "Vietjet",
    "iata": "VJ",
@@ -2199,6 +2236,24 @@
    "isAcmi": false,
    "kind": "event",
    "closes": "2026-12-19",
+   "verified": "2026-12-09",
+   "source": "vietjet"
+  },
+  {
+   "id": "vietjet-initial-cabin-crew-career-day-ho-chi-minh-09-jan-202",
+   "org": "Vietjet",
+   "iata": "VJ",
+   "title": "Initial Cabin Crew Career Day - Ho Chi Minh (09 Jan, 2027)",
+   "location": "Vietnam",
+   "url": "https://jobs.vietjetair.com/Jobs/Vacancy/3413",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-09",
    "verified": "2026-12-09",
    "source": "vietjet"
   },
@@ -2288,11 +2343,11 @@
    "source": "curated"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-africa-5-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-africa-6-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Africa (5 upcoming)",
-   "location": "Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec",
+   "title": "Cabin Crew Open Days & Assessments – Africa (6 upcoming)",
+   "location": "Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
    "region": "africa",
    "positions": [
@@ -2301,7 +2356,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2026-12-26",
+   "closes": "2027-01-04",
    "verified": "2026-12-09",
    "source": "emirates-events"
   },
@@ -2455,11 +2510,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-north-america-5-up",
+   "id": "emirates-cabin-crew-open-days-assessments-north-america-6-up",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – North America (5 upcoming)",
-   "location": "Dallas 09 Dec · Los Angeles 11 Dec · Vancouver 17 Dec · Mexico City 19 Dec · Miami 22 Jan",
+   "title": "Cabin Crew Open Days & Assessments – North America (6 upcoming)",
+   "location": "Dallas 09 Dec · Los Angeles 11 Dec · Vancouver 17 Dec · Mexico City 19 Dec · Miami 22 Jan · Guadalajara 27 Jan",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#north-america",
    "region": "americas",
    "positions": [
@@ -2468,7 +2523,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2027-01-22",
+   "closes": "2027-01-27",
    "verified": "2026-12-09",
    "source": "emirates-events"
   },
