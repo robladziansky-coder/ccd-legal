@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T03:04:46Z",
+ "generatedAt": "2026-12-10T08:52:31Z",
  "verifiedOn": "2026-12-10",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
  "count": 186,
@@ -447,10 +447,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-42-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-45-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (42 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (45 upcoming)",
    "location": "Frankfurt 10 Dec · Newcastle 10 Dec · Sarajevo 10 Dec · Palermo 11 Dec · Prague 11 Dec · Timisoara 11 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -1979,11 +1979,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-asia-4-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-asia-10-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Asia (4 upcoming)",
-   "location": "Macao 11 Dec · Jakarta 21 Dec · Yerevan 21 Dec · Phnom Penh 22 Dec",
+   "title": "Cabin Crew Open Days & Assessments – Asia (10 upcoming)",
+   "location": "Macao 11 Dec · Tokyo 13 Dec · Shenzhen 20 Dec · Jakarta 21 Dec · Yerevan 21 Dec · Phnom Penh 22 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#asia",
    "region": "asia",
    "positions": [
@@ -1992,7 +1992,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2026-12-22",
+   "closes": "2027-01-05",
    "verified": "2026-12-10",
    "source": "emirates-events"
   },
@@ -2325,11 +2325,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-oceania-2-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-oceania-3-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Oceania (2 upcoming)",
-   "location": "Gold Coast 15 Dec · Sydney 17 Dec",
+   "title": "Cabin Crew Open Days & Assessments – Oceania (3 upcoming)",
+   "location": "Gold Coast 15 Dec · Sydney 17 Dec · Melbourne 22 Jan",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#oceania",
    "region": "oceania",
    "positions": [
@@ -2338,7 +2338,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2026-12-17",
+   "closes": "2027-01-22",
    "verified": "2026-12-10",
    "source": "emirates-events"
   },
