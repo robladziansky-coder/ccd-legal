@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T08:52:31Z",
+ "generatedAt": "2026-12-10T19:39:15Z",
  "verifiedOn": "2026-12-10",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 186,
+ "count": 185,
  "acmiCount": 5,
  "listings": [
   {
@@ -447,10 +447,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-45-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-48-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (45 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (48 upcoming)",
    "location": "Frankfurt 10 Dec · Newcastle 10 Dec · Sarajevo 10 Dec · Palermo 11 Dec · Prague 11 Dec · Timisoara 11 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -2394,11 +2394,11 @@
    "source": "curated"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-africa-6-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-africa-7-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Africa (6 upcoming)",
-   "location": "Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan",
+   "title": "Cabin Crew Open Days & Assessments – Africa (7 upcoming)",
+   "location": "Pretoria 11 Dec · George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
    "region": "africa",
    "positions": [
@@ -2407,7 +2407,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2027-01-04",
+   "closes": "2027-01-06",
    "verified": "2026-12-10",
    "source": "emirates-events"
   },
@@ -2561,11 +2561,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-north-america-5-up",
+   "id": "emirates-cabin-crew-open-days-assessments-north-america-6-up",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – North America (5 upcoming)",
-   "location": "Los Angeles 11 Dec · Vancouver 17 Dec · Mexico City 19 Dec · Miami 22 Jan · Guadalajara 27 Jan",
+   "title": "Cabin Crew Open Days & Assessments – North America (6 upcoming)",
+   "location": "Los Angeles 11 Dec · Vancouver 17 Dec · Mexico City 19 Dec · Dallas 08 Jan · Miami 22 Jan · Guadalajara 27 Jan",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#north-america",
    "region": "americas",
    "positions": [
@@ -3141,22 +3141,6 @@
    "kind": "posting",
    "verified": "2026-12-10",
    "source": "thecrewtalk"
-  },
-  {
-   "id": "vistajet-vista-america-cabin-host-vip",
-   "org": "VistaJet · Vista America",
-   "title": "Cabin Host · VIP",
-   "location": "United States",
-   "url": "https://careers-vistaamerica.icims.com/jobs/6214/cabin-host/job",
-   "region": "americas",
-   "positions": [
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-10",
-   "source": "icims"
   }
  ]
 }
