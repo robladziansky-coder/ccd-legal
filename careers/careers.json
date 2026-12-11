@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T05:55:21Z",
+ "generatedAt": "2026-12-11T10:15:17Z",
  "verifiedOn": "2026-12-11",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 183,
+ "count": 184,
  "acmiCount": 5,
  "listings": [
   {
@@ -413,10 +413,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-50-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-61-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (50 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (61 upcoming)",
    "location": "Palermo 11 Dec · Prague 11 Dec · Timisoara 11 Dec · Warsaw 11 Dec · London Gatwick 12 Dec · Malaga 12 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -1930,10 +1930,10 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-asia-10-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-asia-12-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Asia (10 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Asia (12 upcoming)",
    "location": "Macao 11 Dec · Tokyo 13 Dec · Shenzhen 20 Dec · Jakarta 21 Dec · Yerevan 21 Dec · Phnom Penh 22 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#asia",
    "region": "asia",
@@ -2107,6 +2107,23 @@
    "title": "Cabin Crew (Singapore)",
    "location": "Singapore",
    "url": "https://careers.singaporeair.com/sia/job/Cabin-Crew-%28Singapore%29/19553544/",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-11",
+   "source": "successfactors"
+  },
+  {
+   "id": "singapore-airlines-cabin-crew-taiwan",
+   "org": "Singapore Airlines",
+   "iata": "SQ",
+   "title": "Cabin Crew (Taiwan)",
+   "location": "Taiwan",
+   "url": "https://careers.singaporeair.com/sia/job/Cabin-Crew-%28Taiwan%29/62286144/",
    "region": "asia",
    "positions": [
     "cabin"
