@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T10:15:17Z",
+ "generatedAt": "2026-12-11T20:50:49Z",
  "verifiedOn": "2026-12-11",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 184,
+ "count": 186,
  "acmiCount": 5,
  "listings": [
   {
@@ -413,10 +413,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-61-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-64-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (61 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (64 upcoming)",
    "location": "Palermo 11 Dec · Prague 11 Dec · Timisoara 11 Dec · Warsaw 11 Dec · London Gatwick 12 Dec · Malaga 12 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -730,6 +730,23 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
+   "verified": "2026-12-11",
+   "source": "ryanair"
+  },
+  {
+   "id": "lauda-europe-lauda-cabin-crew-palma-de-mallorca",
+   "org": "Lauda Europe",
+   "iata": "OE",
+   "title": "Lauda Cabin Crew – Palma De Mallorca",
+   "location": "Palma De Mallorca",
+   "url": "https://careers.ryanair.com/jobs/lauda-cabin-crew-palma-de-mallorca/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
    "verified": "2026-12-11",
    "source": "ryanair"
   },
@@ -1878,6 +1895,23 @@
    "kind": "posting",
    "verified": "2026-12-11",
    "source": "thecrewtalk"
+  },
+  {
+   "id": "air-india-trainee-cabin-crew",
+   "org": "Air India",
+   "iata": "AI",
+   "title": "Trainee Cabin Crew",
+   "location": "IN",
+   "url": "https://careers.airindia.com/aix/job/Trainee-Cabin-Crew/62297544/",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-11",
+   "source": "successfactors"
   },
   {
    "id": "airasia-airasia-allstars-cabin-crew",
