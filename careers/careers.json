@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-13T08:36:35Z",
+ "generatedAt": "2026-12-13T19:06:07Z",
  "verifiedOn": "2026-12-13",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 191,
+ "count": 190,
  "acmiCount": 5,
  "listings": [
   {
@@ -1277,26 +1277,8 @@
    "source": "icims"
   },
   {
-   "id": "wizz-air-cabin-crew-jobs",
-   "org": "Wizz Air",
-   "iata": "W6",
-   "title": "CABIN CREW JOBS",
-   "location": "Chisinau, MD, 28 December 2026",
-   "url": "https://careers.wizzair.com/go/Cabin-Crew-Jobs/5258701/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-13",
-   "source": "ai"
-  },
-  {
    "id": "wizz-air-cabin-crew-recruitment-day-belgrade-for-belgrade-ba",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Belgrade for Belgrade Base - 20 January 2027",
    "location": "Beograd-Surcin, RS",
    "url": "https://careers.wizzair.com/job/Beograd-Surcin-Cabin-Crew-Recruitment-Day-Belgrade-for-Belgrade-Base-20-January-2027-99999/1464280233/",
@@ -1308,12 +1290,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-13",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-chisinau-15-january-2027",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Chisinau - 15 January 2027",
    "location": "Chisinau, MD",
    "url": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-15-January-2027-2026/1458472233/",
@@ -1325,12 +1306,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-13",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-chisinau-28-december-202",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Chisinau - 28 December 2026",
    "location": "Chisinau, MD",
    "url": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-28-December-2026-2026/1454337033/",
@@ -1342,12 +1322,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-13",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-larnaca-for-larnaca-base",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Larnaca for Larnaca Base - 15 January 2027",
    "location": "Nicosia, CY",
    "url": "https://careers.wizzair.com/job/Nicosia-Cabin-Crew-Recruitment-Day-Larnaca-for-Larnaca-Base-15-January-2027-1070/1464281333/",
@@ -1359,12 +1338,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-13",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-larnaca-for-larnaca-base-nicosia-cy",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Larnaca for Larnaca Base - 28 January 2027",
    "location": "Nicosia, CY",
    "url": "https://careers.wizzair.com/job/Nicosia-Cabin-Crew-Recruitment-Day-Larnaca-for-Larnaca-Base-28-January-2027-1070/1464282233/",
@@ -1376,14 +1354,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-13",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-london-luton-28-january-",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - London Luton - 28 January 2027",
-   "location": "Luton, GB",
+   "location": "Wroclaw, PL, 54-530",
    "url": "https://careers.wizzair.com/job/Luton-Cabin-Crew-Recruitment-Day-London-Luton-28-January-2027-LU2-9LY/1458242533/",
    "region": "europe",
    "positions": [
@@ -1393,12 +1370,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-13",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-tirana-7-january-2027",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Tirana - 7 January 2027",
    "location": "Rinas, AL",
    "url": "https://careers.wizzair.com/job/Rinas-Cabin-Crew-Recruitment-Day-Tirana-7-January-2027-1504/1457668933/",
@@ -1410,12 +1386,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-13",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-yerevan-for-yerevan-base",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Yerevan for Yerevan Base - 17 December 2026",
    "location": "Yerevan, AM",
    "url": "https://careers.wizzair.com/job/Yerevan-Cabin-Crew-Recruitment-Day-Yerevan-for-Yerevan-Base-17-December-2026-0010/1461475233/",
@@ -1427,7 +1402,7 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-13",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "comlux-aviation-vvip-cabin-crew-member-bombardier-global-fle",
