@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T08:59:31Z",
+ "generatedAt": "2026-12-14T20:49:58Z",
  "verifiedOn": "2026-12-14",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 186,
- "acmiCount": 5,
+ "count": 187,
+ "acmiCount": 4,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -13,23 +13,6 @@
    "title": "CQP PNC – Cabin Crew (trainee)",
    "location": "Paris CDG, France",
    "url": "https://careers.aslairlines.com/offer/275",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "acmi",
-   "isAcmi": true,
-   "kind": "posting",
-   "verified": "2026-12-14",
-   "source": "curated"
-  },
-  {
-   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
-   "org": "DAT Danish Air Transport",
-   "iata": "DX",
-   "title": "Airbus Cabin Attendants (Copenhagen base)",
-   "location": "Copenhagen, Denmark",
-   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -413,11 +396,11 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-54-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-59-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (54 upcoming)",
-   "location": "Barcelona 14 Dec · Cork 14 Dec · Strasbourg 14 Dec · Leeds 15 Dec · Podgorica 15 Dec · Tirana 15 Dec …",
+   "title": "Cabin Crew Open Days & Assessments – Europe (59 upcoming)",
+   "location": "Cork 14 Dec · Leeds 15 Dec · Podgorica 15 Dec · Tirana 15 Dec · Venice 15 Dec · Dublin 16 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
    "positions": [
@@ -467,9 +450,10 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
+   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -478,7 +462,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-14",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -585,9 +569,8 @@
   {
    "id": "jet2-cabin-crew-belfast",
    "org": "Jet2",
-   "iata": "LS",
    "title": "Cabin Crew - Belfast",
-   "location": "Belfast",
+   "location": "Belfast Airport",
    "url": "https://jet2careers.com/vacancy/7712/",
    "region": "europe",
    "positions": [
@@ -597,7 +580,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-14",
-   "source": "jet2"
+   "source": "thecrewtalk"
   },
   {
    "id": "jet2-cabin-crew-birmingham",
@@ -840,7 +823,7 @@
    "org": "Marabu Airlines",
    "iata": "DI",
    "title": "Cabin Crew / Flight Attendant (m/f/d)",
-   "location": "Frankfurt am Main · Leipzig · Nuremberg",
+   "location": "Frankfurt am Main · Leipzig",
    "url": "https://apply.workable.com/marabu/j/960AC85A79/",
    "region": "europe",
    "positions": [
@@ -858,7 +841,7 @@
    "org": "Marabu Airlines",
    "iata": "DI",
    "title": "Junior Cabin Crew / Flight Attendant (m/f/d)",
-   "location": "Frankfurt am Main · Leipzig · Nuremberg",
+   "location": "Frankfurt am Main · Leipzig",
    "url": "https://apply.workable.com/marabu/j/9A28465D33/",
    "region": "europe",
    "positions": [
@@ -876,7 +859,7 @@
    "org": "Marabu Airlines",
    "iata": "DI",
    "title": "Senior Cabin Crew / Purser (m/f/d)",
-   "location": "Frankfurt am Main · Leipzig",
+   "location": "Frankfurt am Main",
    "url": "https://apply.workable.com/marabu/j/1F33F8E051/",
    "region": "europe",
    "positions": [
@@ -1060,6 +1043,23 @@
    "source": "ryanair"
   },
   {
+   "id": "ryanair-cabin-crew-manchester",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Manchester",
+   "location": "Manchester",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-manchester/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-14",
+   "source": "ryanair"
+  },
+  {
    "id": "ryanair-cabin-crew-nuremberg",
    "org": "Ryanair",
    "iata": "FR",
@@ -1160,6 +1160,23 @@
    "kind": "posting",
    "verified": "2026-12-14",
    "source": "curated"
+  },
+  {
+   "id": "sunclass-airlines-sunclass-airlines-s-ker-cabin-crew-til-osl",
+   "org": "Sunclass Airlines",
+   "iata": "DK",
+   "title": "Sunclass Airlines søker Cabin Crew til Oslo Lufthavn",
+   "location": "—",
+   "url": "https://career.sunclassairlines.dk/jobs/8821358-sunclass-airlines-soker-cabin-crew-til-oslo-lufthavn",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-14",
+   "source": "teamtailor"
   },
   {
    "id": "tui-cabin-crew-members-belgium",
@@ -1896,10 +1913,10 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-asia-10-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-asia-12-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Asia (10 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Asia (12 upcoming)",
    "location": "Shenzhen 20 Dec · Jakarta 21 Dec · Yerevan 21 Dec · Phnom Penh 22 Dec · Mumbai 28 Dec · Kolkata 29 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#asia",
    "region": "asia",
@@ -1909,7 +1926,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2027-01-05",
+   "closes": "2027-01-24",
    "verified": "2026-12-14",
    "source": "emirates-events"
   },
@@ -2375,11 +2392,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-africa-6-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-africa-7-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Africa (6 upcoming)",
-   "location": "George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan · Cape Town 06 Jan",
+   "title": "Cabin Crew Open Days & Assessments – Africa (7 upcoming)",
+   "location": "George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan · Cape Town 06 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
    "region": "africa",
    "positions": [
@@ -2388,7 +2405,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2027-01-06",
+   "closes": "2027-01-09",
    "verified": "2026-12-14",
    "source": "emirates-events"
   },
@@ -2566,6 +2583,22 @@
    "title": "Flight Attendant",
    "location": "Jamaica | US-GA-Atlanta | US-NC-Morrisville | US-NY-Flushing | US-MI-Romulus | US-KY-Hebron | US-MN-St. Paul, NY, US",
    "url": "https://careers-endeavorair.icims.com/jobs/5599/flight-attendant/job",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-14",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "frontier-airlines-flight-attendant",
+   "org": "Frontier Airlines",
+   "title": "Flight Attendant",
+   "location": "Denver, CO (et 7 autres bases)",
+   "url": "https://recruiting2.ultipro.com/FRO1003FTAIR/JobBoard/1efcf859-1b48-4a31-b014-ef62bdcab988/OpportunityDetail?opportunityId=cee14f5f-3911-4765-a138-53314680df13",
    "region": "americas",
    "positions": [
     "cabin"
@@ -3128,23 +3161,6 @@
    "title": "Gulfstream G700 Flight Attendant - West Coast Commutable · VIP",
    "location": "US",
    "url": "https://careers-solairus.icims.com/jobs/2900/gulfstream-g700-flight-attendant---west-coast-commutable/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-14",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-gv-flight-attendant-austin-tx-v",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream GV Flight Attendant - Austin, TX · VIP",
-   "location": "Austin, TX, US",
-   "url": "https://careers-solairus.icims.com/jobs/2335/gulfstream-gv-flight-attendant---austin%2c-tx/job",
    "region": "americas",
    "positions": [
     "cabin",
