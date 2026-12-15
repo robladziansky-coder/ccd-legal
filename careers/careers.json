@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T01:33:57Z",
+ "generatedAt": "2026-12-15T10:07:30Z",
  "verifiedOn": "2026-12-15",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 188,
+ "count": 195,
  "acmiCount": 5,
  "listings": [
   {
@@ -107,6 +107,24 @@
    "kind": "posting",
    "verified": "2026-12-15",
    "source": "successfactors"
+  },
+  {
+   "id": "air-alsie-vip-flight-attendant-sonderborg",
+   "org": "Air Alsie",
+   "title": "VIP Flight Attendant - Sonderborg",
+   "location": "Sønderborg",
+   "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2408&ProjectId=143675&DepartmentId=18956&MediaId=5",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "closes": "2026-12-31",
+   "verified": "2026-12-15",
+   "source": "thecrewtalk"
   },
   {
    "id": "air-europa-administrativo-a-de-gesti-n-de-tripulantes-de-cab",
@@ -413,10 +431,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-58-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-63-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (58 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (63 upcoming)",
    "location": "Leeds 15 Dec · Podgorica 15 Dec · Tirana 15 Dec · Venice 15 Dec · Dublin 16 Dec · London Heathrow 16 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -889,6 +907,22 @@
    "source": "workable"
   },
   {
+   "id": "ryanair-cabin-crew-assessment-day-dublin-15-december-2026",
+   "org": "Ryanair",
+   "title": "Cabin Crew Assessment Day - Dublin 15 December 2026",
+   "location": "Dublin, Ireland",
+   "url": "https://apply.workable.com/j/61F9104C68",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-15",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "ryanair-cabin-crew-recruitment-day-bristol-11-january-2027",
    "org": "Ryanair",
    "iata": "FR",
@@ -1195,22 +1229,6 @@
    "source": "teamtailor"
   },
   {
-   "id": "tui-cabin-crew-members-belgium",
-   "org": "TUI",
-   "title": "Cabin Crew Members Belgium",
-   "location": "Zaventem, BEL",
-   "url": "https://careers.tuigroup.com/en/job/zaventem/cabin-crew-members-belgium/2937/47281106176",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-15",
-   "source": "thecrewtalk"
-  },
-  {
    "id": "tui-student-job-cabin-crew-member-belgium",
    "org": "TUI",
    "title": "Student Job - Cabin Crew Member Belgium",
@@ -1228,6 +1246,23 @@
   },
   {
    "id": "tui-fly-belgium-cabin-crew-members-belgium",
+   "org": "TUI fly Belgium",
+   "iata": "TB",
+   "title": "Cabin Crew Members Belgium",
+   "location": "Zaventem",
+   "url": "https://careers.tuigroup.com/en/job/zaventem/cabin-crew-members-belgium/2937/47281106176",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-15",
+   "source": "tui"
+  },
+  {
+   "id": "tui-fly-belgium-cabin-crew-members-belgium-zaventem",
    "org": "TUI fly Belgium",
    "iata": "TB",
    "title": "Cabin Crew Members Belgium",
@@ -1624,6 +1659,23 @@
    "source": "thecrewtalk"
   },
   {
+   "id": "meccti-for-a-kuwait-based-airline-cabin-crew-korea-recruitme",
+   "org": "MECCTI (for a Kuwait-based airline)",
+   "title": "Cabin Crew - Korea Recruitment (For Korean citizens)",
+   "location": "Jordan",
+   "url": "https://recruitcrm.io/apply/17973276780750021393aOX",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-12-15",
+   "verified": "2026-12-15",
+   "source": "meccti"
+  },
+  {
    "id": "meccti-for-a-kuwait-based-airline-cabin-crew-kyrgyzstan-recr",
    "org": "MECCTI (for a Kuwait-based airline)",
    "title": "Cabin Crew - Kyrgyzstan Recruitment (For Kyrgyzstan nationals)",
@@ -1895,6 +1947,23 @@
    "source": "thecrewtalk"
   },
   {
+   "id": "cathay-pacific-flight-attendant-based-in-beijing",
+   "org": "Cathay Pacific",
+   "title": "Flight Attendant (Based in Beijing)",
+   "location": "Hong Kong",
+   "url": "https://careers.cathaypacific.com/en/careers/jobs/china/flight-attendant-based-in-beijing-32933",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "closes": "2026-12-31",
+   "verified": "2026-12-15",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "cathay-pacific-flight-attendant-based-in-hong-kong",
    "org": "Cathay Pacific",
    "iata": "CX",
@@ -1910,6 +1979,23 @@
    "kind": "posting",
    "verified": "2026-12-15",
    "source": "curated"
+  },
+  {
+   "id": "cathay-pacific-flight-attendant-based-in-shanghai",
+   "org": "Cathay Pacific",
+   "title": "Flight Attendant (Based in Shanghai)",
+   "location": "Hong Kong",
+   "url": "https://careers.cathaypacific.com/en/careers/jobs/china/flight-attendant-based-in-shanghai-32936",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "closes": "2026-12-31",
+   "verified": "2026-12-15",
+   "source": "thecrewtalk"
   },
   {
    "id": "comlux-aviation-vip-cabin-crew-member",
@@ -2442,6 +2528,54 @@
    "source": "thecrewtalk"
   },
   {
+   "id": "allegiant-air-flight-attendant-pie",
+   "org": "Allegiant Air",
+   "title": "Flight Attendant - PIE",
+   "location": "Clearwater, FL",
+   "url": "https://jobs.lever.co/allegiantair/f058802e-d03b-47ce-b245-11cd7af19fab",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-15",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "allegiant-air-flight-attendant-sfb",
+   "org": "Allegiant Air",
+   "title": "Flight Attendant - SFB",
+   "location": "Sanford, FL",
+   "url": "https://jobs.lever.co/allegiantair/568408ff-ed6b-4c41-9c92-a0eab1571c90",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-15",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "allegiant-air-flight-attendant-tys",
+   "org": "Allegiant Air",
+   "title": "Flight Attendant - TYS",
+   "location": "Alcoa, TN",
+   "url": "https://jobs.lever.co/allegiantair/b716ad23-c2a1-445c-96d3-5ab6f6896d0c",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-15",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "avelo-airlines-flight-attendant",
    "org": "Avelo Airlines",
    "title": "Flight Attendant",
@@ -2599,22 +2733,6 @@
    "title": "Flight Attendant",
    "location": "Jamaica | US-GA-Atlanta | US-NC-Morrisville | US-NY-Flushing | US-MI-Romulus | US-KY-Hebron | US-MN-St. Paul, NY, US",
    "url": "https://careers-endeavorair.icims.com/jobs/5599/flight-attendant/job",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-15",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "frontier-airlines-flight-attendant",
-   "org": "Frontier Airlines",
-   "title": "Flight Attendant",
-   "location": "Denver, CO (et 7 autres bases)",
-   "url": "https://recruiting2.ultipro.com/FRO1003FTAIR/JobBoard/1efcf859-1b48-4a31-b014-ef62bdcab988/OpportunityDetail?opportunityId=cee14f5f-3911-4765-a138-53314680df13",
    "region": "americas",
    "positions": [
     "cabin"
