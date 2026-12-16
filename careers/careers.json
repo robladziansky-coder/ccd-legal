@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T06:00:47Z",
+ "generatedAt": "2026-12-16T15:25:09Z",
  "verifiedOn": "2026-12-16",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 189,
+ "count": 193,
  "acmiCount": 5,
  "listings": [
   {
@@ -414,10 +414,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-59-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-62-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (59 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (62 upcoming)",
    "location": "Dublin 16 Dec · London Heathrow 16 Dec · Stockholm 16 Dec · Zurich 16 Dec · Santander 17 Dec · Milan 18 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -840,7 +840,7 @@
    "org": "Marabu Airlines",
    "iata": "DI",
    "title": "Cabin Crew / Flight Attendant (m/f/d)",
-   "location": "Frankfurt am Main · Leipzig",
+   "location": "Leipzig",
    "url": "https://apply.workable.com/marabu/j/960AC85A79/",
    "region": "europe",
    "positions": [
@@ -854,11 +854,27 @@
    "source": "workable"
   },
   {
+   "id": "marabu-airlines-cabin-crew-flight-attendant-m-f-d-frankfurt-am-main-germany",
+   "org": "Marabu Airlines",
+   "title": "Cabin Crew / Flight Attendant (m/f/d)",
+   "location": "Frankfurt am Main, Germany",
+   "url": "https://apply.workable.com/j/960AC85A79",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-16",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "marabu-airlines-junior-cabin-crew-flight-attendant-m-f-d",
    "org": "Marabu Airlines",
    "iata": "DI",
    "title": "Junior Cabin Crew / Flight Attendant (m/f/d)",
-   "location": "Frankfurt am Main · Leipzig",
+   "location": "Leipzig",
    "url": "https://apply.workable.com/marabu/j/9A28465D33/",
    "region": "europe",
    "positions": [
@@ -870,6 +886,22 @@
    "posted": "2026-06-22",
    "verified": "2026-12-16",
    "source": "workable"
+  },
+  {
+   "id": "marabu-airlines-junior-cabin-crew-flight-attendant-m-f-d-frankfurt-am-main-germa",
+   "org": "Marabu Airlines",
+   "title": "Junior Cabin Crew / Flight Attendant (m/f/d)",
+   "location": "Frankfurt am Main, Germany",
+   "url": "https://apply.workable.com/j/9A28465D33",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-16",
+   "source": "thecrewtalk"
   },
   {
    "id": "marabu-airlines-senior-cabin-crew-purser-m-f-d",
@@ -947,23 +979,6 @@
    "title": "Cabin Crew Recruitment Day – Manchester – 21st January 2027",
    "location": "Manchester",
    "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-manchester-21st-january-2027/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-16",
-   "source": "ryanair"
-  },
-  {
-   "id": "ryanair-cabin-crew-recruitment-day-porto-14-january-2027",
-   "org": "Ryanair",
-   "iata": "FR",
-   "title": "Cabin Crew Recruitment Day – Porto – 14 January 2027",
-   "location": "Porto",
-   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-porto-14-january-2027/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -1397,23 +1412,6 @@
    "source": "successfactors"
   },
   {
-   "id": "wizz-air-cabin-crew-recruitment-day-yerevan-for-yerevan-base",
-   "org": "Wizz Air",
-   "iata": "W6",
-   "title": "Cabin Crew Recruitment Day - Yerevan for Yerevan Base - 17 December 2026",
-   "location": "Yerevan, AM",
-   "url": "https://careers.wizzair.com/job/Yerevan-Cabin-Crew-Recruitment-Day-Yerevan-for-Yerevan-Base-17-December-2026-0010/1461475233/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-16",
-   "source": "successfactors"
-  },
-  {
    "id": "comlux-aviation-vvip-cabin-crew-member-bombardier-global-fle",
    "org": "Comlux Aviation",
    "title": "VVIP Cabin Crew Member - Bombardier Global Fleet",
@@ -1762,6 +1760,57 @@
    "source": "icims"
   },
   {
+   "id": "riyadh-air-cabin-crew-recruitment-event-lisbon-portugal",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew - Recruitment Event | Lisbon, Portugal",
+   "location": "Lisbon, Portugal",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/2529/cabin-crew---recruitment-event-%7c-lisbon%2c-portugal/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-16",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-cabin-crew-recruitment-event-madrid-spain",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew - Recruitment Event | Madrid, Spain",
+   "location": "Madrid, Spain",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/2531/cabin-crew---recruitment-event-%7c-madrid%2c-spain/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-16",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-cabin-crew-recruitment-event-paris-france",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew - Recruitment Event | Paris, France",
+   "location": "Paris, France",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/4502/cabin-crew---recruitment-event-%7c-paris%2c-france/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-16",
+   "source": "icims"
+  },
+  {
    "id": "riyadh-air-cabin-crew-recruitment-event-riyadh-saudi-arabia",
    "org": "Riyadh Air",
    "iata": "RX",
@@ -1785,6 +1834,23 @@
    "title": "Cabin Crew - Recruitment Event | Shanghai, China",
    "location": "Shanghai, China",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/4689/cabin-crew---recruitment-event-%7c-shanghai%2c-china/job",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-16",
+   "source": "icims"
+  },
+  {
+   "id": "riyadh-air-cabin-crew-recruitment-event-bangkok-thailand",
+   "org": "Riyadh Air",
+   "iata": "RX",
+   "title": "Cabin Crew Recruitment Event | Bangkok, Thailand",
+   "location": "Bangkok, Thailand",
+   "url": "https://cabincrew-riyadhair.icims.com/jobs/2365/cabin-crew-recruitment-event-%7c-bangkok%2c-thailand/job",
    "region": "middleEast",
    "positions": [
     "cabin"
@@ -2294,11 +2360,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-oceania-3-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-oceania-4-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Oceania (3 upcoming)",
-   "location": "Sydney 17 Dec · Christchurch 09 Jan · Melbourne 22 Jan",
+   "title": "Cabin Crew Open Days & Assessments – Oceania (4 upcoming)",
+   "location": "Sydney 17 Dec · Cairns 05 Jan · Christchurch 09 Jan · Melbourne 22 Jan",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#oceania",
    "region": "oceania",
    "positions": [
