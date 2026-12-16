@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T15:25:09Z",
+ "generatedAt": "2026-12-16T21:06:57Z",
  "verifiedOn": "2026-12-16",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
  "count": 193,
@@ -588,6 +588,22 @@
    "org": "Jet2",
    "title": "Cabin Crew - Belfast",
    "location": "Belfast Airport",
+   "url": "https://jet2careers.com/vacancy/7825/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-16",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "jet2-cabin-crew-belfast-belfast-airport",
+   "org": "Jet2",
+   "title": "Cabin Crew - Belfast",
+   "location": "Belfast Airport",
    "url": "https://jet2careers.com/vacancy/7712/",
    "region": "europe",
    "positions": [
@@ -854,22 +870,6 @@
    "source": "workable"
   },
   {
-   "id": "marabu-airlines-cabin-crew-flight-attendant-m-f-d-frankfurt-am-main-germany",
-   "org": "Marabu Airlines",
-   "title": "Cabin Crew / Flight Attendant (m/f/d)",
-   "location": "Frankfurt am Main, Germany",
-   "url": "https://apply.workable.com/j/960AC85A79",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-16",
-   "source": "thecrewtalk"
-  },
-  {
    "id": "marabu-airlines-junior-cabin-crew-flight-attendant-m-f-d",
    "org": "Marabu Airlines",
    "iata": "DI",
@@ -886,22 +886,6 @@
    "posted": "2026-06-22",
    "verified": "2026-12-16",
    "source": "workable"
-  },
-  {
-   "id": "marabu-airlines-junior-cabin-crew-flight-attendant-m-f-d-frankfurt-am-main-germa",
-   "org": "Marabu Airlines",
-   "title": "Junior Cabin Crew / Flight Attendant (m/f/d)",
-   "location": "Frankfurt am Main, Germany",
-   "url": "https://apply.workable.com/j/9A28465D33",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-16",
-   "source": "thecrewtalk"
   },
   {
    "id": "marabu-airlines-senior-cabin-crew-purser-m-f-d",
@@ -1211,6 +1195,22 @@
    "source": "teamtailor"
   },
   {
+   "id": "tui-cabin-crew-members-belgium",
+   "org": "TUI",
+   "title": "Cabin Crew Members Belgium",
+   "location": "Zaventem, BEL",
+   "url": "https://careers.tuigroup.com/en/job/zaventem/cabin-crew-members-belgium/2937/47281106176",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-16",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "tui-student-job-cabin-crew-member-belgium",
    "org": "TUI",
    "title": "Student Job - Cabin Crew Member Belgium",
@@ -1228,23 +1228,6 @@
   },
   {
    "id": "tui-fly-belgium-cabin-crew-members-belgium",
-   "org": "TUI fly Belgium",
-   "iata": "TB",
-   "title": "Cabin Crew Members Belgium",
-   "location": "Zaventem",
-   "url": "https://careers.tuigroup.com/en/job/zaventem/cabin-crew-members-belgium/2937/47281106176",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-16",
-   "source": "tui"
-  },
-  {
-   "id": "tui-fly-belgium-cabin-crew-members-belgium-zaventem",
    "org": "TUI fly Belgium",
    "iata": "TB",
    "title": "Cabin Crew Members Belgium",
@@ -1410,6 +1393,22 @@
    "kind": "event",
    "verified": "2026-12-16",
    "source": "successfactors"
+  },
+  {
+   "id": "euroatlantic-airways-cabin-crew-conversion-course-qualified-",
+   "org": "euroAtlantic Airways",
+   "title": "CABIN CREW CONVERSION COURSE (qualified, with flight experience)",
+   "location": "Lisbon, PT",
+   "url": "https://ema.euroatlantic.pt/JobOpenings/Details/93",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-16",
+   "source": "thecrewtalk"
   },
   {
    "id": "comlux-aviation-vvip-cabin-crew-member-bombardier-global-fle",
@@ -2493,6 +2492,22 @@
    "source": "curated"
   },
   {
+   "id": "air-c-te-d-ivoire-prenez-votre-envol-avec-nous-nous-recruton",
+   "org": "Air Côte d'Ivoire",
+   "title": "Prenez votre envol avec nous... Nous recrutons notre Personnel Navigant Commercial (PNC) H/F",
+   "location": "Abidjan (ABJ)",
+   "url": "https://jobs.aircotedivoire.com/jobs/8556807-prenez-votre-envol-avec-nous-nous-recrutons-notre-personnel-navigant-commercial-pnc-h-f",
+   "region": "africa",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-16",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "elit-avia-vvip-flight-attendant-lagos-nigeria",
    "org": "Elit'Avia",
    "title": "VVIP Flight Attendant – Lagos, Nigeria",
@@ -2533,22 +2548,6 @@
    "title": "Flight Attendant",
    "location": "TORONTO, ONTARIO, CANADA",
    "url": "https://careers.aircanada.com/ca/en/job/40058/Flight-Attendant",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-16",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "allegiant-air-flight-attendant-sfb",
-   "org": "Allegiant Air",
-   "title": "Flight Attendant - SFB",
-   "location": "Sanford, FL",
-   "url": "https://jobs.lever.co/allegiantair/568408ff-ed6b-4c41-9c92-a0eab1571c90",
    "region": "americas",
    "positions": [
     "cabin"
