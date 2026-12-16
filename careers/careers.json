@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T00:22:43Z",
+ "generatedAt": "2026-12-16T06:00:47Z",
  "verifiedOn": "2026-12-16",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 188,
- "acmiCount": 4,
+ "count": 189,
+ "acmiCount": 5,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -13,6 +13,23 @@
    "title": "CQP PNC – Cabin Crew (trainee)",
    "location": "Paris CDG, France",
    "url": "https://careers.aslairlines.com/offer/275",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-16",
+   "source": "curated"
+  },
+  {
+   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
+   "org": "DAT Danish Air Transport",
+   "iata": "DX",
+   "title": "Airbus Cabin Attendants (Copenhagen base)",
+   "location": "Copenhagen, Denmark",
+   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
    "region": "europe",
    "positions": [
     "cabin"
