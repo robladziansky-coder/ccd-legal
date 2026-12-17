@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T18:06:25Z",
+ "generatedAt": "2026-12-17T23:42:05Z",
  "verifiedOn": "2026-12-17",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
  "count": 191,
- "acmiCount": 4,
+ "acmiCount": 5,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -13,6 +13,23 @@
    "title": "CQP PNC – Cabin Crew (trainee)",
    "location": "Paris CDG, France",
    "url": "https://careers.aslairlines.com/offer/275",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-17",
+   "source": "curated"
+  },
+  {
+   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
+   "org": "DAT Danish Air Transport",
+   "iata": "DX",
+   "title": "Airbus Cabin Attendants (Copenhagen base)",
+   "location": "Copenhagen, Denmark",
+   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -2553,22 +2570,6 @@
    "title": "Flight Attendant",
    "location": "TORONTO, ONTARIO, CANADA",
    "url": "https://careers.aircanada.com/ca/en/job/40058/Flight-Attendant",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-17",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "allegiant-air-flight-attendant-tys",
-   "org": "Allegiant Air",
-   "title": "Flight Attendant - TYS",
-   "location": "Alcoa, TN",
-   "url": "https://jobs.lever.co/allegiantair/b716ad23-c2a1-445c-96d3-5ab6f6896d0c",
    "region": "americas",
    "positions": [
     "cabin"
