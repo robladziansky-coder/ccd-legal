@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T01:27:46Z",
+ "generatedAt": "2026-12-17T10:58:24Z",
  "verifiedOn": "2026-12-17",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 193,
+ "count": 194,
  "acmiCount": 5,
  "listings": [
   {
@@ -414,10 +414,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-58-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-61-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (58 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (61 upcoming)",
    "location": "Santander 17 Dec · Milan 18 Dec · Paris 18 Dec · The Hague 18 Dec · Thessaloniki 18 Dec · Braga 19 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -468,10 +468,9 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
-   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -480,7 +479,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-17",
-   "source": "workday"
+   "source": "thecrewtalk"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -2691,11 +2690,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-north-america-6-up",
+   "id": "emirates-cabin-crew-open-days-assessments-north-america-7-up",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – North America (6 upcoming)",
-   "location": "Vancouver 17 Dec · Mexico City 19 Dec · Dallas 08 Jan · Los Angeles 10 Jan · Miami 22 Jan · Guadalajara 27 Jan",
+   "title": "Cabin Crew Open Days & Assessments – North America (7 upcoming)",
+   "location": "Vancouver 17 Dec · Mexico City 19 Dec · Dallas 08 Jan · Los Angeles 10 Jan · Miami 22 Jan · Guadalajara 27 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#north-america",
    "region": "americas",
    "positions": [
@@ -2704,7 +2703,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "event",
-   "closes": "2027-01-27",
+   "closes": "2027-01-31",
    "verified": "2026-12-17",
    "source": "emirates-events"
   },
@@ -3270,6 +3269,23 @@
    "kind": "posting",
    "verified": "2026-12-17",
    "source": "thecrewtalk"
+  },
+  {
+   "id": "wizz-air-cabin-crew-jobs",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "CABIN CREW JOBS",
+   "location": "Tirana, MT, 4000",
+   "url": "https://careers.wizzair.com/go/Cabin-Crew-Jobs/5258701/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-17",
+   "source": "ai"
   }
  ]
 }
