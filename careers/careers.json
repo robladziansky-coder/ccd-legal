@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T10:58:24Z",
+ "generatedAt": "2026-12-17T18:06:25Z",
  "verifiedOn": "2026-12-17",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 194,
- "acmiCount": 5,
+ "count": 191,
+ "acmiCount": 4,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -13,23 +13,6 @@
    "title": "CQP PNC – Cabin Crew (trainee)",
    "location": "Paris CDG, France",
    "url": "https://careers.aslairlines.com/offer/275",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "acmi",
-   "isAcmi": true,
-   "kind": "posting",
-   "verified": "2026-12-17",
-   "source": "curated"
-  },
-  {
-   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
-   "org": "DAT Danish Air Transport",
-   "iata": "DX",
-   "title": "Airbus Cabin Attendants (Copenhagen base)",
-   "location": "Copenhagen, Denmark",
-   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -750,23 +733,6 @@
    "source": "ryanair"
   },
   {
-   "id": "lauda-europe-lauda-cabin-crew-palma-de-mallorca",
-   "org": "Lauda Europe",
-   "iata": "OE",
-   "title": "Lauda Cabin Crew – Palma De Mallorca",
-   "location": "Palma De Mallorca",
-   "url": "https://careers.ryanair.com/jobs/lauda-cabin-crew-palma-de-mallorca/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-17",
-   "source": "ryanair"
-  },
-  {
    "id": "lauda-europe-lauda-cabin-crew-vienna",
    "org": "Lauda Europe",
    "iata": "OE",
@@ -1260,10 +1226,10 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "vistajet-cabin-host-hostess-europe-vip",
+   "id": "vistajet-cabin-host-ess-europe-vip",
    "org": "VistaJet",
-   "title": "Cabin Host / Hostess - Europe · VIP",
-   "location": "Europe",
+   "title": "Cabin Host/ess - Europe · VIP",
+   "location": "European Union",
    "url": "https://careers-vistaglobal.icims.com/jobs/5648/cabin-host-ess---europe/job",
    "region": "europe",
    "positions": [
@@ -1273,7 +1239,24 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "wizz-air-cabin-crew-jobs",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "CABIN CREW JOBS",
+   "location": "Tirana, MT, 4000",
+   "url": "https://careers.wizzair.com/go/Cabin-Crew-Jobs/5258701/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-17",
+   "source": "ai"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-belgrade-for-belgrade-ba",
@@ -1350,6 +1333,23 @@
    "title": "Cabin Crew Recruitment Day - Larnaca for Larnaca Base - 28 January 2027",
    "location": "Nicosia, CY",
    "url": "https://careers.wizzair.com/job/Nicosia-Cabin-Crew-Recruitment-Day-Larnaca-for-Larnaca-Base-28-January-2027-1070/1464282233/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-17",
+   "source": "successfactors"
+  },
+  {
+   "id": "wizz-air-cabin-crew-recruitment-day-london-luton-16-february",
+   "org": "Wizz Air",
+   "iata": "W6",
+   "title": "Cabin Crew Recruitment Day - London Luton - 16 February 2027",
+   "location": "Luton, GB",
+   "url": "https://careers.wizzair.com/job/Luton-Cabin-Crew-Recruitment-Day-London-Luton-16-February-2027-LU2-9LY/1467309633/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -1480,6 +1480,24 @@
   },
   {
    "id": "etihad-airways-cabin-crew",
+   "org": "Etihad Airways",
+   "iata": "EY",
+   "title": "Cabin Crew",
+   "location": "Abu Dhabi, AE",
+   "url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167731859",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-12-17",
+   "verified": "2026-12-17",
+   "source": "smartrecruiters"
+  },
+  {
+   "id": "etihad-airways-cabin-crew-abu-dhabi-ae",
    "org": "Etihad Airways",
    "iata": "EY",
    "title": "Cabin Crew",
@@ -1726,9 +1744,8 @@
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-beijing-china",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew - Recruitment Event | Beijing, China",
-   "location": "Beijing, China",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/4688/cabin-crew---recruitment-event-%7c-beijing%2c-china/job",
    "region": "middleEast",
    "positions": [
@@ -1738,14 +1755,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-dubai-united-arab-em",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew - Recruitment Event | Dubai, United Arab Emirates",
-   "location": "Dubai, United Arab Emirates",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/2535/cabin-crew---recruitment-event-%7c-dubai%2c-united-arab-emirates/job",
    "region": "middleEast",
    "positions": [
@@ -1755,14 +1771,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-lisbon-portugal",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew - Recruitment Event | Lisbon, Portugal",
-   "location": "Lisbon, Portugal",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/2529/cabin-crew---recruitment-event-%7c-lisbon%2c-portugal/job",
    "region": "middleEast",
    "positions": [
@@ -1772,14 +1787,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-madrid-spain",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew - Recruitment Event | Madrid, Spain",
-   "location": "Madrid, Spain",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/2531/cabin-crew---recruitment-event-%7c-madrid%2c-spain/job",
    "region": "middleEast",
    "positions": [
@@ -1789,14 +1803,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-paris-france",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew - Recruitment Event | Paris, France",
-   "location": "Paris, France",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/4502/cabin-crew---recruitment-event-%7c-paris%2c-france/job",
    "region": "middleEast",
    "positions": [
@@ -1806,14 +1819,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-riyadh-saudi-arabia",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew - Recruitment Event | Riyadh, Saudi Arabia",
-   "location": "Riyadh, Saudi Arabia",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/2485/cabin-crew---recruitment-event-%7c-riyadh%2c-saudi-arabia/job",
    "region": "middleEast",
    "positions": [
@@ -1823,14 +1835,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-shanghai-china",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew - Recruitment Event | Shanghai, China",
-   "location": "Shanghai, China",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/4689/cabin-crew---recruitment-event-%7c-shanghai%2c-china/job",
    "region": "middleEast",
    "positions": [
@@ -1840,14 +1851,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-bangkok-thailand",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew Recruitment Event | Bangkok, Thailand",
-   "location": "Bangkok, Thailand",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/2365/cabin-crew-recruitment-event-%7c-bangkok%2c-thailand/job",
    "region": "middleEast",
    "positions": [
@@ -1857,14 +1867,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-crew-recruitment-event-jeddah-saudi-arabia",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Crew Recruitment Event | Jeddah, Saudi Arabia",
-   "location": "Jeddah, Saudi Arabia",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/2340/cabin-crew-recruitment-event-%7c-jeddah%2c-saudi-arabia/job",
    "region": "middleEast",
    "positions": [
@@ -1874,14 +1883,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-cabin-supervisor-direct-entry",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Cabin Supervisor - Direct Entry",
-   "location": "—",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/2371/cabin-supervisor---direct-entry/job",
    "region": "middleEast",
    "positions": [
@@ -1891,14 +1899,13 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-purser-direct-entry",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "Purser - Direct Entry",
-   "location": "—",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/2372/purser---direct-entry/job",
    "region": "middleEast",
    "positions": [
@@ -1908,14 +1915,13 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "riyadh-air-i-nawat-cabin-crew-recruitment-event",
    "org": "Riyadh Air",
-   "iata": "RX",
    "title": "برنامج نواة للضيافة الجوية I NAWAT Cabin Crew Recruitment Event",
-   "location": "Riyadh",
+   "location": "SA-Riyadh",
    "url": "https://cabincrew-riyadhair.icims.com/jobs/4655/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%86%d9%88%d8%a7%d8%a9-%d9%84%d9%84%d8%b6%d9%8a%d8%a7%d9%81%d8%a9-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9-i-nawat-cabin-crew-recruitment-event/job",
    "region": "middleEast",
    "positions": [
@@ -1925,7 +1931,7 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-17",
-   "source": "icims"
+   "source": "thecrewtalk"
   },
   {
    "id": "rotana-jet-cabin-crew-vip",
@@ -2712,7 +2718,7 @@
    "org": "Emirates",
    "iata": "EK",
    "title": "Cabin Crew Open Days & Assessments – South America (4 upcoming)",
-   "location": "Sao Paulo 23 Jan · Sao Paulo 24 Jan · Rio de Janeiro 26 Jan · Buenos Aires 30 Jan",
+   "location": "Sao Paulo 23 Jan · Sao Paulo 24 Jan · Rio de Janeiro 26 Jan · Mar del Plata 30 Jan",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#south-america",
    "region": "americas",
    "positions": [
@@ -2747,22 +2753,6 @@
    "title": "Flight Attendant",
    "location": "El Paso, TX, US",
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ad752d0-c351-4566-8bab-f4d900fc65c3&ccId=19000101_000001&jobId=569994&lang=en_US",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-17",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "globalx-flight-attendant-miami-fl-us",
-   "org": "GlobalX",
-   "title": "Flight Attendant",
-   "location": "Miami, FL, US",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ad752d0-c351-4566-8bab-f4d900fc65c3&ccId=19000101_000001&jobId=569931&lang=en_US",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2990,22 +2980,6 @@
    "org": "PSA Airlines",
    "title": "Flight Attendant",
    "location": "Charlotte | US-VA-Arlington | US-TX-Dallas | US-OH-Vandalia | US-PA-Philadelphia, NC, US",
-   "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant/job",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-17",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "psa-airlines-flight-attendant-charlotte-us-va-arlington-us-tx-dallas-us-oh-vanda",
-   "org": "PSA Airlines",
-   "title": "Flight Attendant",
-   "location": "Charlotte | US-VA-Arlington | US-TX-Dallas | US-OH-Vandalia | US-PA-Philadelphia, NC, US",
    "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant-trainee/job",
    "region": "americas",
    "positions": [
@@ -3032,23 +3006,6 @@
    "kind": "posting",
    "verified": "2026-12-17",
    "source": "thecrewtalk"
-  },
-  {
-   "id": "porter-airlines-bilingual-flight-attendant-ottawa-base-yow",
-   "org": "Porter Airlines",
-   "iata": "PD",
-   "title": "Bilingual Flight Attendant – Ottawa Base (YOW)",
-   "location": "Ottawa, Canada",
-   "url": "https://careers.flyporter.com/jobs/5453?lang=en-us",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-17",
-   "source": "curated"
   },
   {
    "id": "schubach-aviation-cabin-attendant-vip",
@@ -3269,23 +3226,6 @@
    "kind": "posting",
    "verified": "2026-12-17",
    "source": "thecrewtalk"
-  },
-  {
-   "id": "wizz-air-cabin-crew-jobs",
-   "org": "Wizz Air",
-   "iata": "W6",
-   "title": "CABIN CREW JOBS",
-   "location": "Tirana, MT, 4000",
-   "url": "https://careers.wizzair.com/go/Cabin-Crew-Jobs/5258701/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-17",
-   "source": "ai"
   }
  ]
 }
