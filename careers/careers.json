@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T10:35:58Z",
+ "generatedAt": "2026-12-18T17:52:33Z",
  "verifiedOn": "2026-12-18",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
  "count": 192,
- "acmiCount": 5,
+ "acmiCount": 4,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -13,23 +13,6 @@
    "title": "CQP PNC – Cabin Crew (trainee)",
    "location": "Paris CDG, France",
    "url": "https://careers.aslairlines.com/offer/275",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "acmi",
-   "isAcmi": true,
-   "kind": "posting",
-   "verified": "2026-12-18",
-   "source": "curated"
-  },
-  {
-   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
-   "org": "DAT Danish Air Transport",
-   "iata": "DX",
-   "title": "Airbus Cabin Attendants (Copenhagen base)",
-   "location": "Copenhagen, Denmark",
-   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -418,7 +401,7 @@
    "org": "Emirates",
    "iata": "EK",
    "title": "Cabin Crew Open Days & Assessments – Europe (64 upcoming)",
-   "location": "Milan 18 Dec · Paris 18 Dec · The Hague 18 Dec · Thessaloniki 18 Dec · Braga 19 Dec · Madrid 19 Dec …",
+   "location": "Milan 18 Dec · The Hague 18 Dec · Thessaloniki 18 Dec · Braga 19 Dec · Madrid 19 Dec · Amsterdam 20 Dec …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
    "positions": [
@@ -468,10 +451,9 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
-   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -480,7 +462,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-18",
-   "source": "workday"
+   "source": "thecrewtalk"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -1519,6 +1501,24 @@
    "iata": "EY",
    "title": "Cabin Crew",
    "location": "Abu Dhabi, AE",
+   "url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167875599",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "posted": "2026-12-18",
+   "verified": "2026-12-18",
+   "source": "smartrecruiters"
+  },
+  {
+   "id": "etihad-airways-cabin-crew-abu-dhabi-ae",
+   "org": "Etihad Airways",
+   "iata": "EY",
+   "title": "Cabin Crew",
+   "location": "Abu Dhabi, AE",
    "url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167731859",
    "region": "middleEast",
    "positions": [
@@ -1532,7 +1532,7 @@
    "source": "smartrecruiters"
   },
   {
-   "id": "etihad-airways-cabin-crew-abu-dhabi-ae",
+   "id": "etihad-airways-cabin-crew-abu-dhabi-ae~2",
    "org": "Etihad Airways",
    "iata": "EY",
    "title": "Cabin Crew",
@@ -2569,7 +2569,7 @@
    "org": "Emirates",
    "iata": "EK",
    "title": "Cabin Crew Open Days & Assessments – Africa (8 upcoming)",
-   "location": "George 18 Dec · Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan · Cape Town 06 Jan …",
+   "location": "Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan · Cape Town 06 Jan · Tangier 09 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
    "region": "africa",
    "positions": [
