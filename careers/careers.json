@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T10:07:06Z",
+ "generatedAt": "2026-12-19T17:15:55Z",
  "verifiedOn": "2026-12-19",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 184,
+ "count": 190,
  "acmiCount": 4,
  "listings": [
   {
@@ -397,6 +397,24 @@
    "source": "ryanair"
   },
   {
+   "id": "emirates-cabin-crew-open-days-assessments-europe-61-upcoming",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – Europe (61 upcoming)",
+   "location": "Braga 19 Dec · Madrid 19 Dec · Amsterdam 20 Dec · Athens 20 Dec · Lyon 20 Dec · Lisbon 21 Dec …",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-31",
+   "verified": "2026-12-19",
+   "source": "emirates-events"
+  },
+  {
    "id": "enter-air-junior-cabin-crew-m-odszy-cz-onek-personelu-pok-ad",
    "org": "Enter Air",
    "iata": "E4",
@@ -433,10 +451,9 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
-   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -445,7 +462,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-19",
-   "source": "workday"
+   "source": "thecrewtalk"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -1242,26 +1259,8 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "wizz-air-cabin-crew-jobs",
-   "org": "Wizz Air",
-   "iata": "W6",
-   "title": "CABIN CREW JOBS",
-   "location": "Tirana, MT, 4000",
-   "url": "https://careers.wizzair.com/go/Cabin-Crew-Jobs/5258701/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-19",
-   "source": "ai"
-  },
-  {
    "id": "wizz-air-cabin-crew-recruitment-day-belgrade-for-belgrade-ba",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Belgrade for Belgrade Base - 20 January 2027",
    "location": "Beograd-Surcin, RS",
    "url": "https://careers.wizzair.com/job/Beograd-Surcin-Cabin-Crew-Recruitment-Day-Belgrade-for-Belgrade-Base-20-January-2027-99999/1464280233/",
@@ -1273,12 +1272,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-chisinau-15-january-2027",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Chisinau - 15 January 2027",
    "location": "Chisinau, MD",
    "url": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-15-January-2027-2026/1458472233/",
@@ -1290,12 +1288,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-chisinau-28-december-202",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Chisinau - 28 December 2026",
    "location": "Chisinau, MD",
    "url": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-28-December-2026-2026/1454337033/",
@@ -1307,12 +1304,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-larnaca-for-larnaca-base",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Larnaca for Larnaca Base - 15 January 2027",
    "location": "Nicosia, CY",
    "url": "https://careers.wizzair.com/job/Nicosia-Cabin-Crew-Recruitment-Day-Larnaca-for-Larnaca-Base-15-January-2027-1070/1464281333/",
@@ -1324,12 +1320,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-larnaca-for-larnaca-base-nicosia-cy",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Larnaca for Larnaca Base - 28 January 2027",
    "location": "Nicosia, CY",
    "url": "https://careers.wizzair.com/job/Nicosia-Cabin-Crew-Recruitment-Day-Larnaca-for-Larnaca-Base-28-January-2027-1070/1464282233/",
@@ -1341,12 +1336,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-london-luton-16-february",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - London Luton - 16 February 2027",
    "location": "Luton, GB",
    "url": "https://careers.wizzair.com/job/Luton-Cabin-Crew-Recruitment-Day-London-Luton-16-February-2027-LU2-9LY/1467309633/",
@@ -1358,14 +1352,13 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-london-luton-28-january-",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - London Luton - 28 January 2027",
-   "location": "Luton, GB",
+   "location": "Wroclaw, PL, 54-530",
    "url": "https://careers.wizzair.com/job/Luton-Cabin-Crew-Recruitment-Day-London-Luton-28-January-2027-LU2-9LY/1458242533/",
    "region": "europe",
    "positions": [
@@ -1375,12 +1368,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-tirana-for-tirana-15-jan",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Tirana (for Tirana) - 15 January 2027",
    "location": "Rinas, AL",
    "url": "https://careers.wizzair.com/job/Rinas-Cabin-Crew-Recruitment-Day-Tirana-%28for-Tirana%29-15-January-2027-1504/1461073133/",
@@ -1392,12 +1384,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-tirana-7-january-2027",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Tirana - 7 January 2027",
    "location": "Rinas, AL",
    "url": "https://careers.wizzair.com/job/Rinas-Cabin-Crew-Recruitment-Day-Tirana-7-January-2027-1504/1457668933/",
@@ -1409,7 +1400,7 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-19",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "euroatlantic-airways-cabin-crew-conversion-course-qualified-",
@@ -1460,6 +1451,23 @@
    "kind": "posting",
    "verified": "2026-12-19",
    "source": "thecrewtalk"
+  },
+  {
+   "id": "emirates-cabin-crew-apply-online-rolling-recruitment",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew – apply online (rolling recruitment)",
+   "location": "Dubai (DXB)",
+   "url": "https://www.emiratesgroupcareers.com/search-and-apply/267/",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-19",
+   "source": "curated"
   },
   {
    "id": "etihad-airways-cabin-crew",
@@ -2036,6 +2044,24 @@
    "source": "thecrewtalk"
   },
   {
+   "id": "emirates-cabin-crew-open-days-assessments-asia-12-upcoming",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – Asia (12 upcoming)",
+   "location": "Shenzhen 20 Dec · Jakarta 21 Dec · Yerevan 21 Dec · Phnom Penh 22 Dec · Mumbai 28 Dec · Kolkata 29 Dec …",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#asia",
+   "region": "asia",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-24",
+   "verified": "2026-12-19",
+   "source": "emirates-events"
+  },
+  {
    "id": "jet-aviation-cabin-attendant-hong-kong-based-vip",
    "org": "Jet Aviation",
    "title": "Cabin Attendant (Hong Kong based) · VIP",
@@ -2330,6 +2356,24 @@
    "source": "thecrewtalk"
   },
   {
+   "id": "emirates-cabin-crew-open-days-assessments-oceania-4-upcoming",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – Oceania (4 upcoming)",
+   "location": "Cairns 05 Jan · Christchurch 09 Jan · Auckland 11 Jan · Melbourne 22 Jan",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#oceania",
+   "region": "oceania",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-22",
+   "verified": "2026-12-19",
+   "source": "emirates-events"
+  },
+  {
    "id": "qantas-group-jetconnect-senior-training-advisor-cabin-crew",
    "org": "Qantas Group · Jetconnect",
    "iata": "QF",
@@ -2478,6 +2522,24 @@
    "source": "thecrewtalk"
   },
   {
+   "id": "emirates-cabin-crew-open-days-assessments-africa-8-upcoming",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – Africa (8 upcoming)",
+   "location": "Johannesburg 20 Dec · Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan · Cape Town 06 Jan · Tangier 09 Jan …",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
+   "region": "africa",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-14",
+   "verified": "2026-12-19",
+   "source": "emirates-events"
+  },
+  {
    "id": "air-canada-flight-attendant",
    "org": "Air Canada",
    "title": "Flight Attendant",
@@ -2608,6 +2670,42 @@
    "kind": "posting",
    "verified": "2026-12-19",
    "source": "thecrewtalk"
+  },
+  {
+   "id": "emirates-cabin-crew-open-days-assessments-north-america-7-up",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – North America (7 upcoming)",
+   "location": "Mexico City 19 Dec · Dallas 08 Jan · Los Angeles 10 Jan · Vancouver 18 Jan · Miami 22 Jan · Guadalajara 27 Jan …",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#north-america",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-31",
+   "verified": "2026-12-19",
+   "source": "emirates-events"
+  },
+  {
+   "id": "emirates-cabin-crew-open-days-assessments-south-america-4-up",
+   "org": "Emirates",
+   "iata": "EK",
+   "title": "Cabin Crew Open Days & Assessments – South America (4 upcoming)",
+   "location": "Sao Paulo 23 Jan · Sao Paulo 24 Jan · Rio de Janeiro 26 Jan · Mar del Plata 30 Jan",
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/#south-america",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "closes": "2027-01-30",
+   "verified": "2026-12-19",
+   "source": "emirates-events"
   },
   {
    "id": "endeavor-air-flight-attendant",
