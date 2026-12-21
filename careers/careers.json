@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T11:49:51Z",
+ "generatedAt": "2026-12-21T21:15:41Z",
  "verifiedOn": "2026-12-21",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 193,
- "acmiCount": 5,
+ "count": 179,
+ "acmiCount": 6,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -90,6 +90,22 @@
    "kind": "posting",
    "verified": "2026-12-21",
    "source": "curated"
+  },
+  {
+   "id": "jettime-jettime-is-hiring-even-more-cabin-crew-for-our-copen",
+   "org": "Jettime",
+   "title": "Jettime is hiring even more Cabin Crew for our Copenhagen base",
+   "location": "Kastrup, Denmark",
+   "url": "https://jettime.career.emply.com/ad/jettime-is-hiring-even-more-cabin-crew-for-our-copenhagen-base/b0lcll",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
   },
   {
    "id": "aegean-airlines-cabin-crew-member-based-in-athens",
@@ -889,12 +905,46 @@
    "source": "workable"
   },
   {
+   "id": "ryanair-cabin-crew-recruitment-day-birmingham-18th-january-2",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Birmingham – 18th January 2027",
+   "location": "Birmingham",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-birmingham-18th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-21",
+   "source": "ryanair"
+  },
+  {
    "id": "ryanair-cabin-crew-recruitment-day-bologna-14-january-2027",
    "org": "Ryanair",
    "iata": "FR",
    "title": "Cabin Crew Recruitment Day – Bologna – 14 January 2027",
    "location": "Bologna",
    "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-bologna-14-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-21",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-bournemouth-19th-january-",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Bournemouth – 19th January 2027",
+   "location": "Bournemouth",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-bournemouth-19th-january-2027/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -957,12 +1007,46 @@
    "source": "ryanair"
   },
   {
+   "id": "ryanair-cabin-crew-recruitment-day-leeds-bradford-19th-janua",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Leeds Bradford – 19th January 2027",
+   "location": "Leeds Bradford",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-leeds-bradford-19th-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-21",
+   "source": "ryanair"
+  },
+  {
    "id": "ryanair-cabin-crew-recruitment-day-lisbon-21st-january-2027",
    "org": "Ryanair",
    "iata": "FR",
    "title": "Cabin Crew Recruitment Day – Lisbon – 21st January 2027",
    "location": "Lisbon",
    "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-lisbon-21st-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-21",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-london-luton-11th-january",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – London Luton – 11th January 2027",
+   "location": "London Luton",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-london-luton-11th-january-2027/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -997,6 +1081,23 @@
    "title": "Cabin Crew Recruitment Day – Milan Bergamo – 12 January 2027",
    "location": "Milan Bergamo",
    "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-milan-bergamo-12-january-2027/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "event",
+   "verified": "2026-12-21",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-recruitment-day-newcastle-13th-january-20",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew Recruitment Day – Newcastle – 13th January 2027",
+   "location": "Newcastle",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-newcastle-13th-january-2027/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -1286,22 +1387,6 @@
    "region": "europe",
    "positions": [
     "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "vistajet-cabin-host-ess-europe-vip",
-   "org": "VistaJet",
-   "title": "Cabin Host/ess - Europe · VIP",
-   "location": "European Union",
-   "url": "https://careers-vistaglobal.icims.com/jobs/5648/cabin-host-ess---europe/job",
-   "region": "europe",
-   "positions": [
-    "vip"
    ],
    "category": "airline",
    "isAcmi": false,
@@ -1826,198 +1911,6 @@
    "posted": "2026-02-09",
    "verified": "2026-12-21",
    "source": "meccti"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-beijing-china",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew - Recruitment Event | Beijing, China",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/4688/cabin-crew---recruitment-event-%7c-beijing%2c-china/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-dubai-united-arab-em",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew - Recruitment Event | Dubai, United Arab Emirates",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/2535/cabin-crew---recruitment-event-%7c-dubai%2c-united-arab-emirates/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-lisbon-portugal",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew - Recruitment Event | Lisbon, Portugal",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/2529/cabin-crew---recruitment-event-%7c-lisbon%2c-portugal/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-madrid-spain",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew - Recruitment Event | Madrid, Spain",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/2531/cabin-crew---recruitment-event-%7c-madrid%2c-spain/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-paris-france",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew - Recruitment Event | Paris, France",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/4502/cabin-crew---recruitment-event-%7c-paris%2c-france/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-riyadh-saudi-arabia",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew - Recruitment Event | Riyadh, Saudi Arabia",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/2485/cabin-crew---recruitment-event-%7c-riyadh%2c-saudi-arabia/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-shanghai-china",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew - Recruitment Event | Shanghai, China",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/4689/cabin-crew---recruitment-event-%7c-shanghai%2c-china/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-bangkok-thailand",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew Recruitment Event | Bangkok, Thailand",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/2365/cabin-crew-recruitment-event-%7c-bangkok%2c-thailand/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-crew-recruitment-event-jeddah-saudi-arabia",
-   "org": "Riyadh Air",
-   "title": "Cabin Crew Recruitment Event | Jeddah, Saudi Arabia",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/2340/cabin-crew-recruitment-event-%7c-jeddah%2c-saudi-arabia/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-cabin-supervisor-direct-entry",
-   "org": "Riyadh Air",
-   "title": "Cabin Supervisor - Direct Entry",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/2371/cabin-supervisor---direct-entry/job",
-   "region": "middleEast",
-   "positions": [
-    "senior"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-purser-direct-entry",
-   "org": "Riyadh Air",
-   "title": "Purser - Direct Entry",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/2372/purser---direct-entry/job",
-   "region": "middleEast",
-   "positions": [
-    "senior"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "riyadh-air-i-nawat-cabin-crew-recruitment-event",
-   "org": "Riyadh Air",
-   "title": "برنامج نواة للضيافة الجوية I NAWAT Cabin Crew Recruitment Event",
-   "location": "SA-Riyadh",
-   "url": "https://cabincrew-riyadhair.icims.com/jobs/4655/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%86%d9%88%d8%a7%d8%a9-%d9%84%d9%84%d8%b6%d9%8a%d8%a7%d9%81%d8%a9-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9-i-nawat-cabin-crew-recruitment-event/job",
-   "region": "middleEast",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
   },
   {
    "id": "rotana-jet-cabin-crew-vip",
@@ -2599,6 +2492,23 @@
    "source": "emirates-events"
   },
   {
+   "id": "ethiopian-airlines-utility-worker-steward",
+   "org": "Ethiopian Airlines",
+   "title": "Utility Worker / Steward",
+   "location": "Addis-Abeba (ADD)",
+   "url": "https://corporate.ethiopianairlines.com/AboutEthiopian/careers/vacancies#utility-worker-steward",
+   "region": "africa",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "closes": "2026-12-26",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
+  },
+  {
    "id": "air-canada-flight-attendant",
    "org": "Air Canada",
    "title": "Flight Attendant",
@@ -2767,22 +2677,6 @@
    "source": "emirates-events"
   },
   {
-   "id": "endeavor-air-flight-attendant",
-   "org": "Endeavor Air",
-   "title": "Flight Attendant",
-   "location": "Jamaica | US-GA-Atlanta | US-NC-Morrisville | US-NY-Flushing | US-MI-Romulus | US-KY-Hebron | US-MN-St. Paul, NY, US",
-   "url": "https://careers-endeavorair.icims.com/jobs/5599/flight-attendant/job",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
    "id": "globalx-flight-attendant",
    "org": "GlobalX",
    "title": "Flight Attendant",
@@ -2868,6 +2762,118 @@
    "title": "FLIGHT ATTENDANT STL",
    "location": "GOJ Inflight - STL, St. Louis, MO, US",
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a7828c0b-d30d-40a2-a3ee-61c80628985c&ccId=19000101_000001&jobId=471713&lang=en_US",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "horizon-air-horizon-air-flight-attendant",
+   "org": "Horizon Air",
+   "title": "Horizon Air Flight Attendant",
+   "location": "Everett, WA",
+   "url": "https://careers.alaskaair.com/everett-wa/horizon-air-flight-attendant/06EF8542C1FF4B5A8DB91DFE7A495A7B/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "horizon-air-horizon-air-flight-attendant-boise-id",
+   "org": "Horizon Air",
+   "title": "Horizon Air Flight Attendant",
+   "location": "Boise, ID",
+   "url": "https://careers.alaskaair.com/boise-id/horizon-air-flight-attendant/98653669F1CD4BB79244BC391F08BAD9/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "horizon-air-horizon-air-flight-attendant-las-vegas-nv",
+   "org": "Horizon Air",
+   "title": "Horizon Air Flight Attendant",
+   "location": "Las Vegas, NV",
+   "url": "https://careers.alaskaair.com/las-vegas-nv/horizon-air-flight-attendant/2576C6A716F24949A1BFDDC9F02AFD2E/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "horizon-air-horizon-air-flight-attendant-seatac-wa",
+   "org": "Horizon Air",
+   "title": "Horizon Air Flight Attendant",
+   "location": "Seatac, WA",
+   "url": "https://careers.alaskaair.com/seatac-wa/horizon-air-flight-attendant/6184D360765D4D128C82D7C0E55FE46B/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "horizon-air-horizon-air-flight-attendant-portland-or",
+   "org": "Horizon Air",
+   "title": "Horizon Air Flight Attendant",
+   "location": "Portland, OR",
+   "url": "https://careers.alaskaair.com/portland-or/horizon-air-flight-attendant/333669CB798B4CFA8BCB8DC5BD72928F/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "horizon-air-horizon-air-flight-attendant-spokane-wa",
+   "org": "Horizon Air",
+   "title": "Horizon Air Flight Attendant",
+   "location": "Spokane, WA",
+   "url": "https://careers.alaskaair.com/spokane-wa/horizon-air-flight-attendant/728A20056E1F4DCEAE5661A1A3BD0A72/job/",
+   "region": "americas",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-21",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "horizon-air-horizon-air-flight-attendant-anchorage-ak",
+   "org": "Horizon Air",
+   "title": "Horizon Air Flight Attendant",
+   "location": "Anchorage, AK",
+   "url": "https://careers.alaskaair.com/anchorage-ak/horizon-air-flight-attendant/AF775BB81274475C8C8C59064683AE1B/job/",
    "region": "americas",
    "positions": [
     "cabin"
@@ -3011,246 +3017,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "psa-airlines-flight-attendant",
-   "org": "PSA Airlines",
-   "title": "Flight Attendant",
-   "location": "Charlotte | US-VA-Arlington | US-TX-Dallas | US-OH-Vandalia | US-PA-Philadelphia, NC, US",
-   "url": "https://careers-psaairlines.icims.com/jobs/6784/flight-attendant-trainee/job",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "porter-airlines-bilingual-flight-attendant-toronto-base-yto",
-   "org": "Porter Airlines",
-   "title": "Bilingual Flight Attendant - Toronto Base (YTO)",
-   "location": "Toronto, Canada",
-   "url": "https://careers.flyporter.com/jobs/5456?lang=en-us",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
    "id": "schubach-aviation-cabin-attendant-vip",
    "org": "Schubach Aviation",
    "title": "Cabin Attendant · VIP",
    "location": "Oxford, CT, US",
    "url": "https://schubachaviation.isolvedhire.com/jobs/1918291",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "skywest-airlines-flight-attendant",
-   "org": "SkyWest Airlines",
-   "title": "Flight Attendant",
-   "location": "Salt Lake City, Utah; Colorado Springs, Colorado; Denver, Colorado; Fresno, California; Houston, Texas; Los Angeles, California; Minneapolis, Minnesota; Chicago, Illinois; Palm Springs, California; Phoenix, Arizona; Portland, Oregon; San Francisco, California; Seattle/Tacoma, Washington; Salt Lake City, Utah; Tucson, Arizona; Detroit, Michigan; Boise, Idaho; San Diego, California; Dallas/Fort Worth, Texas; Atlanta, Georgia; Milwaukee, Wisconsin",
-   "url": "https://jobs.skywest.com/jobs/17176?lang=en-us",
-   "region": "americas",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-flight-attendant-vip",
-   "org": "Solairus Aviation",
-   "title": "Flight Attendant · VIP",
-   "location": "US",
-   "url": "https://careers-solairus.icims.com/jobs/1018/flight-attendant/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-global-6000-flight-attendant-hayward-ca-vi",
-   "org": "Solairus Aviation",
-   "title": "Global 6000 Flight Attendant - Hayward, CA · VIP",
-   "location": "Hayward, CA, US",
-   "url": "https://careers-solairus.icims.com/jobs/2147/global-6000-flight-attendant---hayward%2c-ca/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-global-8000-flight-attendant-van-nuys-ca-v",
-   "org": "Solairus Aviation",
-   "title": "Global 8000 Flight Attendant - Van Nuys, CA · VIP",
-   "location": "Van Nuys, CA, US",
-   "url": "https://careers-solairus.icims.com/jobs/2334/global-8000-flight-attendant---van-nuys%2c-ca/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-global-express-flight-attendant-orange-cou",
-   "org": "Solairus Aviation",
-   "title": "Global Express Flight Attendant - Orange County, CA · VIP",
-   "location": "Santa Ana, CA, US",
-   "url": "https://careers-solairus.icims.com/jobs/2397/global-express-flight-attendant---orange-county%2c-ca/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-g600-g800-flight-attendant-san-",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream G600 & G800 Flight Attendant - San Jose CA · VIP",
-   "location": "San Jose, CA, US",
-   "url": "https://careers-solairus.icims.com/jobs/1971/gulfstream-g600-%26-g800-flight-attendant---san-jose-ca/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-g650-flight-attendant-scottsdal",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream G650 Flight Attendant - Scottsdale, AZ · VIP",
-   "location": "Scottsdale, AZ, US",
-   "url": "https://careers-solairus.icims.com/jobs/1962/gulfstream-g650-flight-attendant---scottsdale%2c-az/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-g650-g700-flight-attendant-van-",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream G650/G700 Flight Attendant - Van Nuys, CA & Ronkonkoma, NY · VIP",
-   "location": "Van Nuys, CA, US",
-   "url": "https://careers-solairus.icims.com/jobs/2328/gulfstream-g650-g700-flight-attendant---van-nuys%2c-ca-%26-ronkonkoma%2c-ny/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-g650er-flight-attendant-las-veg",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream G650ER Flight Attendant - Las Vegas, NV · VIP",
-   "location": "Las Vegas, NV, US",
-   "url": "https://careers-solairus.icims.com/jobs/2446/gulfstream-g650er-flight-attendant---las-vegas%2c-nv/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-g650er-flight-attendant-san-jos",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream G650ER Flight Attendant - San Jose, CA · VIP",
-   "location": "San Jose, CA, US",
-   "url": "https://careers-solairus.icims.com/jobs/2465/gulfstream-g650er-flight-attendant---san-jose%2c-ca/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-g700-flight-attendant-san-jose-",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream G700 Flight Attendant - San Jose, CA · VIP",
-   "location": "San Jose, CA, US",
-   "url": "https://careers-solairus.icims.com/jobs/1969/gulfstream-g700-flight-attendant---san-jose%2c-ca/job",
-   "region": "americas",
-   "positions": [
-    "cabin",
-    "vip"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-21",
-   "source": "thecrewtalk"
-  },
-  {
-   "id": "solairus-aviation-gulfstream-g700-flight-attendant-west-coas",
-   "org": "Solairus Aviation",
-   "title": "Gulfstream G700 Flight Attendant - West Coast Commutable · VIP",
-   "location": "US",
-   "url": "https://careers-solairus.icims.com/jobs/2900/gulfstream-g700-flight-attendant---west-coast-commutable/job",
    "region": "americas",
    "positions": [
     "cabin",
