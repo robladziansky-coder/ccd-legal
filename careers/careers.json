@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T02:13:10Z",
+ "generatedAt": "2026-12-22T11:34:32Z",
  "verifiedOn": "2026-12-22",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 179,
+ "count": 185,
  "acmiCount": 6,
  "listings": [
   {
@@ -430,10 +430,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-64-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-69-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (64 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (69 upcoming)",
    "location": "Skopje 22 Dec · Tbilisi 23 Dec · Ankara 26 Dec · Istanbul 28 Dec · Bratislava 03 Jan · Paris 03 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -484,9 +484,10 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
+   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -495,7 +496,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-22",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -1126,6 +1127,57 @@
    "source": "ryanair"
   },
   {
+   "id": "ryanair-cabin-crew-birmingham",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Birmingham",
+   "location": "Birmingham",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-birmingham/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-22",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-bournemouth",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Bournemouth",
+   "location": "Bournemouth",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-bournemouth/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-22",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-bristol",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Bristol",
+   "location": "Bristol",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-liverpool-2/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-22",
+   "source": "ryanair"
+  },
+  {
    "id": "ryanair-cabin-crew-cologne",
    "org": "Ryanair",
    "iata": "FR",
@@ -1194,12 +1246,80 @@
    "source": "ryanair"
   },
   {
+   "id": "ryanair-cabin-crew-leeds-bradford",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Leeds Bradford",
+   "location": "Leeds Bradford",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-leeds-bradford/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-22",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-liverpool",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Liverpool",
+   "location": "Liverpool",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-liverpool/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-22",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-london-luton",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – London Luton",
+   "location": "London Luton",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-london-luton/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-22",
+   "source": "ryanair"
+  },
+  {
    "id": "ryanair-cabin-crew-manchester",
    "org": "Ryanair",
    "iata": "FR",
    "title": "Cabin Crew – Manchester",
    "location": "Manchester",
    "url": "https://careers.ryanair.com/jobs/cabin-crew-manchester/",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-22",
+   "source": "ryanair"
+  },
+  {
+   "id": "ryanair-cabin-crew-newcastle",
+   "org": "Ryanair",
+   "iata": "FR",
+   "title": "Cabin Crew – Newcastle",
+   "location": "Newcastle",
+   "url": "https://careers.ryanair.com/jobs/cabin-crew-newcastle/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -1503,23 +1623,6 @@
    "title": "Cabin Crew Recruitment Day - London Luton - 16 February 2027",
    "location": "Luton, GB",
    "url": "https://careers.wizzair.com/job/Luton-Cabin-Crew-Recruitment-Day-London-Luton-16-February-2027-LU2-9LY/1467309633/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "event",
-   "verified": "2026-12-22",
-   "source": "successfactors"
-  },
-  {
-   "id": "wizz-air-cabin-crew-recruitment-day-london-luton-28-january-",
-   "org": "Wizz Air",
-   "iata": "W6",
-   "title": "Cabin Crew Recruitment Day - London Luton - 28 January 2027",
-   "location": "Luton, GB",
-   "url": "https://careers.wizzair.com/job/Luton-Cabin-Crew-Recruitment-Day-London-Luton-28-January-2027-LU2-9LY/1458242533/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -2474,11 +2577,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-africa-8-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-africa-9-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Africa (8 upcoming)",
-   "location": "Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan · Cape Town 06 Jan · Tangier 09 Jan · George 12 Jan …",
+   "title": "Cabin Crew Open Days & Assessments – Africa (9 upcoming)",
+   "location": "Marrakesh 24 Dec · Casablanca 26 Dec · Stellenbosch 04 Jan · Cape Town 06 Jan · Fez 07 Jan · Tangier 09 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#africa",
    "region": "africa",
    "positions": [
@@ -2559,9 +2662,10 @@
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-bdl",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT BDL",
    "location": "Bradley International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100507",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100507",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2570,14 +2674,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-22",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-cak",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT CAK",
-   "location": "Akron-Guangzhou Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100508-1",
+   "location": "Akron-Canton Airport",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100508-1",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2586,14 +2691,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-22",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-msy",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT MSY",
    "location": "Louis Armstrong New Orleans International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100506",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100506",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2602,14 +2708,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-22",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-pvd",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT PVD",
    "location": "Rhode Island T.F. Green International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100505",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100505",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2618,7 +2725,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-22",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "copa-airlines-tripulante-de-cabina",
