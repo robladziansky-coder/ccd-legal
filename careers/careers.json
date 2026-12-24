@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T00:19:44Z",
+ "generatedAt": "2026-12-24T11:28:23Z",
  "verifiedOn": "2026-12-24",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 181,
+ "count": 180,
  "acmiCount": 6,
  "listings": [
   {
@@ -378,10 +378,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-67-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-68-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (67 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (68 upcoming)",
    "location": "Ankara 26 Dec · Istanbul 28 Dec · Bratislava 03 Jan · Paris 03 Jan · Trieste 03 Jan · Izmir 04 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -2357,24 +2357,6 @@
    "closes": "2027-01-27",
    "verified": "2026-12-24",
    "source": "emirates-events"
-  },
-  {
-   "id": "qantas-group-jetconnect-senior-training-advisor-cabin-crew",
-   "org": "Qantas Group · Jetconnect",
-   "iata": "QF",
-   "title": "Senior Training Advisor (Cabin Crew)",
-   "location": "Melbourne, AU",
-   "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001634122",
-   "region": "oceania",
-   "positions": [
-    "senior"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "posted": "2026-12-07",
-   "verified": "2026-12-24",
-   "source": "smartrecruiters"
   },
   {
    "id": "rex-flight-attendant-perth-wa",
