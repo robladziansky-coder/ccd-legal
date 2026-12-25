@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T00:14:33Z",
+ "generatedAt": "2026-12-25T11:36:34Z",
  "verifiedOn": "2026-12-25",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 181,
- "acmiCount": 6,
+ "count": 179,
+ "acmiCount": 5,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -13,23 +13,6 @@
    "title": "CQP PNC – Cabin Crew (trainee)",
    "location": "Paris CDG, France",
    "url": "https://careers.aslairlines.com/offer/275",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "acmi",
-   "isAcmi": true,
-   "kind": "posting",
-   "verified": "2026-12-25",
-   "source": "curated"
-  },
-  {
-   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
-   "org": "DAT Danish Air Transport",
-   "iata": "DX",
-   "title": "Airbus Cabin Attendants (Copenhagen base)",
-   "location": "Copenhagen, Denmark",
-   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -432,10 +415,9 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
-   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -444,7 +426,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-25",
-   "source": "workday"
+   "source": "thecrewtalk"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -1429,26 +1411,8 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "wizz-air-cabin-crew-jobs",
-   "org": "Wizz Air",
-   "iata": "W6",
-   "title": "CABIN CREW JOBS",
-   "location": "—",
-   "url": "https://careers.wizzair.com/go/Cabin-Crew-Jobs/5258701/",
-   "region": "europe",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2026-12-25",
-   "source": "ai"
-  },
-  {
    "id": "wizz-air-cabin-crew-recruitment-day-chisinau-15-january-2027",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Chisinau - 15 January 2027",
    "location": "Chisinau, MD",
    "url": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-15-January-2027-2026/1458472233/",
@@ -1460,12 +1424,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-chisinau-28-december-202",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Chisinau - 28 December 2026",
    "location": "Chisinau, MD",
    "url": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-28-December-2026-2026/1454337033/",
@@ -1477,12 +1440,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-kutaisi-for-kutaisi-base",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Kutaisi for Kutaisi Base - 15 January 2027",
    "location": "Kutaisi, GE",
    "url": "https://careers.wizzair.com/job/Kutaisi-Cabin-Crew-Recruitment-Day-Kutaisi-for-Kutaisi-Base-15-January-2027-4600/1468957133/",
@@ -1494,12 +1456,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-larnaca-for-larnaca-base",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Larnaca for Larnaca Base - 15 January 2027",
    "location": "Nicosia, CY",
    "url": "https://careers.wizzair.com/job/Nicosia-Cabin-Crew-Recruitment-Day-Larnaca-for-Larnaca-Base-15-January-2027-1070/1464281333/",
@@ -1511,12 +1472,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-larnaca-for-larnaca-base-nicosia-cy",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Larnaca for Larnaca Base - 28 January 2027",
    "location": "Nicosia, CY",
    "url": "https://careers.wizzair.com/job/Nicosia-Cabin-Crew-Recruitment-Day-Larnaca-for-Larnaca-Base-28-January-2027-1070/1464282233/",
@@ -1528,12 +1488,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-london-luton-16-february",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - London Luton - 16 February 2027",
    "location": "Luton, GB",
    "url": "https://careers.wizzair.com/job/Luton-Cabin-Crew-Recruitment-Day-London-Luton-16-February-2027-LU2-9LY/1467309633/",
@@ -1545,12 +1504,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-tirana-for-tirana-15-jan",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Tirana (for Tirana) - 15 January 2027",
    "location": "Rinas, AL",
    "url": "https://careers.wizzair.com/job/Rinas-Cabin-Crew-Recruitment-Day-Tirana-%28for-Tirana%29-15-January-2027-1504/1461073133/",
@@ -1562,12 +1520,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-tirana-7-january-2027",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Tirana - 7 January 2027",
    "location": "Rinas, AL",
    "url": "https://careers.wizzair.com/job/Rinas-Cabin-Crew-Recruitment-Day-Tirana-7-January-2027-1504/1457668933/",
@@ -1579,12 +1536,11 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "wizz-air-cabin-crew-recruitment-day-yerevan-for-yerevan-base",
    "org": "Wizz Air",
-   "iata": "W6",
    "title": "Cabin Crew Recruitment Day - Yerevan for Yerevan Base - 13 January 2027",
    "location": "Yerevan, AM",
    "url": "https://careers.wizzair.com/job/Yerevan-Cabin-Crew-Recruitment-Day-Yerevan-for-Yerevan-Base-13-January-2027-0010/1468949933/",
@@ -1596,7 +1552,7 @@
    "isAcmi": false,
    "kind": "event",
    "verified": "2026-12-25",
-   "source": "successfactors"
+   "source": "thecrewtalk"
   },
   {
    "id": "comlux-aviation-vvip-cabin-crew-member-bombardier-global-fle",
@@ -2591,9 +2547,10 @@
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-bdl",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT BDL",
    "location": "Bradley International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100507",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Bradley-International-Airport/Breeze-Airways-Flight-Attendant--PT-BDL_JR100507",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2602,14 +2559,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-25",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-cak",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT CAK",
-   "location": "Akron-Guangzhou Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100508-1",
+   "location": "Akron-Canton Airport",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Akron-Canton-Airport/Breeze-Airways-Flight-Attendant--PT-CAK_JR100508-1",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2618,14 +2576,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-25",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-msy",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT MSY",
    "location": "Louis Armstrong New Orleans International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100506",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Louis-Armstrong-New-Orleans-International-Airport/Breeze-Airways-Flight-Attendant--PT-MSY_JR100506",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2634,14 +2593,15 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-25",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "breeze-airways-breeze-airways-flight-attendant-pt-pvd",
    "org": "Breeze Airways",
+   "iata": "MX",
    "title": "Breeze Airways Flight Attendant- PT PVD",
    "location": "Rhode Island T.F. Green International Airport",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100505",
+   "url": "https://flybreeze.wd503.myworkdayjobs.com/en-US/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100505",
    "region": "americas",
    "positions": [
     "cabin"
@@ -2650,7 +2610,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-25",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "copa-airlines-tripulante-de-cabina",
