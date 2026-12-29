@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T12:28:54Z",
+ "generatedAt": "2026-12-29T20:00:30Z",
  "verifiedOn": "2026-12-29",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 183,
+ "count": 191,
  "acmiCount": 6,
  "listings": [
   {
@@ -167,6 +167,40 @@
    "region": "europe",
    "positions": [
     "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "airx-charter-vip-flight-attendant-cl850",
+   "org": "AirX Charter",
+   "title": "VIP Flight Attendant (CL850)",
+   "location": "Kalkara",
+   "url": "https://airx.bamboohr.com/careers/219",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "astonjet-vip-flight-attendant-cessna-citation-latitude",
+   "org": "Astonjet",
+   "title": "VIP Flight Attendant – Cessna Citation Latitude",
+   "location": "Flexible / home-based",
+   "url": "https://careers.astonjet.com/o/vip-flight-attendant-cessna-citation-latitude-3",
+   "region": "europe",
+   "positions": [
+    "cabin",
+    "vip"
    ],
    "category": "airline",
    "isAcmi": false,
@@ -1976,6 +2010,102 @@
    "posted": "2026-02-09",
    "verified": "2026-12-29",
    "source": "meccti"
+  },
+  {
+   "id": "qatar-airways-cabin-crew-recruitment-bucharest-romania-2027",
+   "org": "Qatar Airways",
+   "title": "Cabin Crew Recruitment | Bucharest, Romania | 2027",
+   "location": "Doha (DOH)",
+   "url": "https://careers.qatarairways.com/global/JobDetail/Cabin-Crew-Recruitment-Bucharest-Romania-2027/71066",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "qatar-airways-cabin-crew-recruitment-budapest-hungary-2027",
+   "org": "Qatar Airways",
+   "title": "Cabin Crew Recruitment | Budapest, Hungary | 2027",
+   "location": "Doha (DOH)",
+   "url": "https://careers.qatarairways.com/global/JobDetail/Cabin-Crew-Recruitment-Budapest-Hungary-2027/71065",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "qatar-airways-cabin-crew-recruitment-melbourne-australia-202",
+   "org": "Qatar Airways",
+   "title": "Cabin Crew Recruitment | Melbourne, Australia | 2027",
+   "location": "Doha (DOH)",
+   "url": "https://careers.qatarairways.com/global/JobDetail/Cabin-Crew-Recruitment-Melbourne-Australia-2027/71027",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "qatar-airways-cabin-crew-recruitment-m-laga-spain-2027",
+   "org": "Qatar Airways",
+   "title": "Cabin Crew Recruitment | Málaga, Spain | 2027",
+   "location": "Doha (DOH)",
+   "url": "https://careers.qatarairways.com/global/JobDetail/Cabin-Crew-Recruitment-M-laga-Spain-2027/71067",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "qatar-airways-cabin-crew-recruitment-novi-sad-serbia-2027",
+   "org": "Qatar Airways",
+   "title": "Cabin Crew Recruitment | Novi Sad, Serbia | 2027",
+   "location": "Doha (DOH)",
+   "url": "https://careers.qatarairways.com/global/JobDetail/Cabin-Crew-Recruitment-Novi-Sad-Serbia-2027/71064",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "thecrewtalk"
+  },
+  {
+   "id": "qatar-airways-cabin-crew-recruitment-sydney-australia-2027",
+   "org": "Qatar Airways",
+   "title": "Cabin Crew Recruitment | Sydney, Australia | 2027",
+   "location": "Doha (DOH)",
+   "url": "https://careers.qatarairways.com/global/JobDetail/Cabin-Crew-Recruitment-Sydney-Australia-2027/71063",
+   "region": "middleEast",
+   "positions": [
+    "cabin"
+   ],
+   "category": "airline",
+   "isAcmi": false,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "thecrewtalk"
   },
   {
    "id": "qatar-airways-qatar-executive-executive-cabin-crew",
