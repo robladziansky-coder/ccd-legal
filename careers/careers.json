@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T03:00:26Z",
+ "generatedAt": "2026-12-29T12:28:54Z",
  "verifiedOn": "2026-12-29",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 182,
- "acmiCount": 5,
+ "count": 183,
+ "acmiCount": 6,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -13,6 +13,23 @@
    "title": "CQP PNC – Cabin Crew (trainee)",
    "location": "Paris CDG, France",
    "url": "https://careers.aslairlines.com/offer/275",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-29",
+   "source": "curated"
+  },
+  {
+   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
+   "org": "DAT Danish Air Transport",
+   "iata": "DX",
+   "title": "Airbus Cabin Attendants (Copenhagen base)",
+   "location": "Copenhagen, Denmark",
+   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -377,10 +394,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-67-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-68-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (67 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (68 upcoming)",
    "location": "Bratislava 03 Jan · Paris 03 Jan · Trieste 03 Jan · Izmir 04 Jan · Florence 05 Jan · Frankfurt 05 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -431,10 +448,9 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
-   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -443,7 +459,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-29",
-   "source": "workday"
+   "source": "thecrewtalk"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -2373,11 +2389,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-oceania-6-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-oceania-5-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Oceania (6 upcoming)",
-   "location": "Cairns 05 Jan · Christchurch 09 Jan · Auckland 11 Jan · Melbourne 22 Jan · Gold Coast 24 Jan · Sydney 27 Jan",
+   "title": "Cabin Crew Open Days & Assessments – Oceania (5 upcoming)",
+   "location": "Cairns 05 Jan · Christchurch 09 Jan · Auckland 11 Jan · Melbourne 22 Jan · Sydney 27 Jan",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#oceania",
    "region": "oceania",
    "positions": [
@@ -2688,11 +2704,11 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-north-america-6-up",
+   "id": "emirates-cabin-crew-open-days-assessments-north-america-7-up",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – North America (6 upcoming)",
-   "location": "Dallas 08 Jan · Los Angeles 10 Jan · Vancouver 18 Jan · Miami 22 Jan · Guadalajara 27 Jan · Toronto 31 Jan",
+   "title": "Cabin Crew Open Days & Assessments – North America (7 upcoming)",
+   "location": "Dallas 08 Jan · Los Angeles 10 Jan · Vancouver 18 Jan · Miami 22 Jan · Washington 24 Jan · Guadalajara 27 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#north-america",
    "region": "americas",
    "positions": [
