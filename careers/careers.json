@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T01:24:48Z",
+ "generatedAt": "2026-12-30T11:52:16Z",
  "verifiedOn": "2026-12-30",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 190,
- "acmiCount": 5,
+ "count": 191,
+ "acmiCount": 6,
  "listings": [
   {
    "id": "asl-airlines-france-cqp-pnc-cabin-crew-trainee",
@@ -13,6 +13,23 @@
    "title": "CQP PNC – Cabin Crew (trainee)",
    "location": "Paris CDG, France",
    "url": "https://careers.aslairlines.com/offer/275",
+   "region": "europe",
+   "positions": [
+    "cabin"
+   ],
+   "category": "acmi",
+   "isAcmi": true,
+   "kind": "posting",
+   "verified": "2026-12-30",
+   "source": "curated"
+  },
+  {
+   "id": "dat-danish-air-transport-airbus-cabin-attendants-copenhagen-",
+   "org": "DAT Danish Air Transport",
+   "iata": "DX",
+   "title": "Airbus Cabin Attendants (Copenhagen base)",
+   "location": "Copenhagen, Denmark",
+   "url": "https://dat.dk/corporate/careers/airbus-cabin-attendants-copenhagen/",
    "region": "europe",
    "positions": [
     "cabin"
@@ -411,10 +428,10 @@
    "source": "ryanair"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-europe-68-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-europe-71-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Europe (68 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Europe (71 upcoming)",
    "location": "Bratislava 03 Jan · Paris 03 Jan · Trieste 03 Jan · Izmir 04 Jan · Florence 05 Jan · Frankfurt 05 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#europe",
    "region": "europe",
@@ -465,9 +482,10 @@
   {
    "id": "finnair-cabin-crew-member",
    "org": "Finnair",
+   "iata": "AY",
    "title": "Cabin Crew Member",
    "location": "Vantaa",
-   "url": "https://finnair.wd103.myworkdayjobs.com/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
+   "url": "https://finnair.wd103.myworkdayjobs.com/en-US/finnair2/job/Vantaa/Cabin-Crew-Member_R244700",
    "region": "europe",
    "positions": [
     "cabin"
@@ -476,7 +494,7 @@
    "isAcmi": false,
    "kind": "posting",
    "verified": "2026-12-30",
-   "source": "thecrewtalk"
+   "source": "workday"
   },
   {
    "id": "global-jet-luxembourg-vip-flight-attendant",
@@ -2208,10 +2226,10 @@
    "source": "thecrewtalk"
   },
   {
-   "id": "emirates-cabin-crew-open-days-assessments-asia-8-upcoming",
+   "id": "emirates-cabin-crew-open-days-assessments-asia-9-upcoming",
    "org": "Emirates",
    "iata": "EK",
-   "title": "Cabin Crew Open Days & Assessments – Asia (8 upcoming)",
+   "title": "Cabin Crew Open Days & Assessments – Asia (9 upcoming)",
    "location": "Astana 03 Jan · Hanoi 03 Jan · Taipei 04 Jan · Phuket 05 Jan · Tashkent 05 Jan · Hong Kong City 07 Jan …",
    "url": "https://www.emiratesgroupcareers.com/cabin-crew/#asia",
    "region": "asia",
@@ -2680,7 +2698,7 @@
    "category": "airline",
    "isAcmi": false,
    "kind": "posting",
-   "closes": "2027-01-01",
+   "closes": "2027-01-05",
    "verified": "2026-12-30",
    "source": "thecrewtalk"
   },
