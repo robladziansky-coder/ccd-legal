@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2027-01-02T01:13:38Z",
+ "generatedAt": "2027-01-02T11:25:54Z",
  "verifiedOn": "2027-01-02",
  "note": "Only currently open cabin crew postings and upcoming recruitment events, each verified on verifiedOn. Re-verified automatically three times a day; new openings found daily with the help of an open-source language model on a server. No pilot, ground or engineering roles. No generic careers portals.",
- "count": 174,
+ "count": 173,
  "acmiCount": 4,
  "listings": [
   {
@@ -2050,23 +2050,6 @@
    "kind": "posting",
    "verified": "2027-01-02",
    "source": "thecrewtalk"
-  },
-  {
-   "id": "cathay-pacific-flight-attendant-based-in-hong-kong",
-   "org": "Cathay Pacific",
-   "iata": "CX",
-   "title": "Flight Attendant (Based in Hong Kong)",
-   "location": "Hong Kong (HKG)",
-   "url": "https://careers.cathaypacific.com/en/careers/jobs/hong-kong/flight-attendant-based-in-hong-kong-hong-kong-recruitment-29373",
-   "region": "asia",
-   "positions": [
-    "cabin"
-   ],
-   "category": "airline",
-   "isAcmi": false,
-   "kind": "posting",
-   "verified": "2027-01-02",
-   "source": "curated"
   },
   {
    "id": "comlux-aviation-vip-cabin-crew-member",
